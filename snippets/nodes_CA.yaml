@@ -1,75 +1,10 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 🇨🇦_CA_加拿大_1_1
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇦 CA SS-130 | free-nodes
+  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
+  port: 990
+  server: 79.127.200.169
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦_CA_加拿大 · proxy_pool:V2RayAu...
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: 🇨🇷_CR_哥斯达黎加->🇨🇦_CA_加拿大
-  network: ws
-  port: 2082
-  server: 190.93.247.170
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇱🇺_LU_卢森堡->🇨🇦_CA_加拿大
-  network: ws
-  port: 2082
-  server: 188.42.88.198
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇨🇷_CR_哥斯达黎加->🇨🇦_CA_加拿大_2
-  network: ws
-  port: 2082
-  server: 190.93.247.23
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇨🇷_CR_哥斯达黎加->🇨🇦_CA_加拿大_3
-  network: ws
-  port: 2082
-  server: 190.93.247.127
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
 - alterId: 0
   cipher: auto
   name: qilan.de | CA VMESS 5587994 | ...
@@ -77,6 +12,15 @@ proxies:
   port: 18000
   server: 134.195.196.211
   sni: v2raynplus-v2raynplus-v2raynplus
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: qilan.de | CA VMESS 3155844 | ...
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
@@ -92,11 +36,45 @@ proxies:
   port: 5000
   server: 51.222.200.165
   type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.79.49.116
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  password: Y6R9pAtvxxzmGC
+  port: 5601
+  server: 51.222.155.113
+  type: ss
 - name: 🇨🇦[www.v2nodes.com] trojan-CA-...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
+  type: trojan
+- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 216.152.147.79
   sni: blog.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #2'
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.152
   type: trojan
 - name: 🇨🇦CA加拿大丨yoyapai.com (2)
   password: humanity
@@ -166,6 +144,28 @@ proxies:
   type: trojan
 - name: CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%...
   network: ws
+  password: zhs000666
+  port: 443
+  server: 104.17.22.231
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #1'
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 104.17.187.57
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #2'
+  network: ws
   password: '!!str 666'
   port: 443
   server: 104.18.39.216
@@ -175,7 +175,7 @@ proxies:
     headers:
       Host: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
     path: /glasspanel/guest000_0_5de14443985f/
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #1'
+- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #3'
   network: ws
   password: '!!str 666'
   port: 443
@@ -186,7 +186,7 @@ proxies:
     headers:
       Host: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
     path: /glasspanel/guest000_0_5de14443985f/
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #2'
+- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #4'
   network: ws
   password: '!!str 666'
   port: 443
@@ -225,19 +225,6 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 CA 23 → tg@nicevpn123
-  network: ws
-  port: 8080
-  server: 23.227.38.44
-  tls: false
-  type: vmess
-  uuid: 55021a7c-bd6c-418e-be95-ceac8ba27b45
-  ws-opts:
-    headers:
-      Host: 23.227.38.44
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇨🇦 CA 45 → tg@nicevpn123
   network: ws
   port: 8080
@@ -248,6 +235,19 @@ proxies:
   ws-opts:
     headers:
       Host: 23.227.38.23
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 23 → tg@nicevpn123
+  network: ws
+  port: 8080
+  server: 23.227.38.44
+  tls: false
+  type: vmess
+  uuid: 55021a7c-bd6c-418e-be95-ceac8ba27b45
+  ws-opts:
+    headers:
+      Host: 23.227.38.44
     path: /
 - alterId: 0
   cipher: auto
@@ -262,18 +262,6 @@ proxies:
     headers:
       Host: 23.227.38.22
     path: /
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | F06147
-  password: itzvpn@321
-  port: 8388
-  server: 184.107.106.78
-  type: ss
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | 810F88
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | FF568B
@@ -287,9 +275,15 @@ proxies:
     headers:
       Host: 172.67.137.158
     path: /
+- cipher: aes-256-gcm
+  name: CA 🇨🇦 | @Raydikalx | 810F88
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  type: ss
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | E422F0
+  name: CA 🇨🇦 | @Raydikalx | 4D6095
   network: ws
   port: 443
   server: nomino.11hi8itbaf.workers.dev
@@ -300,221 +294,75 @@ proxies:
     headers:
       Host: nomino.11hi8itbaf.workers.dev
     path: /
+- cipher: aes-256-gcm
+  name: CA 🇨🇦 | @Raydikalx | F06147
+  password: itzvpn@321
+  port: 8388
+  server: 184.107.106.78
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_1
+  name: 🇨🇦CA加拿大
   network: ws
-  port: 2082
-  server: 45.131.5.226
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_3
-  network: ws
-  port: 2082
-  server: 45.131.4.208
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇦🇺_AU_澳大利亚->🇨🇦_CA_加拿大
-  network: ws
-  port: 2082
-  server: 192.65.217.254
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_2
-  network: ws
-  port: 2082
-  server: 194.152.44.218
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇪🇸_ES_西班牙->🇨🇦_CA_加拿大_1
-  network: ws
-  port: 2082
-  server: 185.18.250.112
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_5
-  network: ws
-  port: 2082
-  server: 45.131.6.94
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇪🇸_ES_西班牙->🇨🇦_CA_加拿大_2
-  network: ws
-  port: 2082
-  server: 185.238.228.210
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_6
-  network: ws
-  port: 2082
-  server: 45.131.211.23
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦_CA_加拿大_14
-  network: ws
-  port: 2082
-  server: 205.233.181.63
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇨🇷_CR_哥斯达黎加->🇨🇦_CA_加拿大_1
-  network: ws
-  port: 2082
-  server: 190.93.247.139
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: 🇳🇱_NL_荷兰->🇨🇦_CA_加拿大_4_1
-  network: ws
-  port: 2082
-  server: 185.193.30.187
-  sni: ip18.6929198.xyz
-  tls: false
-  type: vmess
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  ws-opts:
-    headers:
-      Host: ip18.6929198.xyz
-    path: /github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: CA加拿大(v2clash.blog 2026-11.25更...
-  network: ws
-  port: 80
-  server: 172.67.187.145
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- alterId: 64
-  cipher: auto
-  name: 'CA加拿大(v2clash.blog 2026-11.25更... #1'
-  network: ws
-  port: 30004
-  server: 38.11.69.48
+  port: 443
+  server: hk2.998998.best
+  sni: server15.9966338.xyz
   tls: true
   type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
   ws-opts:
     headers:
-      Host: www.83761815.xyz
-    path: /path/1698843555400
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #3'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.22.231
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #4'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.187.57
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦 CA SS-130 | free-nodes
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  port: 990
-  server: 79.127.200.169
+      Host: hk2.998998.best
+    path: /
+- cipher: aes-128-gcm
+  name: IN 🇮🇳 | @Raydikalx | 6D99CA
+  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
+  port: 12502
+  server: 64.227.160.216
   type: ss
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.152
+- name: PL 🇵🇱 | @Raydikalx | D0CA74
+  password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
+  port: 2053
+  server: 78.17.171.140
+  sni: ra-p1.victorycloud.ru
   type: trojan
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #2'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3C1FC9
+  network: ws
   port: 443
-  server: 216.152.147.74
-  type: trojan
+  server: sg-vm.5577472.xyz
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  ws-opts:
+    headers:
+      Host: sg-vm.5577472.xyz
+    path: /
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | F60DB5
+  network: ws
+  port: 8443
+  server: 172.64.155.209
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: 172.64.155.209
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '[173224] - 🇨🇦 Canada | @freene...'
+  network: ws
+  port: 8443
+  server: 104.21.0.1
+  sni: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: 104.21.0.1
+    path: /lMnsZUN4/
