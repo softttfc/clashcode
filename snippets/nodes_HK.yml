@@ -1,11 +1,4 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: HK【高速节点：https://vip.a3f.xyz】20
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  port: 28014
-  server: 143.20.71.68
-  type: ss
-  udp: true
 - name: 🇭🇰HK香港丨yoyapai.com (7)
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -16,6 +9,22 @@ proxies:
   tls: true
   type: trojan
   udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇭🇰HK_11|503KB/s|M003-260806 [1...
+  network: tcp
+  packet-encoding: xudp
+  port: 16113
+  server: zfd-hkv2.kunlun01dns.com
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
+  xudp: true
 - client-fingerprint: chrome
   name: 🇭🇰HK_14|238KB/s|S001-260618 [b...
   network: tcp
@@ -41,7 +50,7 @@ proxies:
   - ''
   alterId: '0'
   cipher: auto
-  name: 🇭🇰HK_3|397KB/s|M003-260806
+  name: 🇭🇰HK_91|536KB/s|M003-260806 [5...
   network: ws
   packet-encoding: xudp
   port: 16622
@@ -79,62 +88,45 @@ proxies:
   sub_tag: A003-260618
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 香港_C45E1E
+- client-fingerprint: chrome
+  name: 🇭🇰HK_100|499KB/s|F003-260618 [...
   network: ws
-  port: 44867
-  server: 47.244.120.197
-  type: vmess
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 56e1f.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: hkk-1-8hhh.ccc3cosmo.top
+  sub_tag: F003-260618
+  type: trojan
   udp: true
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   ws-opts:
     headers:
-      Host: 47.244.120.197
-    path: /arki
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /images
+- client-fingerprint: safari
+  name: 🇭🇰HK_101|622KB/s|F003-260618 [...
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 23.227.38.10
+  skip-cert-verify: true
+  sni: hkk-1-8hhh.ccc3cosmo.top
+  sub_tag: F003-260618
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; FIG-LX3) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /images
 - cipher: chacha20-ietf-poly1305
-  name: HK【高速节点：https://vip.a3f.xyz】10
+  name: 香港_A8CF93
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
   port: 28014
   server: waic.pro.main.sys-metric-report.com
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_101|528KB/s|M003-260806 [...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_100|480KB/s|M001-260618 [...
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: false
-  sub_tag: M001-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
 - cipher: aes-128-gcm
   name: 🇭🇰 HK 1 → tg@nicevpn123
   password: a-wym4ovY4Yw
@@ -273,7 +265,7 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
-- name: '🇭🇰233476 | ⚡️Telegram = t.me/L... #1'
+- name: '@VPsave #186'
   password: '12012'
   port: 12012
   server: 47.242.93.89
@@ -296,20 +288,6 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #9'
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
   name: '@fastkanfig | ط³ط±ظˆط± 6 #1'
   network: ws
   port: 36703
@@ -322,7 +300,7 @@ proxies:
     path: /arki?ed=2048
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #5'
+  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #10'
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -332,6 +310,55 @@ proxies:
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   ws-opts:
     path: /
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #11'
+  network: tcp
+  port: 21020
+  server: dog-hk.kunlun01dns.com
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰07 | ⚡Telegram = t.me/ex_pro... #1'
+  network: tcp
+  port: 21022
+  server: dog-hk.kunlun01dns.com
+  servername: dog-hk.kunlun01dns.com
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰_香港 (11) - 206ms
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 48AE46
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 570F14
@@ -364,6 +391,30 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | E3A9A7
+  network: ws
+  port: 44867
+  server: 47.244.120.197
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  ws-opts:
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | AE47A5
+  network: ws
+  port: 44867
+  server: 47.244.120.197
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  ws-opts:
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
   name: HK 🇭🇰 | @Raydikalx | B84950
   network: ws
   port: 35043
@@ -376,119 +427,164 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 647732
+  name: HK 🇭🇰 | @Raydikalx | E94C44
   network: ws
-  port: 23026
-  server: 47.244.120.197
-  tls: false
+  port: 8443
+  server: 20.2.218.142
+  servername: 01.appleid.bf
+  tls: true
   type: vmess
-  udp: true
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  uuid: 3960f128-1163-40a3-8dd7-7c91176e14a5
   ws-opts:
-    path: /arki
+    headers:
+      Host: 01.appleid.bf
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | DDC429
+  name: HK 🇭🇰 | @Raydikalx | 2F845E
   network: ws
   port: 443
-  server: 8.218.195.61
-  servername: ex1ogt73nzpqkac2.v.3dns.vip
+  server: vah4urdzl3jdx5r2.v.3dns.vip
+  servername: vah4urdzl3jdx5r2.v.3dns.vip
   tls: true
   type: vmess
   uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      Host: ex1ogt73nzpqkac2.v.3dns.vip
+      Host: VAH4URdZL3jDX5r2.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 142B8E
+  name: 🇭🇰 Hong Kong هنگ کنگ
   network: ws
-  port: 21316
-  server: 143.14.189.125
-  tls: false
-  type: vmess
-  uuid: 116f6ecd-275e-4b50-921d-780e78a526cb
-  ws-opts:
-    headers:
-      Host: pull.free.video.10010.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | A40F38
-  network: tcp
-  port: 16284
-  server: zfd-boardv2.kunlun01dns.com
+  port: 54809
+  server: 8.210.140.23
   servername: ''
   tls: false
   type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 4CB282
-  network: ws
-  port: 443
-  server: 194.99.79.26
-  servername: aksai.org
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
   ws-opts:
-    headers:
-      Host: aksai.org
-    path: /linkvws
+    path: /arki?ed=2048
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #5'
+  name: '🇭🇰 香港 | HKG #3 #1'
   network: ws
-  port: 16648
-  server: fctwi.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  ws-opts:
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | HKG 2
-  network: ws
-  port: 36703
+  port: 44867
   server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | HKG 3
-  network: ws
-  port: 23026
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   ws-opts:
     headers:
       Host: 47.244.120.197
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #6'
-  network: tcp
-  port: 21020
-  server: dog-hk.kunlun01dns.com
-  servername: null
-  tls: false
+  name: '🇭🇰 香港 | HKG #2'
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
+  sni: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- name: 🇭🇰_香港
+  network: ws
+  password: 95d70665-082d-408c-9f18-cfde061e1685
+  port: 2087
+  server: bestcdn3.868863.xyz
+  servername: 17959958187690.206352.xyz
+  skip-cert-verify: true
+  sni: 17959958187690.206352.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17959958183424.206352.xyz
+    path: /agraeabtegrrh
+- name: 🇭🇰_香港 (2)
+  network: ws
+  password: 95d70665-082d-408c-9f18-cfde061e1685
+  port: 2083
+  server: bestcdn3.868863.xyz
+  servername: 17959958189175.206353.xyz
+  skip-cert-verify: true
+  sni: 17959958189175.206353.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17959958181703.206353.xyz
+    path: /agrbniuh
+- name: 🇭🇰_香港 (3)
+  network: ws
+  password: 95d70665-082d-408c-9f18-cfde061e1685
+  port: 2053
+  server: bestcdn3.868863.xyz
+  servername: 17959958187308.206355.xyz
+  skip-cert-verify: true
+  sni: 17959958187308.206355.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17959958188772.206355.xyz
+    path: /videomuaawe
+- name: 🇭🇰_香港 (4)
+  network: ws
+  password: 95d70665-082d-408c-9f18-cfde061e1685
+  port: 2053
+  server: bestcdn3.868863.xyz
+  servername: 17959958185167.206356.xyz
+  skip-cert-verify: true
+  sni: 17959958185167.206356.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17959958182523.206356.xyz
+    path: /dmusicmuaawe
+- name: 🇭🇰_香港 (5) (2)
+  network: ws
+  password: 95d70665-082d-408c-9f18-cfde061e1685
+  port: 2053
+  server: bestcdn3.868863.xyz
+  servername: 17959958181366.168381.xyz
+  skip-cert-verify: true
+  sni: 17959958181366.168381.xyz
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 17959958189582.168381.xyz
+    path: /tianboephth
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰_香港 (6) (2)
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    path: /vmess
 - alterId: 0
   cipher: auto
   name: 🇭🇰 004  | ⬇️ 3KB/s
@@ -604,54 +700,96 @@ proxies:
 - alterId: 0
   cipher: auto
   name: HK
-  network: tcp
-  port: 30830
-  server: v30.hdacd.com
+  network: ws
+  port: 443
+  server: prozac-celebrities-inclusion-parallel.trycloudflare.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      host: prozac-celebrities-inclusion-parallel.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
-  name: HK4
+  name: HK2
   network: ws
   port: 443
-  server: 47.83.19.148
+  server: 8.217.229.155
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      host: 6JDvArazgU3qQR6Q.v.3dns.vip
+      host: qTKDR8jXE3wEFxJM.v.3dns.vip
     path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK3
+  network: ws
+  port: 443
+  server: n1761296892.4u9ma.icu
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: d6db128f-42b9-40b1-b979-5e0095fa593c
+  ws-opts:
+    headers:
+      host: n1761296892.4u9ma.icu
+    path: /
+- alterId: 0
+  cipher: auto
+  name: HK4
+  network: ws
+  port: 443
+  server: dee2309db4944c248b6d4372c6641e7b.oylfmxz.cn
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
 - alterId: 0
   cipher: auto
   name: HK5
   network: tcp
-  port: 16115
-  server: zfd-hkv2.kunlun01dns.com
+  port: 9999
+  server: 8.217.230.196
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
+  uuid: 02dc4f5b-b87d-410d-b9d5-0c6f921d92f8
 - alterId: 0
   cipher: auto
   name: HK6
   network: ws
-  port: 443
-  server: 68.64.182.121
+  port: 13080
+  server: 182.160.14.145
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  uuid: 3960f128-1163-40a3-8dd7-7c91176e14a5
   ws-opts:
     headers:
-      host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
+      host: 01.appleid.bf
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: HK7
+  name: HK7 13.0KB/s
+  network: ws
+  port: 35043
+  server: 156.245.232.239
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  ws-opts:
+    headers:
+      host: www.pubgmobile.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: HK9
   network: ws
   port: 36968
   server: 47.83.18.10
@@ -661,30 +799,20 @@ proxies:
   uuid: 176bf1dd-647f-4c09-892e-5f9223dc8617
   ws-opts:
     path: /arki?ed=2048
-- name: HK香港
-  network: tcp
-  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
-  port: 20103
-  server: sclass-01.catcat321.com
-  sni: hk.catxstar.com
-  type: trojan
-- name: 🇭🇰HK_10
-  network: tcp
-  password: '12012'
-  port: 12012
-  server: 47.242.93.89
-  skip-cert-verify: true
-  sni: ali-hk.b-gfw.cfd
-  type: trojan
-- name: 🇭🇰HK_14
-  network: tcp
-  password: 209e77f0-cfbc-4361-a34d-75bb13a79895
-  port: 31440
-  server: vd.fireduocc.com
-  skip-cert-verify: true
-  sni: v1-dy.ixigua.com
-  type: trojan
-- name: '🇭🇰 #10'
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰_香港 (6) - 1303ms
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  tls: true
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    headers:
+      Host: 38.55.96.246
+    path: /vmess
+- name: 🇭🇰
   network: tcp
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -692,3 +820,31 @@ proxies:
   skip-cert-verify: false
   sni: hk.catxstar.com
   type: trojan
+- name: 🇭🇰HK_100
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 56e1f.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: hkk-1-8hhh.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    path: /images
+- name: 🇭🇰HK_80
+  network: tcp
+  password: '12012'
+  port: 12012
+  server: 47.242.93.89
+  skip-cert-verify: true
+  sni: ali-hk.b-gfw.cfd
+  type: trojan
+- name: 🇭🇰HK_101
+  network: ws
+  password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  port: 443
+  server: 23.227.38.10
+  skip-cert-verify: true
+  sni: hkk-1-8hhh.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    path: /images
