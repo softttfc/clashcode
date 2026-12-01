@@ -168,7 +168,7 @@ jobs:
           else
             echo "⚠️ 未找到 crawclash.dubsp.yaml，回退使用原始文件: $INPUT_FILE"
           fi
-           python config.py "$INPUT_FILE" crawclash.meta.yaml 
+           python config1.py "$INPUT_FILE" crawclash.meta.yaml 
         
       # ---------- 修复配置文件格式（可选） ----------
       - name: 修复可预见错误1
