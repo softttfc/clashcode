@@ -349,8 +349,14 @@ def find_required_fields_empty(proxies, lines, path):
         'hysteria2': 'hysteria2', 'hy2': 'hysteria2',
         'tuic': 'tuic',
         'anytls': 'anytls',
+        # 以下代理类协议不强制认证字段（A1：无认证代理合法），仅识别不报错
+        'http': 'http', 'https': 'https', 'socks5': 'socks5',
     }
     # 各协议必填字段（None/空串/纯空白/空列表/空字典 均判为空）
+    # 与 config.py 的 REQUIRED_FIELDS / supports_clash 策略保持一致：
+    #   - vmess 的 cipher 允许缺省（输出层补 auto），故不列入必填；
+    #   - ss/ssr 的 cipher/password/protocol/obfs 缺失即判非法；
+    #   - http/https/socks5 无密码属合法，不做必填检查。
     REQUIRED = {
         'ss':       ('cipher', 'password'),
         'ssr':      ('cipher', 'password', 'protocol', 'obfs'),
@@ -360,6 +366,9 @@ def find_required_fields_empty(proxies, lines, path):
         'hysteria2': ('password',),
         'tuic':     ('uuid', 'password'),
         'anytls':   ('password',),
+        'http':     (),
+        'https':    (),
+        'socks5':   (),
     }
 
     def _is_empty(v):
@@ -498,4 +507,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-#（注：内容由AI生成）
