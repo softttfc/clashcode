@@ -1,8 +1,21 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 新加坡_7ED260
+  network: ws
+  port: 16618
+  server: fctwi.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  ws-opts:
+    headers:
+      Host: fctwi.xiaoyan.io
+    path: /
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 新加坡_977209
+  name: 新加坡_E18A09
   network: tcp
   port: 443
   reality-opts:
@@ -12,6 +25,28 @@ proxies:
   tls: true
   type: vless
   uuid: 218345b7-3589-4c5e-9c6c-15a6c2de6895
+- name: SG%E6%96%B0%E5%8A%A0%E5%9D%A1%...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 167.71.215.36
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 159.65.1.74
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
@@ -22,12 +57,15 @@ proxies:
   tls: true
   type: vless
   uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- cipher: chacha20-ietf
-  name: '[SS] 🇸🇬 新加坡4|@ripaojiedian'
-  password: asd123456
-  port: 8388
-  server: 103.36.91.32
-  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬 SG VLESS-105 | free-nodes
+  network: ws
+  port: 2096
+  server: 192.0.54.238
+  tls: true
+  type: vless
+  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
 - encryption: none
   name: 🇸🇬 SG VLESS-101 | free-nodes
   network: ws
@@ -44,15 +82,6 @@ proxies:
   tls: true
   type: vless
   uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬 SG VLESS-105 | free-nodes
-  network: ws
-  port: 2096
-  server: 192.0.54.238
-  tls: true
-  type: vless
-  uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
 - alterId: 0
   cipher: auto
   name: qilan.de | SG VMESS 9878759 | ...
@@ -62,64 +91,33 @@ proxies:
   tls: false
   type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-- encryption: none
-  name: 🇸🇬[www.v2nodes.com] vless-SG-2...
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-- encryption: none
-  name: 🇸🇬[www.v2nodes.com] vless-SG-3...
-  network: ws
-  port: 8080
-  server: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-  network: ws
-  port: 2096
-  server: 139.162.27.96
-  tls: true
-  type: vless
-  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
-- cipher: aes-256-gcm
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬 新加坡
+  name: 🇸🇬 新加坡2
   network: ws
   port: 443
   reality-opts:
-    public-key: xGPjO2ukRsGiMm-vAzcLcFYu5ivYe2paztFS64q3Bkw
-    short-id: '!!str b29516da'
-  server: 172.104.186.185
+    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
+    short-id: '!!str 9360f0d0'
+  server: 172.104.48.162
   tls: true
   type: vless
-  uuid: 87ff88cc-5c1f-4f46-86b8-c43f55b71dd2
+  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬 新加坡_1
+  name: 🇸🇬 新加坡3
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
+    short-id: '!!str b0af872e'
+  server: 172.104.48.194
+  tls: true
+  type: vless
+  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬 新加坡
   network: ws
   port: 2087
   server: 13.140.95.76
@@ -153,15 +151,6 @@ proxies:
   uuid: a6fd460c-88bd-4425-bb56-2b73d29455cc
 - client-fingerprint: chrome
   encryption: none
-  name: 🇸🇬 新加坡_2
-  network: ws
-  port: 8443
-  server: 43.159.41.66
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- client-fingerprint: chrome
-  encryption: none
   name: 🇸🇬 新加坡4
   network: ws
   port: 8443
@@ -169,6 +158,78 @@ proxies:
   tls: true
   type: vless
   uuid: b69cf773-da16-486e-afce-a45b94f998b3
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬 新加坡_1
+  network: ws
+  port: 8443
+  server: 43.159.41.66
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+- encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-2...
+  network: ws
+  port: 8443
+  server: 172.64.154.113
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+- encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-5...
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-3...
+  network: ws
+  port: 443
+  server: 104.16.148.244
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  network: ws
+  port: 2096
+  server: 139.162.27.96
+  tls: true
+  type: vless
+  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
+- cipher: aes-256-gcm
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG新加坡丨yoyapai.com (2)
+  network: ws
+  port: 443
+  server: 104.21.28.176
+  tls: true
+  type: vless
+  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
 - client-fingerprint: chrome
   encryption: none
   name: 🇸🇬SG新加坡丨yoyapai.com
@@ -179,15 +240,14 @@ proxies:
   tls: true
   type: vless
   uuid: a853e120-3570-462b-aec1-e8f3d4f92d24
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬SG新加坡丨yoyapai.com (2)
+- encryption: none
+  name: 🇸🇬SG_79|531KB/s|A004-260618 [0...
   network: ws
-  port: 443
-  server: 104.21.28.176
-  tls: true
+  port: 8080
+  server: 170.114.46.6
+  tls: false
   type: vless
-  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG_10|758KB/s|A004-260618 [0...
@@ -197,14 +257,6 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- encryption: none
-  name: 🇸🇬SG_79|531KB/s|A004-260618 [0...
-  network: ws
-  port: 8080
-  server: 170.114.46.6
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -256,22 +308,6 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- encryption: none
-  name: 🇸🇬SG_78|776KB/s|A004-260618 [2...
-  network: ws
-  port: 8080
-  server: support.zoom.us
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- encryption: none
-  name: 🇸🇬SG_43|287KB/s|S004-260618 [2...
-  network: ws
-  port: 80
-  server: support.zoom.us
-  tls: false
-  type: vless
-  uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG_34|673KB/s|M003-260806 [3...
@@ -281,6 +317,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: rc4-md5
+  name: 🇸🇬SG_45|817KB/s|A004-260618 [3...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.122
+  type: ss
 - encryption: none
   name: 🇸🇬SG_72|384KB/s|M003-260806 [3...
   network: ws
@@ -289,12 +331,6 @@ proxies:
   tls: false
   type: vless
   uuid: 9ce32242-557a-4d18-864d-c9c385b3dfa4
-- cipher: rc4-md5
-  name: 🇸🇬SG_45|817KB/s|A004-260618 [3...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.235.122
-  type: ss
 - cipher: rc4-md5
   name: 🇸🇬SG_46|941KB/s|A004-260618 [3...
   password: 14fFPrbezE3HDZzsMOr6
@@ -350,12 +386,6 @@ proxies:
   port: 8080
   server: 68.183.235.240
   type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇬SG_81|1.0MB/s|M003-260806 [8...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg3063.shopingggg.ir
-  type: ss
 - alpn:
   - h2
   - http/1.1
@@ -368,6 +398,12 @@ proxies:
   tls: true
   type: vless
   uuid: 1acec266-04ee-4769-b96b-402358531dcb
+- cipher: aes-256-gcm
+  name: 🇸🇬SG_81|1.0MB/s|M003-260806 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-sg3063.shopingggg.ir
+  type: ss
 - cipher: aes-256-gcm
   name: 🇸🇬SG_3|888KB/s|M003-260806 [8f...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -382,6 +418,12 @@ proxies:
   tls: false
   type: vless
   uuid: 5b551a75-d320-4233-88f8-c46dc496eecc
+- cipher: rc4-md5
+  name: 🇸🇬SG_49|874KB/s|B007-260618 [9...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
 - encryption: none
   name: 🇸🇬SG_77|517KB/s|A004-260618 [9...
   network: ws
@@ -390,12 +432,6 @@ proxies:
   tls: false
   type: vless
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- cipher: rc4-md5
-  name: 🇸🇬SG_49|874KB/s|B007-260618 [9...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  type: ss
 - cipher: rc4-md5
   name: 🇸🇬SG_53|916KB/s|A004-260618 [9...
   password: 14fFPrbezE3HDZzsMOr6
@@ -431,35 +467,6 @@ proxies:
   tls: true
   type: vless
   uuid: 1acec266-04ee-4769-b96b-402358531dcb
-- name: SG%E6%96%B0%E5%8A%A0%E5%9D%A1%...
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 159.65.1.74
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 167.71.215.36
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: '%F0%9F%87%B8%F0%9F%87%ACSG_1%7...'
-  password: 209e77f0-cfbc-4361-a34d-75bb13a79895
-  port: 23580
-  server: vd.fireduocc.com
-  skip-cert-verify: true
-  sni: v1-dy.ixigua.com
-  type: trojan
 - name: 🇸🇬 SG 16 → tg@nicevpn123
   password: yR7hP9aw5L
   port: 443
@@ -473,18 +480,31 @@ proxies:
   server: 139.162.49.215
   skip-cert-verify: true
   type: trojan
-- cipher: aes-256-cfb
-  name: 🇸🇬 SG 3 → tg@nicevpn123
-  password: amazonskr05
-  port: 443
-  server: 54.169.147.64
-  type: ss
 - name: 🇸🇬 SG 33 → tg@nicevpn123
   password: 557340ab-4ae8-4593-989f-a8053bec73b6
   port: 443
   server: 139.162.39.206
   skip-cert-verify: true
   type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG 37 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: 8.217.85.14
+  tls: false
+  type: vmess
+  uuid: 1a363dc9-698c-49d2-e00d-c43005f64c40
+  ws-opts:
+    headers:
+      Host: 8.217.85.14
+    path: /
+- cipher: aes-256-cfb
+  name: 🇸🇬 SG 3 → tg@nicevpn123
+  password: amazonskr05
+  port: 443
+  server: 54.169.147.64
+  type: ss
 - cipher: aes-256-cfb
   name: 🇸🇬 SG 40 → tg@nicevpn123
   password: amazonskr05
@@ -500,19 +520,6 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG 37 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: 8.217.85.14
-  tls: false
-  type: vmess
-  uuid: 1a363dc9-698c-49d2-e00d-c43005f64c40
-  ws-opts:
-    headers:
-      Host: 8.217.85.14
-    path: /
-- alterId: 0
-  cipher: auto
   name: SG 🇸🇬 | @Raydikalx | 102918
   network: tcp
   port: 1270
@@ -520,19 +527,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F63413
-  network: ws
-  port: 54327
-  server: 8.222.172.146
-  tls: false
-  type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: 8.222.172.146
-    path: /
 - client-fingerprint: chrome
   encryption: none
   name: SG 🇸🇬 | @Raydikalx | 430F1C
@@ -547,25 +541,13 @@ proxies:
   uuid: 100cfbe2-afd5-40cf-84df-063b010ee759
 - client-fingerprint: chrome
   encryption: none
-  name: SG 🇸🇬 | @Raydikalx | B9FAFF
+  name: SG 🇸🇬 | @Raydikalx | D14EAD
   network: tcp
   port: 21004
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: '!!str 4e0418d648f86141'
   server: 103.106.229.177
-  tls: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- client-fingerprint: chrome
-  encryption: none
-  name: SG 🇸🇬 | @Raydikalx | 56E419
-  network: tcp
-  port: 21002
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: '!!str d9a6b52e98121db2'
-  server: 510.150333.xyz
   tls: true
   type: vless
   uuid: 67952583-8572-42e1-943d-0602794f885b
@@ -577,18 +559,6 @@ proxies:
   reality-opts:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: '!!str 4e0418d648f86141'
-  server: 510.150333.xyz
-  tls: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-- client-fingerprint: random
-  encryption: none
-  name: SG 🇸🇬 | @Raydikalx | 812ADF
-  network: tcp
-  port: 21003
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: '!!str f3602a3a1cf928b7'
   server: 510.150333.xyz
   tls: true
   type: vless
@@ -605,108 +575,246 @@ proxies:
   tls: true
   type: vless
   uuid: 67952583-8572-42e1-943d-0602794f885b
-- encryption: none
-  name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  network: ws
-  port: 8443
-  server: 172.64.154.113
-  tls: true
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-- encryption: none
-  name: 🇸🇬[www.v2nodes.com] vless-SG-9...
-  network: ws
-  port: 2053
-  server: 104.16.244.34
-  tls: true
-  type: vless
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | SGP
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 敏感时期，更新暂停
   network: tcp
-  port: 12965
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: '!!str f1d06fbb'
-  server: 119.161.102.60
-  tls: true
-  type: vless
-  uuid: e47553d4-384b-426c-8294-0e658ad388eb
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇬 新加坡 | SGP 2
-  network: tcp
-  port: 12967
-  reality-opts:
-    public-key: ePOhpMPbSyTZ2nrQHnvA9UEvOhX7Rm50jJ92Ldhe0gw
-    short-id: '!!str f1d06fbb'
-  server: 119.161.102.60
-  tls: true
-  type: vless
-  uuid: e47553d4-384b-426c-8294-0e658ad388eb
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬 新加坡2
-  network: ws
   port: 443
-  reality-opts:
-    public-key: 8yWkbzkxKDySkY_xUKZCb7z-XnoNIvq7bJpa_-8BiX8
-    short-id: '!!str 9360f0d0'
-  server: 172.104.48.162
+  server: web.51.la
   tls: true
-  type: vless
-  uuid: 0dbe84f8-74fd-4bd1-99fe-e67eb7eaff85
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇬 新加坡3
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: u_4r8NRmRsN5Ndbt0koyC73DLC7mCcK4wAA0YiIR4ko
-    short-id: '!!str b0af872e'
-  server: 172.104.48.194
-  tls: true
-  type: vless
-  uuid: a28d0884-193d-4591-aa64-8638ba1481ce
-- client-fingerprint: edge
+  type: vmess
+  uuid: c6e84072-2e69-4928-90af-436b3fcd0663
+- client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: SG新加坡(mibei77.com 米贝节点分享)
+  name: 🇸🇬 SG VLESS-178 | free-nodes
   network: tcp
-  port: 43113
-  reality-opts:
-    public-key: EK3prcfF8VKm3CoTXWQguRj67LxGbkPIpKmEUKsMKGs
-    short-id: '!!str ff2c978a0b'
-  server: dddz-1-x.473221.xyz
-  sni: v1-dy.ixigua.com
+  port: 443
+  server: s420.okgfw.top
   tls: true
   type: vless
-  uuid: 5807f1c4-b50e-4ec0-8d01-274045da0da5
-- name: '%F0%9F%87%B8%F0%9F%87%ACSG_1%7... #1'
-  network: ws
+  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG VLESS-151 | free-nodes
+  network: tcp
+  port: 443
+  server: s470.ccgfw.top
+  tls: true
+  type: vless
+  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG VLESS-164 | free-nodes
+  network: tcp
+  port: 443
+  server: s469.ccgfw.top
+  tls: true
+  type: vless
+  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬 SG VLESS-193 | free-nodes
+  network: tcp
+  port: 443
+  server: s468.ccgfw.top
+  tls: true
+  type: vless
+  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_1|2.7MB/s
+  network: tcp
+  port: 44306
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: '!!str c11a9913'
+  server: 122.9.123.248
+  tls: true
+  type: vless
+  uuid: 9195e0f1-f466-4e69-838f-a95519b5d45e
+- name: 🇸🇬SG_1|3.2MB/s
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   port: 443
   server: 34651e.cf.877774.xyz
   skip-cert-verify: true
   sni: 44-ml-1.ccc4vortex.top
   type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-1.ccc4vortex.top
-    path: /images
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: SG 🇸🇬 | @Raydikalx | F0DCF4
+  name: 🇸🇬SG_1|2.5MB/s
   network: tcp
-  port: 47776
+  port: 37998
   reality-opts:
-    public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
-    short-id: '!!str d819a4be9016'
-  server: sg.075661.xyz
+    public-key: j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM
+    short-id: '!!str d5a01375'
+  server: vl-x2.qz10086.top
   tls: true
   type: vless
-  uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
+  uuid: d235ad20-8f30-441e-871e-ee2695e4c430
+- client-fingerprint: random
+  encryption: none
+  name: 🇸🇬SG_1|3.4MB/s
+  network: ws
+  port: 443
+  server: ct.877774.xyz
+  tls: true
+  type: vless
+  uuid: 201d6c87-5de6-4bda-973c-024129b228fb
+- cipher: chacha20-ietf-poly1305
+  name: SG 🇸🇬 | @Raydikalx | 8D82BD
+  password: vuguVfag2Zt5GjVeOGAp4A
+  port: 1081
+  server: sg.sth-outline.giize.com
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: SG 🇸🇬 | @Raydikalx | 5FD2DA
+  password: mXUlAb2kektPns0ThbCPmA
+  port: 1081
+  server: sg.sth-outline.giize.com
+  type: ss
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: SG 🇸🇬 | @Raydikalx | C7D8F0
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 203.27.107.67
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: SG 🇸🇬 | @Raydikalx | 5069F2
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 149.88.106.72
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E1FFCC
+  network: tcp
+  port: 443
+  server: 172.104.173.134
+  tls: true
+  type: vmess
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+- client-fingerprint: chrome
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 743E8E
+  network: tcp
+  port: 443
+  server: free.server.darknetlk.com
+  tls: true
+  type: vless
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | C4075A
+  network: tcp
+  port: 443
+  server: nsg1.anyco.vip
+  tls: true
+  type: vmess
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+- client-fingerprint: chrome
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 6E2A07
+  network: tcp
+  port: 21003
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '!!str f3602a3a1cf928b7'
+  server: 103.106.229.177
+  tls: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: random
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 4E096D
+  network: tcp
+  port: 21002
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '!!str d9a6b52e98121db2'
+  server: 103.106.229.177
+  tls: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: chrome
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | BBA6C6
+  network: tcp
+  port: 21001
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '!!str a51c3ccb2320024a'
+  server: 103.106.229.177
+  tls: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: random
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 56E419
+  network: tcp
+  port: 21002
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '!!str d9a6b52e98121db2'
+  server: 510.150333.xyz
+  tls: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: chrome
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | D4A042
+  network: tcp
+  port: 21003
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: '!!str f3602a3a1cf928b7'
+  server: 510.150333.xyz
+  tls: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+- client-fingerprint: safari
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 608366
+  network: ws
+  port: 627
+  server: 142.91.101.39
+  tls: true
+  type: vless
+  uuid: 50f7f0fe-32be-4d5a-9432-095160ff7775
+- client-fingerprint: ios
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | 0FA934
+  network: ws
+  port: 627
+  server: 142.91.101.39
+  tls: true
+  type: vless
+  uuid: e27ffb19-314e-449b-ac9b-44b28cf50ef5
+- client-fingerprint: edge
+  encryption: none
+  name: SG 🇸🇬 | @Raydikalx | F6C4D1
+  network: ws
+  port: 627
+  server: 142.91.101.39
+  tls: true
+  type: vless
+  uuid: 569b5df8-ffab-4e9f-b999-21479d7a62a6

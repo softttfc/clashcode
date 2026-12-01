@@ -1,10 +1,39 @@
 proxies:
-- cipher: chacha20-ietf
-  name: '[SS] 🇸🇬 新加坡4|@ripaojiedian'
-  password: asd123456
-  port: 8388
-  server: 103.36.91.32
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 新加坡_7ED260
+  network: ws
+  port: 16618
+  server: fctwi.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  ws-opts:
+    headers:
+      Host: fctwi.xiaoyan.io
+    path: /
+- name: SG%E6%96%B0%E5%8A%A0%E5%9D%A1%...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 167.71.215.36
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 159.65.1.74
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
 - alterId: 0
   cipher: auto
   name: qilan.de | SG VMESS 9878759 | ...
@@ -18,19 +47,19 @@ proxies:
   name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.74
+  server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.74
+  server: 149.88.107.47
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.47
+  server: 149.88.106.74
   type: ss
 - alterId: 0
   cipher: auto
@@ -146,35 +175,6 @@ proxies:
   port: 19999
   server: 15.235.182.183
   type: ss
-- name: SG%E6%96%B0%E5%8A%A0%E5%9D%A1%...
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 159.65.1.74
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 167.71.215.36
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: '%F0%9F%87%B8%F0%9F%87%ACSG_1%7...'
-  password: 209e77f0-cfbc-4361-a34d-75bb13a79895
-  port: 23580
-  server: vd.fireduocc.com
-  skip-cert-verify: true
-  sni: v1-dy.ixigua.com
-  type: trojan
 - name: 🇸🇬 SG 16 → tg@nicevpn123
   password: yR7hP9aw5L
   port: 443
@@ -188,18 +188,31 @@ proxies:
   server: 139.162.49.215
   skip-cert-verify: true
   type: trojan
-- cipher: aes-256-cfb
-  name: 🇸🇬 SG 3 → tg@nicevpn123
-  password: amazonskr05
-  port: 443
-  server: 54.169.147.64
-  type: ss
 - name: 🇸🇬 SG 33 → tg@nicevpn123
   password: 557340ab-4ae8-4593-989f-a8053bec73b6
   port: 443
   server: 139.162.39.206
   skip-cert-verify: true
   type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG 37 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: 8.217.85.14
+  tls: false
+  type: vmess
+  uuid: 1a363dc9-698c-49d2-e00d-c43005f64c40
+  ws-opts:
+    headers:
+      Host: 8.217.85.14
+    path: /
+- cipher: aes-256-cfb
+  name: 🇸🇬 SG 3 → tg@nicevpn123
+  password: amazonskr05
+  port: 443
+  server: 54.169.147.64
+  type: ss
 - cipher: aes-256-cfb
   name: 🇸🇬 SG 40 → tg@nicevpn123
   password: amazonskr05
@@ -215,19 +228,6 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG 37 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: 8.217.85.14
-  tls: false
-  type: vmess
-  uuid: 1a363dc9-698c-49d2-e00d-c43005f64c40
-  ws-opts:
-    headers:
-      Host: 8.217.85.14
-    path: /
-- alterId: 0
-  cipher: auto
   name: SG 🇸🇬 | @Raydikalx | 102918
   network: tcp
   port: 1270
@@ -237,26 +237,47 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F63413
-  network: ws
-  port: 54327
-  server: 8.222.172.146
-  tls: false
+  name: 🇸🇬 敏感时期，更新暂停
+  network: tcp
+  port: 443
+  server: web.51.la
+  tls: true
   type: vmess
-  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
-  ws-opts:
-    headers:
-      Host: 8.222.172.146
-    path: /
-- name: '%F0%9F%87%B8%F0%9F%87%ACSG_1%7... #1'
-  network: ws
+  uuid: c6e84072-2e69-4928-90af-436b3fcd0663
+- name: 🇸🇬SG_1|3.2MB/s
   password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
   port: 443
   server: 34651e.cf.877774.xyz
   skip-cert-verify: true
   sni: 44-ml-1.ccc4vortex.top
   type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-1.ccc4vortex.top
-    path: /images
+- cipher: chacha20-ietf-poly1305
+  name: SG 🇸🇬 | @Raydikalx | 8D82BD
+  password: vuguVfag2Zt5GjVeOGAp4A
+  port: 1081
+  server: sg.sth-outline.giize.com
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: SG 🇸🇬 | @Raydikalx | 5FD2DA
+  password: mXUlAb2kektPns0ThbCPmA
+  port: 1081
+  server: sg.sth-outline.giize.com
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E1FFCC
+  network: tcp
+  port: 443
+  server: 172.104.173.134
+  tls: true
+  type: vmess
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | C4075A
+  network: tcp
+  port: 443
+  server: nsg1.anyco.vip
+  tls: true
+  type: vmess
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1

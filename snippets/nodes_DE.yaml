@@ -1,4 +1,15 @@
 proxies:
+- name: DE%E5%BE%B7%E5%9B%BD%28v2clash...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 164.92.228.56
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
 - cipher: aes-256-gcm
   name: 🇩🇪 DE SS-03 | free-nodes
   password: RexnBgU7EV5ADxG
@@ -24,17 +35,17 @@ proxies:
   port: 5000
   server: 213.202.208.199
   type: ss
-- name: qilan.de%20%7C%20DE%20TROJAN%2...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  sni: www.iloverussia2026.com
-  type: trojan
 - name: qilan.de%20%7C%20DE%2036%20%7C...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
   server: 193.108.119.96
   sni: 193.108.119.96
+  type: trojan
+- name: qilan.de%20%7C%20DE%20TROJAN%2...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  sni: www.iloverussia2026.com
   type: trojan
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
@@ -90,19 +101,6 @@ proxies:
   server: 193.108.119.134
   sni: api.iloverussia2026.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE_135|207KB/s|M001-260618 [...
-  network: ws
-  port: 27154
-  server: 94.130.237.57
-  tls: false
-  type: vmess
-  uuid: d9d02f3e-c877-4a1f-990e-f2418777f745
-  ws-opts:
-    headers:
-      Host: 94.130.237.57
-    path: /
 - cipher: rc4-md5
   name: 🇩🇪DE_8|6.8MB/s|A004-260618 [3e...
   password: 14fFPrbezE3HDZzsMOr6
@@ -154,17 +152,6 @@ proxies:
   port: 19999
   server: 57.129.83.85
   type: ss
-- name: DE%E5%BE%B7%E5%9B%BD%28v2clash...
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 164.92.228.56
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
 - alterId: 0
   cipher: auto
   name: 🇩🇪 DE 16 → tg@nicevpn123
@@ -210,15 +197,92 @@ proxies:
     headers:
       Host: 91.107.169.224
     path: /
-- cipher: aes-256-gcm
-  name: DE 🇩🇪 | @Raydikalx | C25D0E
-  password: itzvpn@321
-  port: 8388
-  server: 178.162.254.38
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | E6F5E7
+  network: tcp
+  port: 443
+  server: de.zhou-yufan.com
+  tls: true
+  type: vmess
+  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
+- alterId: 0
+  cipher: auto
+  name: DE德国(v2clash.blog 2026-11.22更新...
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  tls: false
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers:
+      Host: 168.110.63.247
+    path: /vless
+- name: 🇩🇪 DE TROJAN-40 | free-nodes
+  password: TurbooServer
+  port: 80
+  server: cdn.turbooserver.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 DE VMESS-1293 | free-nodes
+  network: ws
+  port: 80
+  server: fr3.niekotin.de
+  tls: false
+  type: vmess
+  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
+  ws-opts:
+    headers:
+      Host: fr3.niekotin.de
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /
+- alpn:
+  - h2
+  name: 🇩🇪 德国 | DEU 16
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: ProxyPool | 🇩🇪 德国 | DEU 5
+  password: BHxDn8Z67zuaoQsjHqSAMQQs8Dz1CGqJ
+  port: 32
+  server: 85.155.226.232
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪 德国 | DEU #10'
-  password: 1z5d6C3-0ZJ5pkhfYunAJg
-  port: 1032
-  server: 204.174.100.19
+  name: DE 🇩🇪 | @Raydikalx | 1B9142
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: 136.176.66.193
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: DE 🇩🇪 | @Raydikalx | 870BAF
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: leviko-de9126.shopingggg.ir
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 4E2A76
+  network: tcp
+  port: 443
+  server: 45.131.153.56
+  tls: true
+  type: vmess
+  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
