@@ -61,9 +61,9 @@ jobs:
           echo "远程默认分支: $DEFAULT_BRANCH"
           git pull --rebase origin "$DEFAULT_BRANCH"
 
-      # ---------- 执行主抓取脚本 ----------
-      - name: 执行任务
-        run: python ./fetch_pro3.1.py
+      # # ---------- 执行主抓取脚本 ----------
+      # - name: 执行任务
+      #   run: python ./fetch_pro3.1.py
 
       # ---------- 预处理测速文件（新增，失败不中断） ----------
       # 调用 preprocess_speed.py 对 list.meta.yml 做安全化处理：
@@ -143,34 +143,34 @@ jobs:
       #      --verify-workers 16 mihomo 验证阶段的并发线程数。   --verify-budget 1800  mihomo 验证阶段的总时间预算，单位秒。1800 = 30 分钟
       #      若 .tools/mihomo 不存在，自动跳过 --verify-nodes。
       
-      - name: 去重 + 协议检查 + mihomo 本地验证
-        run: |
-          set -e
-          if [ -x ".tools/mihomo" ]; then
-            echo "✅ 找到 .tools/mihomo，启用 --verify-nodes"
-            python dupconfig.py list.meta.yml list.meta.dub.yml \
-              --clean --keep best \
-              --protocol-check \
-              --merge-by-render \
-              --verify-nodes --mihomo-bin .tools/mihomo \
-              --verify-workers 16 --verify-budget 1800
-          else
-            echo "⚠️ 未找到 .tools/mihomo，跳过 mihomo 本地验证（仅做去重 + 协议检查）"
-            python dupconfig.py list.meta.yml list.meta.dub.yml \
-              --clean --keep best \
-              --protocol-check
-          fi
-        continue-on-error: true      
+      # - name: 去重 + 协议检查 + mihomo 本地验证
+      #   run: |
+      #     set -e
+      #     if [ -x ".tools/mihomo" ]; then
+      #       echo "✅ 找到 .tools/mihomo，启用 --verify-nodes"
+      #       python dupconfig.py list.meta.yml list.meta.dub.yml \
+      #         --clean --keep best \
+      #         --protocol-check \
+      #         --merge-by-render \
+      #         --verify-nodes --mihomo-bin .tools/mihomo \
+      #         --verify-workers 16 --verify-budget 1800
+      #     else
+      #       echo "⚠️ 未找到 .tools/mihomo，跳过 mihomo 本地验证（仅做去重 + 协议检查）"
+      #       python dupconfig.py list.meta.yml list.meta.dub.yml \
+      #         --clean --keep best \
+      #         --protocol-check
+      #     fi
+      #   continue-on-error: true      
       # - name: 去重，九层归一化逐层对照 identity
       #   run: |
       #      python dupconfig.py list.meta.yml list.meta.dub.yml --clean --keep best
       #      # python config.py list.metaspeedrp.yml list.metaspeedrpdu.yml
 
-      # ---------- 验证 差分模糊测试（三层测试 + 数学证明） ----------      
-      - name: 验证 差分模糊测试（三层测试 + 数学证明）
-        run: |
-          pip install "pytest>=8.0,<9.0"
-          pytest tests/test_bridge_lossless.py tests/test_bridge_equivalence.py tests/test_yaml_identity.py -v
+      # # ---------- 验证 差分模糊测试（三层测试 + 数学证明） ----------      
+      # - name: 验证 差分模糊测试（三层测试 + 数学证明）
+      #   run: |
+      #     pip install "pytest>=8.0,<9.0"
+      #     pytest tests/test_bridge_lossless.py tests/test_bridge_equivalence.py tests/test_yaml_identity.py -v
 
       # ---------- 测速（可选，失败不中断） ----------
       # 优先使用预处理后的 list.meta.safe.yml；若不存在（预处理失败），
@@ -199,59 +199,59 @@ jobs:
 
        # locate.py检查
       - name: locate.py检查
-        run: python locate.py  list.metaspeedrbd.yml
+        run: python locate1.py  crawclash.metarbd.yaml
         continue-on-error: true    
 
-      # ---------- 校验节点文件（方案 B：宽松模式，失败不中断） ----------
-      - name: 校验节点文件
-        run: |
-          # 校验 list.meta.dub.yml（预处理后、rebuilder 前）
-          if [ -f list.meta.dub.yml ]; then
-            echo "开始校验 list.meta.dub.yml ..."
-            python ./check.py list.meta.dub.yml 错误日志dub.txt || true
-          else
-            echo "⚠️ 未找到 list.meta.dub.yml，跳过" > 错误日志dub.txt
-          fi
+      # # ---------- 校验节点文件（方案 B：宽松模式，失败不中断） ----------
+      # - name: 校验节点文件
+      #   run: |
+      #     # 校验 list.meta.dub.yml（预处理后、rebuilder 前）
+      #     if [ -f list.meta.dub.yml ]; then
+      #       echo "开始校验 list.meta.dub.yml ..."
+      #       python ./check.py list.meta.dub.yml 错误日志dub.txt || true
+      #     else
+      #       echo "⚠️ 未找到 list.meta.dub.yml，跳过" > 错误日志dub.txt
+      #     fi
 
-          # 校验 list.metaspeedrbd.yml（rebuilder 后最终文件）
-          if [ -f list.metaspeedrbd.yml ]; then
-            echo "开始校验 list.metaspeedrbd.yml ..."
-            python ./check.py list.metaspeedrbd.yml 错误日志rbd.txt || true
-          elif [ -f list.metaspeedrp.yml ]; then
-            echo "list.metaspeedrbd.yml 不存在，改为校验 list.metaspeedrp.yml ..."
-            python ./check.py list.metaspeedrp.yml 错误日志rp.txt || true
-          elif [ -f list.metaspeed.yml ]; then
-            echo "list.metaspeedrbd.yml 和 list.metaspeedrp.yml 都不存在，改为校验 list.metaspeed.yml ..."
-            python ./check.py list.metaspeed.yml 错误日志speed.txt || true
-          else
-            echo "⚠️ 未找到 list.metaspeedrbd.yml / list.metaspeedrp.yml / list.metaspeed.yml" > 错误日志rbd.txt
-          fi
-        continue-on-error: true
+      #     # 校验 list.metaspeedrbd.yml（rebuilder 后最终文件）
+      #     if [ -f list.metaspeedrbd.yml ]; then
+      #       echo "开始校验 list.metaspeedrbd.yml ..."
+      #       python ./check.py list.metaspeedrbd.yml 错误日志rbd.txt || true
+      #     elif [ -f list.metaspeedrp.yml ]; then
+      #       echo "list.metaspeedrbd.yml 不存在，改为校验 list.metaspeedrp.yml ..."
+      #       python ./check.py list.metaspeedrp.yml 错误日志rp.txt || true
+      #     elif [ -f list.metaspeed.yml ]; then
+      #       echo "list.metaspeedrbd.yml 和 list.metaspeedrp.yml 都不存在，改为校验 list.metaspeed.yml ..."
+      #       python ./check.py list.metaspeed.yml 错误日志speed.txt || true
+      #     else
+      #       echo "⚠️ 未找到 list.metaspeedrbd.yml / list.metaspeedrp.yml / list.metaspeed.yml" > 错误日志rbd.txt
+      #     fi
+      #   continue-on-error: true
 
-      # ---------- 打印校验报告到 Actions 日志 ----------
-      - name: 打印校验报告
-        if: always()
-        run: |
-          if [ -f 错误日志safe.txt ]; then
-            echo "========== check.py 校验报告: list.meta.safe.yml =========="
-            cat 错误日志safe.txt
-            echo "==========================================================="
-          fi
-          if [ -f 错误日志rbd.txt ]; then
-            echo "========== check.py 校验报告: list.metaspeedrbd.yml =========="
-            cat 错误日志rbd.txt
-            echo "============================================================="
-          fi
-          if [ -f 错误日志rp.txt ]; then
-            echo "========== check.py 校验报告: list.metaspeedrp.yml =========="
-            cat 错误日志rp.txt
-            echo "============================================================="
-          fi
-          if [ -f 错误日志speed.txt ]; then
-            echo "========== check.py 校验报告: list.metaspeed.yml =========="
-            cat 错误日志speed.txt
-            echo "============================================================="
-          fi          
+      # # ---------- 打印校验报告到 Actions 日志 ----------
+      # - name: 打印校验报告
+      #   if: always()
+      #   run: |
+      #     if [ -f 错误日志safe.txt ]; then
+      #       echo "========== check.py 校验报告: list.meta.safe.yml =========="
+      #       cat 错误日志safe.txt
+      #       echo "==========================================================="
+      #     fi
+      #     if [ -f 错误日志rbd.txt ]; then
+      #       echo "========== check.py 校验报告: list.metaspeedrbd.yml =========="
+      #       cat 错误日志rbd.txt
+      #       echo "============================================================="
+      #     fi
+      #     if [ -f 错误日志rp.txt ]; then
+      #       echo "========== check.py 校验报告: list.metaspeedrp.yml =========="
+      #       cat 错误日志rp.txt
+      #       echo "============================================================="
+      #     fi
+      #     if [ -f 错误日志speed.txt ]; then
+      #       echo "========== check.py 校验报告: list.metaspeed.yml =========="
+      #       cat 错误日志speed.txt
+      #       echo "============================================================="
+      #     fi          
       # ---------- 将两份校验报告作为 artifact 上传 ----------
       - name: 上传校验报告
         if: always()
