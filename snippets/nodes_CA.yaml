@@ -1,41 +1,4 @@
 proxies:
-- name: CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%...
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.187.57
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #1'
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 104.17.22.231
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦_CA_加拿大 · proxy_pool:V2RayAu...
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦 CA SS-130 | free-nodes
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  port: 990
-  server: 79.127.200.169
-  type: ss
 - alterId: 0
   cipher: auto
   name: qilan.de | CA VMESS 5587994 | ...
@@ -46,11 +9,44 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: qilan.de | CA VMESS 3155844 | ...
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - cipher: rc4-md5
   name: qilan.de | CA 3624479 | 3.6MB/...
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 138.197.141.58
+  type: ss
+- cipher: aes-256-gcm
+  name: qilan.de | CA 249830 | 2.7MB/S...
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  password: Y6R9pAtvxxzmGC
+  port: 5601
+  server: 51.222.155.113
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
@@ -64,26 +60,22 @@ proxies:
   port: 445
   server: 51.222.12.127
   type: ss
-- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+- cipher: aes-256-gcm
+  name: 🇨🇦_CA_加拿大
+  password: vEY+Etsv/KTEM3vq
+  port: 8388
+  server: 167.17.179.87
+  type: ss
+- name: 🇨🇦CA加拿大丨yoyapai.com (2)
+  password: humanity
   port: 443
-  server: 216.152.147.152
-  type: trojan
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.74
+  server: 104.18.152.133
+  sni: www.ignitelimit.com
   type: trojan
 - name: 🇨🇦CA加拿大丨yoyapai.com
   password: humanity
   port: 443
   server: 104.18.152.208
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇨🇦CA加拿大丨yoyapai.com (2)
-  password: humanity
-  port: 443
-  server: 104.18.152.133
   sni: www.ignitelimit.com
   type: trojan
 - alterId: 0
@@ -160,11 +152,33 @@ proxies:
   server: 216.152.147.89
   sni: www.connectingpeoplewithgreatjobs.com
   type: trojan
+- name: CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 104.17.187.57
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #1'
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 104.17.22.231
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
 - name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #2'
   network: ws
   password: '!!str 666'
   port: 443
-  server: 104.18.33.209
+  server: 104.18.39.216
   sni: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
   type: trojan
   ws-opts:
@@ -175,7 +189,7 @@ proxies:
   network: ws
   password: '!!str 666'
   port: 443
-  server: 104.18.39.216
+  server: 104.18.33.209
   sni: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
   type: trojan
   ws-opts:
@@ -193,31 +207,18 @@ proxies:
     headers:
       Host: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
     path: /glasspanel/guest000_0_5de14443985f/
-- name: 🇨🇦 CA 10 → tg@nicevpn123
-  password: dGKXcHgs3P
-  port: 80
-  server: 23.227.60.186
-  skip-cert-verify: true
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦 CA 19 → tg@nicevpn123
-  network: ws
-  port: 8080
-  server: 23.227.39.24
-  tls: false
-  type: vmess
-  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
-  ws-opts:
-    headers:
-      Host: 23.227.39.24
-    path: /
 - name: 🇨🇦 CA 13 → tg@nicevpn123
   password: b17fa17d-13a0-4e8a-a398-8e549ea8b208
   port: 443
   server: 23.227.38.11
   skip-cert-verify: true
   sni: syndication-statutes-wanted-logo.trycloudflare.com
+  type: trojan
+- name: 🇨🇦 CA 10 → tg@nicevpn123
+  password: dGKXcHgs3P
+  port: 80
+  server: 23.227.60.186
+  skip-cert-verify: true
   type: trojan
 - alterId: 0
   cipher: auto
@@ -231,6 +232,19 @@ proxies:
   ws-opts:
     headers:
       Host: 23.227.38.23
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 CA 19 → tg@nicevpn123
+  network: ws
+  port: 8080
+  server: 23.227.39.24
+  tls: false
+  type: vmess
+  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
+  ws-opts:
+    headers:
+      Host: 23.227.39.24
     path: /
 - alterId: 0
   cipher: auto
@@ -259,22 +273,10 @@ proxies:
       Host: 23.227.38.22
     path: /
 - cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | F06147
-  password: itzvpn@321
-  port: 8388
-  server: 184.107.106.78
-  type: ss
-- cipher: aes-256-gcm
   name: CA 🇨🇦 | @Raydikalx | 810F88
   password: itzvpn@321
   port: 8388
   server: 192.99.151.230
-  type: ss
-- cipher: aes-128-gcm
-  name: IN 🇮🇳 | @Raydikalx | 6D99CA
-  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
-  port: 12502
-  server: 64.227.160.216
   type: ss
 - name: PL 🇵🇱 | @Raydikalx | D0CA74
   password: t5ZTZ0bYgRLNmJKv-Wg2wmsMx21s6RhX
@@ -282,46 +284,35 @@ proxies:
   server: 78.17.171.140
   sni: ra-p1.victorycloud.ru
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: CA加拿大(v2clash.blog 2026-11.25更...
-  network: ws
-  port: 80
-  server: 172.67.187.145
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed=2048
-- name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #5'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  sni: jiangjc.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: www.wto.org
-    path: /
 - cipher: aes-256-gcm
-  name: 🇨🇦_CA_加拿大
-  password: vEY+Etsv/KTEM3vq
-  port: 8388
-  server: 167.17.179.87
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  password: g5MeD6Ft3CWlJId
+  port: 5003
+  server: 51.222.155.32
   type: ss
+- name: 🇨🇦CA_23|881KB/s|T001-260618 [1...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.152
+  sni: learn.connectingpeoplewithgreatjobs.com
+  type: trojan
+- name: 🇨🇦CA_22|1.1MB/s|T001-260618 [1...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
+  sni: api.connectingpeoplewithgreatjobs.com
+  type: trojan
 - alterId: 0
   cipher: auto
-  name: KZ 🇰🇿 | @Raydikalx | 112CAC
+  name: '[175325] - 🇨🇦 Canada | @freene...'
   network: ws
-  port: 80
-  server: 3h-kazakhstan1.09vpn.com
-  tls: false
+  port: 443
+  server: node.socks5.kdns.fr
+  sni: former-investments-vip-gem.trycloudflare.com
+  tls: true
   type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  uuid: 1d24b4c4-95ed-4763-ab31-cfccb10df9a2
   ws-opts:
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
-    path: /
+      Host: former-investments-vip-gem.trycloudflare.com
+    path: /1d24b4c4-95ed-4763-ab31-cfccb10df9a2-vm
