@@ -1,11 +1,13 @@
 proxies:
-- name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 01
+- name: 🇪🇪EE_4|3.1MB/s
+  password: ''
   port: 9443
   server: 95.153.31.66
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
+  username: ''
 - name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 02
   password: ''
   port: 9443
@@ -96,7 +98,7 @@ proxies:
   udp: true
   username: ''
 - cipher: chacha20-ietf-poly1305
-  name: 🇪🇪EE_5|390KB/s|M003-260806 [2b...
+  name: 🇪🇪EE_5|506KB/s|M003-260806 [2b...
   password: 104243d8a410f4e54013b7fdb57c4b688d929c7b5b89e86b
   plugin: v2ray-plugin
   plugin-opts:
@@ -108,6 +110,24 @@ proxies:
   server: estonia.astroapps.io
   sub_tag: M003-260806
   type: ss
+  udp: true
+- name: 🇪🇪EE_4|907KB/s|K001-260618 [59...
+  password: ''
+  port: 9443
+  server: 95.153.32.2
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: 🇪🇪EE_1|616KB/s|R002-260618
+  port: 9443
+  server: 192.159.101.174
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
 - client-fingerprint: safari
   encryption: none
@@ -125,38 +145,8 @@ proxies:
   xhttp-opts:
     mode: auto
   xudp: true
-- name: 🇪🇪EE_3|1.1MB/s|K001-260618 [59...
-  password: ''
-  port: 9443
-  server: 95.153.32.2
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
-- name: 🇪🇪EE_3|593KB/s|R002-260618 [6b...
-  port: 9443
-  server: 192.159.101.174
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
 - client-fingerprint: chrome
-  name: '爱沙尼亚 001 #1'
-  network: xhttp
-  port: 443
-  server: 165.231.177.60
-  servername: cab-6b07048f.ferrin.uk
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-- client-fingerprint: chrome
-  name: '爱沙尼亚 003 #1'
+  name: '爱沙尼亚 002 #1'
   network: xhttp
   port: 443
   server: 107.150.93.43
@@ -182,7 +172,7 @@ proxies:
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🔥Join+Telegram:@Farah_VPN🟣 #133'
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #111'
   network: tcp
   port: 443
   reality-opts:
@@ -192,6 +182,34 @@ proxies:
   tls: true
   type: vless
   uuid: 4612258c-15e8-4459-a3b6-8b6571699c5f
+- alpn:
+  - http/1.1
+  name: '🇨🇦@FreakConfig #5'
+  network: ws
+  port: 443
+  server: 104.24.196.20
+  servername: freeceshi6.frii.site
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇪🇪05 | ⚡Telegram = t.me/ex_pro... #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs
+    short-id: '428ef87fd47a3a32'
+  server: 185.215.184.78
+  servername: dvizhok.su
+  tls: true
+  type: vless
+  uuid: 90157e25-cee1-4217-921e-91f300bc1a24
 - alpn:
   - h2
   - http/1.1
@@ -205,14 +223,83 @@ proxies:
   type: vless
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
 - client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | 009EE8
+  name: 🇪🇪EE_1|2.2MB/s
+  network: tcp
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: '8c5d1aac44870976'
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪EE_2|1.5MB/s
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: '8c5d1aac44870976'
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇪🇪EE_3|2.9MB/s
+  network: raw
+  packet-encoding: xudp
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: '8c5d1aac44870976'
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: NL 🇳🇱 | @Raydikalx | 5455EE
   network: tcp
   port: 23576
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-  server: 51.158.206.86
+  server: 51.158.206.29
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- cipher: aes-256-gcm
+  name: IT 🇮🇹 | @Raydikalx | C5ECEE
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: NL 🇳🇱 | @Raydikalx | 5148EE
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 51.158.206.80
   servername: fuck.rkn
   tls: true
   type: vless
@@ -234,18 +321,32 @@ proxies:
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | 5455EE
+  name: NL 🇳🇱 | @Raydikalx | 009EE8
   network: tcp
   port: 23576
   reality-opts:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
-  server: 51.158.206.29
+  server: 51.158.206.86
   servername: fuck.rkn
   tls: true
   type: vless
   udp: true
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: PL 🇵🇱 | @Raydikalx | 8EE74F
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: 'd52f9a703c9bf2d9'
+  server: 177.202.76.30
+  servername: lesson14.schoolpizorbz.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
 - client-fingerprint: chrome
   name: EE 🇪🇪 | @Raydikalx | 31CDF2
   network: xhttp
@@ -263,6 +364,20 @@ proxies:
     host: ee1.setlocation.top
     mode: auto
     path: /810011f9c542
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: EE 🇪🇪 | @Raydikalx | E5872F
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+    short-id: '8c5d1aac44870976'
+  server: 31.58.212.76
+  servername: frames.larchstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
 - client-fingerprint: chrome
   name: FI 🇫🇮 | @Raydikalx | 63EE8F
   network: xhttp
@@ -280,8 +395,36 @@ proxies:
     host: fi3.setlocation.top
     mode: auto
     path: /4c6a7f5ff99a
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 76abc13840ec
+  name: NL 🇳🇱 | @Raydikalx | 2D6EEE
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 2p1j0MkcII1A6YP0G_WBbebJLK19UByMc-1QwABiJlo
+    short-id: '2fb4dfb30416d611'
+  server: 13.141.37.66
+  servername: f5c43cg.nl2.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- name: EE 🇪🇪 | @Raydikalx | A5D38D
+  network: ws
+  port: 2083
+  server: 5.1.40.51
+  servername: onecloudstream.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: defca4fe-8922-40e6-8544-046b44ad2b4c
+  ws-opts:
+    headers:
+      Host: onecloudstream.com
+    path: /vless-ws
 - client-fingerprint: chrome
-  name: NL 🇳🇱 | @Raydikalx | 1EE631
+  name: PL 🇵🇱 | @Raydikalx | 28EE3A
   network: xhttp
   port: 443
   reality-opts:
@@ -297,6 +440,81 @@ proxies:
     host: www.samsung.com
     mode: auto
     path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: PL 🇵🇱 | @Raydikalx | 5EE46A
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
+    short-id: 'fa3ea655619a3e78'
+  server: 82.118.22.161
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+  name: EE 🇪🇪 | @Raydikalx | D3FD69
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: '50a749f0eccb628c'
+  server: 15b171g.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 'Tel@MARAMBASHI 🇪🇪 #6'
+  port: 443
+  server: 104.18.20.69
+  tls: false
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+- name: 'Tel@MARAMBASHI 🇪🇪 #7'
+  port: 443
+  server: 104.24.196.20
+  tls: false
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  grpc-opts: {}
+  name: 爱沙尼亚
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: '50a749f0eccb628c'
+  server: 15b171g.nl7.h1clayd.click
+  servername: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: true
+  sni: 15b171g.nl7.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇪🇪 EE | 77.83.198.104
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU
+    short-id: 'f8d0271b4b5f9efc'
+  server: 77.83.198.104
+  servername: www.apple.com
+  tls: true
+  type: vless
+  uuid: 9a597d68-6688-4046-bf24-a5a541e115e0
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 9d30d49278
@@ -311,6 +529,19 @@ proxies:
   tls: true
   type: vless
   uuid: 5edbcb44-8d04-4fa7-a587-bc5d60c24ca1
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[EE] Art.29 #1'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _hvd47UytqRrbVTiFFe2vwvWgeg4visStJQpj9xcGjM
+    short-id: '681c5f389bb35191'
+  server: 31.56.187.190
+  servername: wifi16.jzxc.digital
+  tls: true
+  type: vless
+  uuid: 2caf8de8-1d82-4908-ae95-ce2d28feda3e
 - client-fingerprint: chrome
   encryption: none
   name: 🇪🇪 003  | ⬇️ 36KB/s
@@ -328,19 +559,6 @@ proxies:
     host: ee-2e06d85dc0.shamanapp.online
     mode: stream-up
     path: /ShamanXHTTP2026
-- client-fingerprint: chrome
-  name: 🇪🇪EE_7
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: UZKrOusu0M0i3gnqDanh2yXXkTibNEjj41Hsvah2XlI
-  server: 132.243.65.0
-  servername: player.vimeo.com
-  tls: true
-  type: vless
-  uuid: 3bfaf855-a05a-482a-93d3-d66388c5506c
-  ws-opts:
-    path: /
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇪🇪
@@ -354,17 +572,3 @@ proxies:
   tls: true
   type: vless
   uuid: 2acc3742-c568-11f1-9902-a337233c6cda
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: neurex
-  name: 🇪🇪EE_6
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-    short-id: '27350908de933e09'
-  server: 185.174.135.219
-  servername: eeb.899themes.pro
-  tls: true
-  type: vless
-  uuid: ba373a70-295f-482d-a471-8bc17b54e23b
