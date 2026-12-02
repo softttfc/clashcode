@@ -1,28 +1,4 @@
 proxies:
-- cipher: aes-256-gcm
-  name: qilan.de | DE 3764339 | 2.5MB/...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 213.202.208.199
-  type: ss
-- name: qilan.de%20%7C%20DE%2036%20%7C...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.96
-  sni: 193.108.119.96
-  type: trojan
-- name: qilan.de%20%7C%20DE%20TROJAN%2...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  sni: www.iloverussia2026.com
-  type: trojan
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
-  type: ss
 - cipher: rc4-md5
   name: 🇩🇪DE_22|5.5MB/s|A004-260618 [0...
   password: 14fFPrbezE3HDZzsMOr6
@@ -64,6 +40,12 @@ proxies:
   password: XKFKl2rULjIp74
   port: 8008
   server: 185.226.172.8
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪DE_81|74KB/s|B007-260618 [33...
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
   type: ss
 - name: 🇩🇪DE_42|3.9MB/s|S004-260618 [3...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
@@ -122,6 +104,18 @@ proxies:
   port: 19999
   server: 57.129.83.85
   type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_90|673KB/s|A004-260618 [b...
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 213.202.208.199
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE_80|360KB/s|A004-260618 [c...
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 213.202.208.199
+  type: ss
 - name: DE%E5%BE%B7%E5%9B%BD%28v2clash...
   network: ws
   password: zhs000666
@@ -165,18 +159,6 @@ proxies:
     headers:
       Host: 185.135.9.208
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 870BAF
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: leviko-de9126.shopingggg.ir
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 1B9142
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  type: ss
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 00302A
@@ -192,14 +174,61 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '[175324] - 🇩🇪 Germany | @freen...'
-  network: ws
-  port: 16632
-  server: m.cnmjin.net
+  name: DE 🇩🇪 | @Raydikalx | 2B859B
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
   tls: false
   type: vmess
-  uuid: 2498a366-dd3c-4f0b-832c-f2df12f7ee27
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+- cipher: chacha20-ietf-poly1305
+  name: DE 🇩🇪 | @Raydikalx | 1B9142
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: 136.176.66.193
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: DE 🇩🇪 | @Raydikalx | 870BAF
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: leviko-de9126.shopingggg.ir
+  type: ss
+- name: 🇩🇪DE_38|3.6MB/s|B007-260618 [1...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  skip-cert-verify: true
+  sni: 193.108.119.78
+  type: trojan
+- name: 🇩🇪DE_30|3.4MB/s|A004-260618 [4...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.96
+  sni: learn.iloverussia2026.com
+  type: trojan
+- name: 🇩🇪DE_35|3.1MB/s|A004-260618 [5...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.193
+  sni: resources.iloverussia2026.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: DE德国(proxyqueen.top *王8月24节点分享...
+  network: ws
+  port: 8880
+  server: 185.16.110.212
+  sni: TG.WangCai2.s4.db-link02.top
+  tls: false
+  type: vmess
+  uuid: b209dfbf-6bb0-30b2-a77a-286e230466b5
   ws-opts:
     headers:
-      Host: 791f9b5b1318471268a2dc21098376cc.mobgslb.tbcache.com
-    path: /
+      Host: TG.WangCai2.s4.db-link02.top
+    path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
+- cipher: aes-256-gcm
+  name: DE 🇩🇪 | @Raydikalx | C25D0E
+  password: itzvpn@321
+  port: 8388
+  server: 178.162.254.38
+  type: ss
