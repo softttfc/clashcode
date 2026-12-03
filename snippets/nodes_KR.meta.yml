@@ -1,19 +1,14 @@
 proxies:
-- name: 🇰🇷 机场推荐:dafei.de 韩国 01
-  port: 1080
-  server: 183.106.215.208
-  type: socks5
-  udp: true
-- name: 🇰🇷 机场推荐:dafei.de 韩国 02
+- name: 🇰🇷KR_12|399KB/s|R002-260618 [4...
   port: 443
   server: 152.69.230.221
   skip-cert-verify: true
+  sni: 152.69.230.221
   sub_tag: R002-260618
   tls: true
   type: http
   udp: true
-  x-toolall-mihomo: true
-- name: 🇰🇷 机场推荐:dafei.de 韩国 03
+- name: 🇰🇷 机场推荐:dafei.de 韩国 02
   password: ''
   port: 1080
   server: 59.11.209.162
@@ -21,6 +16,12 @@ proxies:
   type: socks5
   udp: true
   username: ''
+- name: 🇰🇷 机场推荐:dafei.de 韩国 03
+  port: 1080
+  server: 183.106.215.208
+  sub_tag: R002-260618
+  type: socks5
+  udp: true
 - name: 🇰🇷KR韩國丨yoyapai.com
   network: ws
   port: 8880
@@ -79,15 +80,25 @@ proxies:
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   xudp: true
-- name: 🇰🇷KR_12|399KB/s|R002-260618 [4...
-  port: 443
-  server: 152.69.230.221
-  skip-cert-verify: true
-  sni: 152.69.230.221
-  sub_tag: R002-260618
-  tls: true
-  type: http
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_13|262KB/s|A004-260618 [7...
+  network: ws
+  packet-encoding: xudp
+  port: 80
+  server: 132.145.80.230
+  servername: 132.145.80.230
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
   udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+  xudp: true
 - alterId: '0'
   cipher: auto
   name: 🇰🇷KR_10|220KB/s|R002-260618 [9...
@@ -116,101 +127,9 @@ proxies:
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: KR韩国(mibei77.com 米贝节点分享)
-  port: 443
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: '9cab9354c40d5f68'
-  server: w.fugui.us
-  servername: w.fugui.us
-  skip-cert-verify: false
-  sni: w.fugui.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-- name: 🇰🇷KR_14|532KB/s|A001-260618 [0...
-  network: ws
-  packet-encoding: xudp
-  port: 25555
-  server: 152.69.226.63
-  sub_tag: A001-260618
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/60.0.3112.90 Safari/537.36
-    path: /
-  xudp: true
-- name: 🇰🇷KR_32|389KB/s|R002-260618 [0...
-  port: 443
-  server: 152.69.230.221
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- alpn:
-  - http/1.1
-  name: 🇰🇷KR_52|402KB/s|M003-260806 [2...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.114.98.0
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_42|123KB/s|M001-260618 [2...
-  password: qwerREWQ@@
-  port: 4652
-  server: p141.panda001.net
-  sub_tag: M001-260618
-  type: ss
-  udp: true
-- name: 🇰🇷KR_38|130KB/s|R002-260618 [5...
-  port: 1080
-  server: 183.106.215.208
-  sub_tag: R002-260618
-  type: socks5
-  udp: true
-- alpn:
-  - http/1.1
-  name: 🇰🇷KR_53|400KB/s|S004-260618 [8...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 188.114.98.0
-  servername: krd.80782636.xyz
-  sub_tag: S004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krd.80782636.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
-        Chrome/68.0.3440.106 Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇰🇷KR_29|755KB/s|M002-260618 [8...
+  name: 🇰🇷KR_1|210KB/s|M002-260618 [8c...
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -222,41 +141,11 @@ proxies:
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   xudp: true
-- client-fingerprint: chrome
-  name: 🇰🇷KR_51|295KB/s|B007-260618 [8...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.25.128.15
-  servername: krc.80782636.xyz
-  sub_tag: B007-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/31.0.1650.57 Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇰🇷KR_24|505KB/s|A004-260618 [9...
-  network: tcp
-  password: p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B
-  port: 56127
-  server: 154.90.62.70
-  skip-cert-verify: true
-  sni: 154.90.62.70
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
 - alpn:
   - ''
   alterId: '0'
   cipher: auto
-  name: 🇰🇷KR_49|373KB/s|M003-260806 [c...
+  name: 🇰🇷KR_3|303KB/s|M003-260806 [c2...
   network: tcp
   packet-encoding: xudp
   port: 8888
@@ -270,7 +159,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇰🇷KR_1|485KB/s|C002-260622
+  name: 🇰🇷KR_2|253KB/s|C002-260622 [ca...
   network: raw
   packet-encoding: xudp
   port: 443
@@ -284,7 +173,7 @@ proxies:
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇰🇷KR_50|331KB/s|M002-260618 [e...
+  name: 🇰🇷KR_5|277KB/s|M002-260618 [e2...
   network: raw
   packet-encoding: xudp
   port: 8888
@@ -296,92 +185,6 @@ proxies:
   udp: true
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
   xudp: true
-- client-fingerprint: chrome
-  name: 🇰🇷KR_26|503KB/s|A004-260618 [e...
-  network: tcp
-  password: p5jTPcffLgi4gaNOJd2KUTb9YEPBBD5B
-  port: 56127
-  server: 154.90.62.70
-  skip-cert-verify: true
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇰🇷KR_47|561KB/s|A001-260618 [f...
-  network: ws
-  packet-encoding: xudp
-  port: 8443
-  server: 131.186.22.95
-  servername: senflarelink-node-il65vh.pages.dev
-  sub_tag: A001-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-il65vh.pages.dev
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/57.0.2987.133 Safari/537.36
-    path: /flow=
-  xudp: true
-- cipher: aes-256-gcm
-  name: KR韩国(mibei77.com 米贝节点分享)_2
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇰🇷KR_52|403KB/s|M003-260806 [3...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 104.26.13.54
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1606 Build/MMB29M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-    path: /kw7x2mq9
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇰🇷KR_53|377KB/s|M003-260806 [9...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: 162.159.160.73
-  servername: krc.80782636.xyz
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krc.80782636.xyz
-      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
-        Chrome/12.0.742.100 Safari/534.30
-    path: /kw7x2mq9
-  xudp: true
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_1|524KB/s|A004-260618 [a2...
-  password: qwerREWQ@@
-  port: 4652
-  server: 218.237.185.234
-  sub_tag: A004-260618
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇰🇷 KR 1 → tg@nicevpn123
@@ -728,139 +531,13 @@ proxies:
   server: 13.125.19.50
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '韩国 001 #1'
-  network: ws
-  port: 443
-  server: 193.122.121.218
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 002 #1'
-  network: ws
-  port: 443
-  server: 193.122.113.203
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 003 #1'
-  network: ws
-  port: 443
-  server: 193.122.118.125
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 004 #1'
-  network: ws
-  port: 443
-  server: 193.122.115.51
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 005 #1'
-  network: ws
-  port: 443
-  server: 193.122.97.23
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 006 #1'
-  network: ws
-  port: 443
-  server: 193.122.119.53
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 007 #1'
-  network: ws
-  port: 443
-  server: 193.122.119.249
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 008 #1'
-  network: ws
-  port: 443
-  server: 193.122.111.23
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
-  ws-opts:
-    headers:
-      Host: www.jimengsro.cf
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 009 #1'
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /
 - client-fingerprint: chrome
   ech-opts:
     _dns: https://dns.alidns.com/dns-query
     enable: true
     query-server-name: cloudflare-ech.com
   encryption: none
-  name: '韩国 010 #1'
+  name: '韩国 001 #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -878,7 +555,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: '韩国 011 #1'
+  name: '韩国 002 #1'
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -890,7 +567,7 @@ proxies:
   udp: true
   uuid: e6d8d743-a9bc-48c9-be99-8f3cc94d16e1
   xudp: true
-- name: '韩国 012 #1'
+- name: '韩国 003 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -903,7 +580,7 @@ proxies:
     headers:
       Host: hhcm.hhxaf.cc.cd
     path: /
-- name: '韩国 013 #1'
+- name: '韩国 004 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -917,7 +594,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 014 #1'
+  name: '韩国 005 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -929,7 +606,7 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 015 #1'
+  name: '韩国 006 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -941,7 +618,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 016 #1'
+  name: '韩国 007 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -954,7 +631,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 017 #1'
+  name: '韩国 008 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -966,7 +643,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 018 #1'
+  name: '韩国 009 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -978,7 +655,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 019 #1'
+  name: '韩国 010 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -990,7 +667,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 020 #1'
+  name: '韩国 011 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 8443
@@ -1002,7 +679,7 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 021 #1'
+  name: '韩国 012 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -1014,7 +691,7 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 022 #1'
+  name: '韩国 013 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -1026,7 +703,7 @@ proxies:
       Host: hhcm.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 023 #1'
+  name: '韩国 014 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -1038,7 +715,7 @@ proxies:
       Host: tjsp.hhxaf.cc.cd
     path: /
 - client-fingerprint: chrome
-  name: '韩国 024 #1'
+  name: '韩国 015 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -1048,6 +725,131 @@ proxies:
   ws-opts:
     headers:
       Host: hhcm.hhxaf.cc.cd
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 016 #1'
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: '韩国 017 #1'
+  network: ws
+  port: 443
+  server: 193.122.121.218
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 018 #1'
+  network: ws
+  port: 443
+  server: 193.122.113.203
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 019 #1'
+  network: ws
+  port: 443
+  server: 193.122.118.125
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 020 #1'
+  network: ws
+  port: 443
+  server: 193.122.115.51
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 021 #1'
+  network: ws
+  port: 443
+  server: 193.122.97.23
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 022 #1'
+  network: ws
+  port: 443
+  server: 193.122.119.53
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 023 #1'
+  network: ws
+  port: 443
+  server: 193.122.119.249
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 024 #1'
+  network: ws
+  port: 443
+  server: 193.122.111.23
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
+  ws-opts:
+    headers:
+      Host: www.jimengsro.cf
     path: /
 - alterId: 0
   cipher: auto
@@ -1089,15 +891,9 @@ proxies:
     headers:
       Host: fullaccesstokoreannetsubnode1.azurewebsites.net
     path: /ws
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷 KR | 43.203.223.135
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 43.203.223.135
-  type: ss
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇰🇷29@exclavevpn #1'
+  name: 🇰🇷29@exclavevpn
   network: raw
   port: 443
   reality-opts:
@@ -1121,9 +917,18 @@ proxies:
   tls: true
   type: vless
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷 #4'
+  name: '🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷 #1'
   network: tcp
   port: 2053
   reality-opts:
@@ -1136,7 +941,7 @@ proxies:
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
 - alterId: 0
   cipher: auto
-  name: 🇰🇷_韩国 (6) - 123ms
+  name: 🇰🇷_韩国 - 136ms
   network: tcp
   port: 443
   server: 140.238.2.250
@@ -1145,7 +950,19 @@ proxies:
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
 - alterId: 0
   cipher: auto
-  name: 🇰🇷_韩国 (8) - 125ms
+  name: 🇰🇷235673 | ⚡️Telegram = t.me/S...
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: kr02.a0a.xyz
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷_韩国 (2) - 131ms
   network: tcp
   port: 80
   server: 217.142.138.61
@@ -1159,33 +976,39 @@ proxies:
   port: 6123
   server: 211.178.105.134
   type: ss
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇰🇷KR_2|118KB/s|M003-260806
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: 'ad9e6079'
-  server: 8.220.198.29
-  servername: www.cloudflare.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
-  xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR-43.203.223.135-0575
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 43.203.223.135
+  type: ss
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9F97A
+  name: KR 🇰🇷 | @Raydikalx | 168118
   network: tcp
-  port: 443
-  server: 140.238.2.250
+  port: 80
+  server: 217.142.138.61
   tls: false
   type: vmess
   udp: true
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 6B409E
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | ED5343
+  network: tcp
+  port: 8888
+  server: 146.56.112.110
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
 - alterId: 0
   cipher: auto
   name: KR 🇰🇷 | @Raydikalx | 7E8798
@@ -1196,62 +1019,6 @@ proxies:
   type: vmess
   udp: true
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | A99D73
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 9F3BE6
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: 132.145.80.230
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | C1BBF7
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 8BCBA1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
-    short-id: '9cab9354c40d5f68'
-  server: 43.155.208.90
-  servername: w.fugui.us
-  tls: true
-  type: vless
-  udp: true
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: KR 🇰🇷 | @Raydikalx | A7BFCE
@@ -1266,8 +1033,7 @@ proxies:
   type: vless
   udp: true
   uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
-- client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | E3B6CD
+- name: KR 🇰🇷 | @Raydikalx | C98ACA
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -1280,20 +1046,7 @@ proxies:
     headers:
       Host: 152.69.226.63
     path: /
-- name: KR 🇰🇷 | @Raydikalx | 9DAB90
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  servername: 152.69.226.63
-  tls: false
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers:
-      Host: 152.69.226.63
-    path: /
-- name: KR 🇰🇷 | @Raydikalx | 6913F7
+- name: KR 🇰🇷 | @Raydikalx | E820CB
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -1304,16 +1057,18 @@ proxies:
   ws-opts:
     path: /
 - client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | E820CB
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
+  name: KR 🇰🇷 | @Raydikalx | 914D4C
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: 'c78cf8492031bfb0'
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
   type: vless
   udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: KR 🇰🇷 | @Raydikalx | B37B15
@@ -1330,162 +1085,152 @@ proxies:
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-131.186.24.103-2557
+  name: 🇰🇷KR-193.122.118.125-0284
   network: ws
   port: 443
-  server: 131.186.24.103
+  server: 193.122.118.125
   servername: ''
   tls: true
   type: vmess
-  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
-  ws-opts:
-    path: /reffs7y26g0ua
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 0752C6
-  network: ws
-  port: 443
-  server: chuncheon02.zgjok.com
-  servername: chuncheon02.zgjok.com
-  tls: true
-  type: vmess
-  uuid: d1a1cb91-0f1f-41eb-a307-631bba00f1bb
+  uuid: c9d5f9f1-1bfd-4b12-97be-0fa3b05ab845
   ws-opts:
     headers:
-      Host: chuncheon02.zgjok.com
+      Host: www.jimengsro.cf
     path: /
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E90108
+  name: KR 🇰🇷 | @Raydikalx | 8A4C3F
   network: ws
-  port: 443
-  server: zwRcf79GExd13VGH.v.3dns.vip
-  servername: zwRcf79GExd13VGH.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: ad8685f2-5d17-411e-855c-1cc2ed5144a9
-  ws-opts:
-    headers:
-      Host: zwRcf79GExd13VGH.v.3dns.vip
-    path: /ws-vmess
-- cipher: chacha20-ietf-poly1305
-  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #2'
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷235673 | ⚡️Telegram = t.me/S...
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
+  port: 16617
+  server: d1eyz.xiaoyan.io
   tls: false
   type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
   ws-opts:
-    path: /cctv13.m3u8
-- name: '🇰🇷KR_1|1.3MB/s #1'
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- name: 🇰🇷KR_1|4.3MB/s
   port: 1080
   server: 59.11.209.162
   skip-cert-verify: true
   type: socks5
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #1 #1'
+  fingerprint: 896186feb20cb7403187a45ff3bd5ddc8bfbdd419d779d55d786189d36731a69
+  name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 43.203.223.135
+  server: 13.124.103.200
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇰🇷 韩国 | KOR #2'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+    short-id: 'e04a526b0b09c765'
+  server: 15.164.227.172
+  servername: api-prod.mkt.ponpish.kr
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
 - alterId: 0
   cipher: auto
-  name: 韩国
+  name: 🇰🇷_韩国 (4)
   network: ws
   port: 80
   server: 132.145.80.230
-  servername: 132.145.80.230
-  skip-cert-verify: true
-  sni: 132.145.80.230
+  skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
   uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
-    headers:
-      Host: 132.145.80.230
     path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
-  name: 韩国 (2)
+  name: 🇰🇷_韩国
   port: 443
   server: 140.238.2.250
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷_韩国 (2)
+  port: 80
+  server: 217.142.138.61
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 韩国 (3)
+  name: 🇰🇷_韩国 (3)
   port: 443
   reality-opts:
     public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
     short-id: '9cab9354c40d5f68'
   server: 43.155.208.90
   servername: w.fugui.us
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: w.fugui.us
   tls: true
   type: vless
   udp: true
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+- client-fingerprint: firefox
+  name: '[KR] Art.29'
+  network: ws
+  port: 8443
+  server: 140.245.78.119
+  servername: senflarelink-node-4ov84o.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+    path: /flow=
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇰🇷 韩国 | KOR
+  name: 🇰🇷 韩国|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: 'e04a526b0b09c765'
-  server: 43.202.37.145
-  servername: www.nuuen.com
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: 'bd4d01addd9e9d51'
+  server: 107.149.126.16
+  servername: www.52pk.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷 韩国 | KOR 2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 43.202.37.145
-  type: ss
-  udp: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: 🇰🇷 韩国 | KOR 3
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 43.202.37.145
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- name: 🇰🇷
+  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷_韩国 (4) - 136ms
   network: ws
-  port: 8880
-  server: 104.17.144.29
+  port: 80
+  server: 132.145.80.230
   tls: false
-  type: vless
-  uuid: 81d55675-8570-4b40-9a77-3125339a0f86
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
     headers:
-      Host: spring-sound-8d8e.36-9ff.workers.dev
-    path: /pyip=ProxyIP.KR.CMLiussss.net
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
 - client-fingerprint: chrome
-  name: '🇰🇷 #1'
+  name: 🇰🇷
   network: ws
   port: 25524
   server: 116.93.199.28
@@ -1498,3 +1243,14 @@ proxies:
     headers:
       Host: ylnhh.cc.cd
     path: /Telegram🇨🇳@WangCai2
+- name: '🇰🇷 #1'
+  network: ws
+  port: 8880
+  server: 104.17.144.29
+  tls: false
+  type: vless
+  uuid: 81d55675-8570-4b40-9a77-3125339a0f86
+  ws-opts:
+    headers:
+      Host: spring-sound-8d8e.36-9ff.workers.dev
+    path: /pyip=ProxyIP.KR.CMLiussss.net
