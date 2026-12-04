@@ -1,26 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪 德国2
-  network: ws
-  port: 8443
-  server: 49.13.31.189
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 德国_1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 77HTpkO_F3cUfA5Trka3eSh8V18atRMLyclGqZ__8C8
-    short-id: '!!str b73c53b18b65dd90'
-  server: 189.24.82.30
-  tls: true
-  type: vless
-  uuid: b354463f-ac84-422e-9a26-556c81ba001c
 - encryption: none
   name: 德国_8AF419
   network: ws
@@ -75,19 +53,6 @@ proxies:
   tls: true
   type: vless
   uuid: 3bb9bbf8-3972-4b85-8b8a-7cfa8ac6acb9
-- client-fingerprint: ios
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 德国_4C1ACE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: '!!str 6976d670818644cc'
-  server: 4935e4t.de25.h1clayd.click
-  tls: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
 - client-fingerprint: chrome
   encryption: none
   name: 德国_45BE08
@@ -103,6 +68,32 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
+  name: 德国_5915B7
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+    short-id: '!!str 8d0d0679f42ffd98'
+  server: 136.148.208.221
+  tls: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 德国_4C1ACE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '!!str 6976d670818644cc'
+  server: 4935e4t.de25.h1clayd.click
+  tls: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
   name: 德国_7C68ED
   network: tcp
   port: 443
@@ -113,6 +104,53 @@ proxies:
   tls: true
   type: vless
   uuid: bc93a03d-13b5-0004-8ee7-d50c11459dab
+- name: DE%E5%BE%B7%E5%9B%BD%28v2clash...
+  network: ws
+  password: zhs000666
+  port: 443
+  server: 164.92.228.56
+  sni: 666-4sd.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 666-4sd.pages.dev
+    path: /?ed=2560&proxyip=ts.hpc.tw
+- alterId: 0
+  cipher: auto
+  name: DE德国(proxyqueen.top *王8月24节点分享...
+  network: ws
+  port: 8880
+  server: 185.16.110.212
+  sni: TG.WangCai2.s4.db-link02.top
+  tls: false
+  type: vmess
+  uuid: b209dfbf-6bb0-30b2-a77a-286e230466b5
+  ws-opts:
+    headers:
+      Host: TG.WangCai2.s4.db-link02.top
+    path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪 德国2
+  network: ws
+  port: 8443
+  server: 49.13.31.189
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪 德国
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 77HTpkO_F3cUfA5Trka3eSh8V18atRMLyclGqZ__8C8
+    short-id: '!!str b73c53b18b65dd90'
+  server: 189.24.82.30
+  tls: true
+  type: vless
+  uuid: b354463f-ac84-422e-9a26-556c81ba001c
 - encryption: none
   name: 🇩🇪DE_101|1003KB/s|M002-260618 ...
   network: ws
@@ -136,6 +174,13 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪DE_38|3.6MB/s|B007-260618 [1...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
+  skip-cert-verify: true
+  sni: 193.108.119.78
+  type: trojan
 - name: 🇩🇪DE_128|4.4MB/s|M003-260806 [...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
@@ -163,18 +208,23 @@ proxies:
   port: 8008
   server: 185.226.172.8
   type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_105|127KB/s|M003-260806 [...
+  network: ws
+  port: 8443
+  server: 104.17.70.206
+  tls: true
+  type: vless
+  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪DE_81|74KB/s|B007-260618 [33...
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16
   type: ss
-- name: 🇩🇪DE_42|3.9MB/s|S004-260618 [3...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.134
-  sni: api.iloverussia2026.com
-  type: trojan
 - encryption: none
   name: 🇩🇪DE_100|1.2MB/s|M003-260806 [...
   network: ws
@@ -183,6 +233,12 @@ proxies:
   tls: false
   type: vless
   uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- name: 🇩🇪DE_42|3.9MB/s|S004-260618 [3...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.134
+  sni: api.iloverussia2026.com
+  type: trojan
 - encryption: mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw
   name: 🇩🇪DE_118|2.1MB/s|M003-260806 [...
   network: tcp
@@ -197,6 +253,12 @@ proxies:
   port: 8080
   server: 169.150.210.233
   type: ss
+- name: 🇩🇪DE_30|3.4MB/s|A004-260618 [4...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.96
+  sni: learn.iloverussia2026.com
+  type: trojan
 - client-fingerprint: chrome
   encryption: none
   name: 🇩🇪DE_97|2.1MB/s|S004-260618 [4...
@@ -212,6 +274,12 @@ proxies:
   port: 19999
   server: 193.108.116.98
   type: ss
+- name: 🇩🇪DE_35|3.1MB/s|A004-260618 [5...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.193
+  sni: resources.iloverussia2026.com
+  type: trojan
 - name: 🇩🇪DE_58|3.5MB/s|S004-260618 [5...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
@@ -333,35 +401,26 @@ proxies:
   tls: false
   type: vless
   uuid: d1ec39e3-ad7b-4b65-9f65-813696f9a04e
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
 - alpn:
   - http/1.1
   client-fingerprint: firefox
   encryption: none
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   network: ws
   port: 443
   server: 81.200.158.26
   tls: true
   type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_9|1.6MB/s
-  network: ws
-  port: 2083
-  server: 172.67.74.177
-  tls: true
-  type: vless
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_9|2.8MB/s
-  network: ws
-  port: 2083
-  server: 172.67.67.89
-  tls: true
-  type: vless
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
 - client-fingerprint: edge
   encryption: none
   flow: xtls-rprx-vision
@@ -400,49 +459,36 @@ proxies:
   tls: true
   type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_8|2.3MB/s
+  network: ws
+  port: 8443
+  server: 104.21.62.113
+  tls: true
+  type: vless
+  uuid: cbfdab46-e183-4cc3-bab9-df954c8c601e
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_7|2.7MB/s
+  network: tcp
+  port: 8080
+  reality-opts:
+    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
+    short-id: '!!str eb11f7630faaaf60'
+  server: fdn8.gmax12.ir
+  tls: true
+  type: vless
+  uuid: a49844f1-3e0e-46b9-a156-d2343a001ece
 - encryption: mlkem768x25519plus.native.0rtt.7cEi3EYubZPwXl754zAXJkMQRhE95FMPVVhP8613QEA
-  name: 🇩🇪DE_2|3.1MB/s
+  name: 🇩🇪DE_1|1.1MB/s_1
   network: ws
   port: 2052
   server: quirivoo.ir
   tls: false
   type: vless
   uuid: dc780059-8b89-42d1-94eb-1c1d1bbbdd2f
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_12|4.6MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-  server: bridge.funky-monkey.app
-  tls: true
-  type: vless
-  uuid: ea759639-a58c-4c46-8e0b-4cc834bf6658
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_15|2.9MB/s
-  network: ws
-  port: 443
-  server: 35.210.99.51
-  tls: true
-  type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-- name: DE%E5%BE%B7%E5%9B%BD%28v2clash...
-  network: ws
-  password: zhs000666
-  port: 443
-  server: 164.92.228.56
-  sni: 666-4sd.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 666-4sd.pages.dev
-    path: /?ed=2560&proxyip=ts.hpc.tw
 - alterId: 0
   cipher: auto
   name: 🇩🇪 DE 16 → tg@nicevpn123
@@ -475,19 +521,12 @@ proxies:
     headers:
       Host: 185.135.9.208
     path: /
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 7E2642
-  network: tcp
+- cipher: chacha20-ietf-poly1305
+  name: DE 🇩🇪 | @Raydikalx | 1B9142
+  password: SWBJ2eOCrLJkAAA
   port: 443
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: '!!str 29ec2393169cc890'
-  server: 201.4.100.9
-  tls: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  server: 136.176.66.193
+  type: ss
 - client-fingerprint: edge
   encryption: none
   flow: xtls-rprx-vision
@@ -501,19 +540,28 @@ proxies:
   tls: true
   type: vless
   uuid: 33f3c1ee-f026-4f3f-bed3-8c7c01de8a96
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 3296E7
+  name: DE 🇩🇪 | @Raydikalx | 7E2642
   network: tcp
-  port: 47443
+  port: 443
   reality-opts:
-    public-key: 2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8
-    short-id: '!!str 73c41be2'
-  server: 135.126.21.141
+    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
+    short-id: '!!str 29ec2393169cc890'
+  server: 201.4.100.9
   tls: true
   type: vless
-  uuid: 976f82d9-0e6b-40ed-9c09-cafd06c4bc98
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 2B859B
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  tls: false
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -530,31 +578,6 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 2D5241
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc
-    short-id: '!!str b07db271aacb7c23'
-  server: leviko-de6079.shopingggg.ir
-  tls: true
-  type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-- client-fingerprint: chrome
-  encryption: none
-  name: DE 🇩🇪 | @Raydikalx | D813A4
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo
-    short-id: '!!str 2fa414c6dd1189db'
-  server: 89.163.239.238
-  tls: true
-  type: vless
-  uuid: 02974d2b-518f-4f95-91cc-b145b6e4805e
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
   name: DE 🇩🇪 | @Raydikalx | BC51EA
   network: tcp
   port: 443
@@ -565,22 +588,12 @@ proxies:
   tls: true
   type: vless
   uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 8DB263
-  network: ws
-  port: 80
-  server: ov-germany1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-- encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 2030D6
-  network: ws
-  port: 80
-  server: 57.129.41.216
-  tls: false
-  type: vless
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+- cipher: aes-256-gcm
+  name: DE 🇩🇪 | @Raydikalx | C25D0E
+  password: itzvpn@321
+  port: 8388
+  server: 178.162.254.38
+  type: ss
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 00302A
@@ -594,26 +607,32 @@ proxies:
     headers:
       Host: 91.107.169.224
     path: /
-- encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 7F4486
-  network: ws
-  port: 80
-  server: ov-germany1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 18535741-e8b3-4b43-9348-785b55936751
 - client-fingerprint: chrome
   encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 605606
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | 3296E7
+  network: tcp
+  port: 47443
+  reality-opts:
+    public-key: 2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8
+    short-id: '!!str 73c41be2'
+  server: 135.126.21.141
+  tls: true
+  type: vless
+  uuid: 976f82d9-0e6b-40ed-9c09-cafd06c4bc98
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | D2858D
   network: tcp
   port: 443
   reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: '!!str e572b6579ea525d4'
-  server: 153.56.229.218
+    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
+    short-id: '!!str '
+  server: 93.123.101.198
   tls: true
   type: vless
-  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
+  uuid: a346c521-7a7f-452b-9356-a4893feb5982
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -627,193 +646,26 @@ proxies:
   tls: true
   type: vless
   uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 2B859B
-  network: tcp
-  port: 4443
-  server: 178.105.180.142
-  tls: false
-  type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
 - client-fingerprint: chrome
   encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 460F24
-  network: ws
-  port: 993
-  server: 91.107.182.189
+  name: DE 🇩🇪 | @Raydikalx | 605606
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: '!!str e572b6579ea525d4'
+  server: 153.56.229.218
   tls: true
   type: vless
-  uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
+  uuid: ba0dbd83-3569-46dc-bc3d-ef6e58ffc97b
 - encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 3D098E
+  name: DE 🇩🇪 | @Raydikalx | 8DB263
   network: ws
   port: 80
   server: ov-germany1.09vpn.com
   tls: false
   type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-- cipher: chacha20-ietf-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 1B9142
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: 136.176.66.193
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 870BAF
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: leviko-de9126.shopingggg.ir
-  type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪 德国
-  network: ws
-  port: 8443
-  server: 178.104.77.229
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪 DE VLESS-1496 | free-nodes
-  network: tcp
-  port: 443
-  server: 185.230.162.56
-  tls: true
-  type: vless
-  uuid: 41f4cb15-5a3f-3934-89fe-b4177146adf4
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 德国_5915B7
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
-    short-id: '!!str 8d0d0679f42ffd98'
-  server: 136.148.208.221
-  tls: true
-  type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_105|127KB/s|M003-260806 [...
-  network: ws
-  port: 8443
-  server: 104.17.70.206
-  tls: true
-  type: vless
-  uuid: 3692de53-42e6-4aed-a522-40ec355dcd2f
-- name: 🇩🇪DE_38|3.6MB/s|B007-260618 [1...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  skip-cert-verify: true
-  sni: 193.108.119.78
-  type: trojan
-- name: 🇩🇪DE_30|3.4MB/s|A004-260618 [4...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.96
-  sni: learn.iloverussia2026.com
-  type: trojan
-- name: 🇩🇪DE_35|3.1MB/s|A004-260618 [5...
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.193
-  sni: resources.iloverussia2026.com
-  type: trojan
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪 德国 | DEU
-  network: grpc
-  port: 443
-  server: 179.254.166.8
-  tls: true
-  type: vless
-  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_8|2.3MB/s
-  network: ws
-  port: 8443
-  server: 104.21.62.113
-  tls: true
-  type: vless
-  uuid: cbfdab46-e183-4cc3-bab9-df954c8c601e
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇩🇪DE_7|2.7MB/s
-  network: tcp
-  port: 8080
-  reality-opts:
-    public-key: tIQQp41fRrliguh9hOjPdKHkR5P_tFHqfhpHU_SKazc
-    short-id: '!!str eb11f7630faaaf60'
-  server: fdn8.gmax12.ir
-  tls: true
-  type: vless
-  uuid: a49844f1-3e0e-46b9-a156-d2343a001ece
-- alterId: 0
-  cipher: auto
-  name: DE德国(proxyqueen.top *王8月24节点分享...
-  network: ws
-  port: 8880
-  server: 185.16.110.212
-  sni: TG.WangCai2.s4.db-link02.top
-  tls: false
-  type: vmess
-  uuid: b209dfbf-6bb0-30b2-a77a-286e230466b5
-  ws-opts:
-    headers:
-      Host: TG.WangCai2.s4.db-link02.top
-    path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 481E00
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: '!!str 457fab2ac885dbe0'
-  server: 78.17.215.141
-  tls: true
-  type: vless
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
-- client-fingerprint: safari
-  encryption: none
-  flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 8A58E5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU
-    short-id: '!!str 9735c9b8cc6b0277'
-  server: 153.56.229.123
-  tls: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-- client-fingerprint: edge
-  encryption: none
-  flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | 4920EC
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: '!!str 10e6b484e4ec'
-  server: 152.53.182.222
-  tls: true
-  type: vless
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
 - client-fingerprint: chrome
   encryption: none
   name: DE 🇩🇪 | @Raydikalx | C7E227
@@ -823,18 +675,22 @@ proxies:
   tls: true
   type: vless
   uuid: 881ae950-6a86-491e-aa90-7087d243637c
-- client-fingerprint: firefox
-  encryption: none
-  name: NL 🇳🇱 | @Raydikalx | DE88F8
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: rFlgELqjJIipJVkXwK3-o1dWm27lnRRpTTc-zTpu7jc
-    short-id: '!!str cf582b0f1496cbdd'
-  server: 13.141.37.218
-  tls: true
+- encryption: none
+  name: DE 🇩🇪 | @Raydikalx | 3D098E
+  network: ws
+  port: 80
+  server: ov-germany1.09vpn.com
+  tls: false
   type: vless
-  uuid: cfe9ba69-d3a8-4fc5-bca9-a9d5d3ce277f
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+- encryption: none
+  name: DE 🇩🇪 | @Raydikalx | 2030D6
+  network: ws
+  port: 80
+  server: 57.129.41.216
+  tls: false
+  type: vless
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
 - client-fingerprint: chrome
   encryption: none
   name: DE 🇩🇪 | @Raydikalx | 2B717B
@@ -860,15 +716,9 @@ proxies:
   tls: true
   type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-- cipher: aes-256-gcm
-  name: DE 🇩🇪 | @Raydikalx | C25D0E
-  password: itzvpn@321
-  port: 8388
-  server: 178.162.254.38
-  type: ss
 - client-fingerprint: chrome
   encryption: none
-  name: DE 🇩🇪 | @Raydikalx | DA5F90
+  name: DE 🇩🇪 | @Raydikalx | 732432
   network: grpc
   port: 8444
   reality-opts:
@@ -878,28 +728,309 @@ proxies:
   tls: true
   type: vless
   uuid: 43add026-128a-47d3-a403-b3875b4638db
+- alterId: 0
+  cipher: auto
+  name: DE德国(v2clash.blog 2026-11.22更新...
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  tls: false
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers:
+      Host: 168.110.63.247
+    path: /vless
+- encryption: none
+  name: 🇩🇪DE_98|515KB/s|A004-260618 [6...
+  network: ws
+  port: 2052
+  server: 172.64.150.43
+  tls: false
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪 德国 | DEU 3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+  server: 46.247.109.135
+  tls: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_7|1.5MB/s
+  network: ws
+  port: 443
+  server: 172.67.67.178
+  tls: true
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_1|1.3MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: main.novaencrypt.com
+  tls: true
+  type: vless
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+- client-fingerprint: edge
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇩🇪DE_2|1.0MB/s
+  network: tcp
+  port: 24443
+  reality-opts:
+    public-key: bi6nc3_PcMa3ZxOkUH87JrRz8E7yiBJpv6Qnr46HCDY
+    short-id: '!!str 4098a82e9c343413'
+  server: 45.141.76.216
+  tls: true
+  type: vless
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_3|1.1MB/s
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: _wDeY8MJpq1lLCBqD8y7nL_R0ajK8ha8hH3xR0ARnGs
+    short-id: '!!str a2c90a606765ae2f'
+  server: 88.216.211.210
+  tls: true
+  type: vless
+  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_8|4.1MB/s
+  network: ws
+  port: 443
+  server: 172.67.74.177
+  tls: true
+  type: vless
+  uuid: e53eacb6-cd30-4964-a57c-febcb5151b98
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_5|2.3MB/s
+  network: ws
+  port: 443
+  server: mybb.com
+  tls: true
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_6|3.1MB/s
+  network: ws
+  port: 2053
+  server: 172.67.65.56
+  tls: true
+  type: vless
+  uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇩🇪DE_7|2.4MB/s
+  network: ws
+  port: 443
+  server: 104.24.30.89
+  tls: true
+  type: vless
+  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
+- encryption: none
+  name: 🇩🇪DE_16|3.2MB/s
+  network: ws
+  port: 8080
+  server: 104.25.0.1
+  tls: false
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+- cipher: chacha20-ietf-poly1305
+  name: DE 🇩🇪 | @Raydikalx | B6322B
+  password: sEGndYhnZ6RdJhJeXqeWuw
+  port: 23272
+  server: 5.61.37.19
+  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: DE 🇩🇪 | @Raydikalx | FC8D07
+  network: tcp
+  port: 49313
+  server: 159.195.207.238
+  tls: false
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: DE 🇩🇪 | @Raydikalx | D2858D
+  name: DE 🇩🇪 | @Raydikalx | 4941C3
   network: tcp
   port: 443
   reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: '!!str '
-  server: 93.123.101.198
+    public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+    short-id: '!!str db04ce8bdb8900f1'
+  server: 185.134.203.106
   tls: true
   type: vless
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | ABABB6
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg
+    short-id: '!!str f7d0420b8ab26060'
+  server: 130.78.19.152
+  tls: true
+  type: vless
+  uuid: 3d4f34be-7048-4242-ae64-7827a494e13a
+- client-fingerprint: chrome
+  encryption: none
+  name: DE 🇩🇪 | @Raydikalx | 7AA7AE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
+    short-id: '!!str '
+  server: 194.15.36.61
+  tls: true
+  type: vless
+  uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | 0788DE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+    short-id: '!!str d16188300cd57a53'
+  server: 31.56.18.99
+  tls: true
+  type: vless
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+- client-fingerprint: safari
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | E2CDFD
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: '!!str 10e6b484e4ec'
+  server: 152.53.182.222
+  tls: true
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | 0A383D
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
+    short-id: '!!str d7f53772804d2cd0'
+  server: de1.0a0.uk
+  tls: true
+  type: vless
+  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | 646109
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
+    short-id: '!!str d7f53772804d2cd0'
+  server: 202.61.246.28
+  tls: true
+  type: vless
+  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
 - client-fingerprint: firefox
   encryption: none
-  name: DE 🇩🇪 | @Raydikalx | 65866A
+  name: DE 🇩🇪 | @Raydikalx | 062CE0
+  network: ws
+  port: 8443
+  server: 45.77.53.182
+  tls: true
+  type: vless
+  uuid: b90573a6-2b08-44e3-b383-217c2b3987fb
+- client-fingerprint: firefox
+  encryption: none
+  name: DE 🇩🇪 | @Raydikalx | 7321E4
+  network: grpc
+  port: 443
+  server: 193.58.121.110
+  tls: true
+  type: vless
+  uuid: 0b5b95e6-2bf7-4e54-adf3-f0c5f718e4eb
+- client-fingerprint: chrome
+  encryption: none
+  name: DE 🇩🇪 | @Raydikalx | 9FABD4
+  network: ws
+  port: 8443
+  server: kp09bn7y.easyiran.org
+  tls: true
+  type: vless
+  uuid: b90573a6-2b08-44e3-b383-217c2b3987fb
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | F7BBF2
   network: tcp
   port: 443
   reality-opts:
-    public-key: 4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8
-    short-id: '!!str ec77cd113fc57140'
-  server: 109.176.202.177
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '!!str 6976d670818644cc'
+  server: 185.255.115.118
   tls: true
   type: vless
-  uuid: 5f06d628-56ac-49d0-ad60-99f185796a19
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NL 🇳🇱 | @Raydikalx | 4AFDE3
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '!!str 6976d670818644cc'
+  server: 150.251.143.253
+  tls: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | D04611
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: '!!str 6976d670818644cc'
+  server: 185.255.115.103
+  tls: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: DE 🇩🇪 | @Raydikalx | 096D1F
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: '!!str abcdef'
+  server: 45.129.242.56
+  tls: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
