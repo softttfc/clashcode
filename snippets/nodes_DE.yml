@@ -15,6 +15,15 @@ proxies:
     headers:
       HOST: node4.rtxconfigz.com
     path: /@Malinda6104
+- cipher: aes-256-gcm
+  name: 🇮🇹_意大利 (7)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE德国
@@ -25,29 +34,21 @@ proxies:
   type: vmess
   udp: true
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-- cipher: aes-256-gcm
-  name: DE 🇩🇪 | @Raydikalx | D27672
-  password: XKFKl2rULjIp74
-  port: 8008
-  server: 185.226.172.8
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪DE_3|125KB/s|B007-260618 [33...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: 🇩🇪DE_5|159KB/s|B007-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 185.177.229.95
+  servername: xmfhlpy.com
   sub_tag: B007-260618
-  type: ss
+  tls: true
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE_1|221KB/s|C001-260618
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.204.18
-  sub_tag: C001-260618
-  type: ss
-  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: '0'
   cipher: auto
   name: 🇩🇪DE_33|239KB/s|M003-260806 [2...
@@ -70,29 +71,6 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- cipher: rc4-md5
-  name: 🇩🇪DE_1|302KB/s|A004-260618 [09...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.20.147
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇩🇪DE_15|502KB/s|B007-260618 [5...
-  network: tcp
-  packet-encoding: xudp
-  port: 1270
-  server: 193.108.117.61
-  servername: xmfhlpy.com
-  sub_tag: B007-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇩🇪 DE 1 → tg@nicevpn123
   password: 36ZCHeabUSfKjfQEvJ4HDV
@@ -519,21 +497,21 @@ proxies:
   server: 217.182.198.219
   type: ss
   udp: true
-- name: '德国 004 #1'
+- name: '德国 003 #1'
   network: tcp
   password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
   port: 443
   server: 92.119.35.120
   skip-cert-verify: false
   type: trojan
-- name: '德国 005 #1'
+- name: '德国 004 #1'
   network: tcp
   password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
   port: 443
   server: 92.119.35.130
   skip-cert-verify: false
   type: trojan
-- name: '德国 006 #1'
+- name: '德国 005 #1'
   network: tcp
   password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
   port: 443
@@ -541,7 +519,7 @@ proxies:
   skip-cert-verify: false
   type: trojan
 - client-fingerprint: chrome
-  name: '德国 007 #1'
+  name: '德国 006 #1'
   network: tcp
   password: LYaEYwjN8LjWTRJdCCTzW7V6gK7atJVu
   port: 9443
@@ -549,7 +527,7 @@ proxies:
   skip-cert-verify: false
   sni: de-1.hysteria.ltd
   type: trojan
-- name: '德国 008 #1'
+- name: '德国 007 #1'
   network: tcp
   password: aR9EJWEB2Jp3m6xKJK=Ct7kLyqFSU-iDBR
   port: 443
@@ -559,7 +537,7 @@ proxies:
 - alterId: 0
   cipher: aes-128-gcm
   client-fingerprint: chrome
-  name: '德国 009 #1'
+  name: '德国 008 #1'
   network: tcp
   port: 1234
   server: 141.95.65.9
@@ -571,21 +549,44 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '德国 011 #1'
+  network: tcp
+  port: 2053
+  server: 178.63.237.158
+  skip-cert-verify: true
+  type: vmess
+  uuid: 2d4dd672-180f-415c-9035-e2fc461dd95a
+- alterId: 64
+  cipher: auto
   name: '德国 012 #1'
-  network: ws
+  network: tcp
+  port: 31484
+  server: 168.119.107.162
+  skip-cert-verify: true
+  type: vmess
+  uuid: 943961b8-4e27-4bdf-a048-c2f724f542fb
+- alterId: 0
+  cipher: aes-128-gcm
+  name: '德国 013 #1'
+  network: tcp
   port: 443
-  server: sgp.kapok.buzz
+  server: 46.183.187.73
+  skip-cert-verify: true
+  type: vmess
+  uuid: 92a048ec-a160-497e-8069-c2e902626d7a
+- alterId: 0
+  cipher: auto
+  name: '德国 014 #1'
+  network: tcp
+  port: 2083
+  server: 5.75.197.183
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: c1bac6b8-934a-44e2-9cf2-ee0db1fc1c85
-  ws-opts:
-    headers:
-      Host: sgp.kapok.buzz
-    path: /4befdd8a6/
+  uuid: d9360844-7c6c-45bf-b0c1-00332f2aae86
 - alterId: 0
   cipher: auto
-  name: '德国 013 #1'
+  name: '德国 015 #1'
   network: ws
   port: 443
   server: 8.209.69.168
@@ -599,7 +600,7 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: '德国 014 #1'
+  name: '德国 016 #1'
   network: ws
   port: 443
   server: 8.209.71.58
@@ -613,7 +614,7 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: '德国 015 #1'
+  name: '德国 017 #1'
   network: ws
   port: 443
   server: 8.209.83.209
@@ -627,7 +628,7 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: '德国 016 #1'
+  name: '德国 018 #1'
   network: ws
   port: 443
   server: 8.209.104.230
@@ -641,7 +642,78 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: '德国 017 #1'
+  name: '德国 019 #1'
+  network: tcp
+  port: 2083
+  server: 91.107.149.64
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 90a8b839-feea-43a9-9554-9b4ad5ead3e2
+- alterId: 0
+  cipher: auto
+  name: '德国 020 #1'
+  network: tcp
+  port: 80
+  server: 128.140.109.232
+  skip-cert-verify: true
+  type: vmess
+  uuid: 05a178f9-e6ba-4006-93d7-3d980cdc3a76
+- alterId: 0
+  cipher: auto
+  name: '德国 021 #1'
+  network: tcp
+  port: 1270
+  server: 142.202.51.42
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '德国 022 #1'
+  network: tcp
+  port: 11674
+  server: 176.65.151.175
+  skip-cert-verify: true
+  type: vmess
+  uuid: a98a98cb-ae86-43ae-b695-cf0dbcad3fc2
+- alterId: 0
+  cipher: auto
+  name: '德国 023 #1'
+  network: tcp
+  port: 34029
+  server: 185.19.33.123
+  skip-cert-verify: true
+  type: vmess
+  uuid: 577c13ab-311a-432f-83e6-336f0e445fa7
+- alterId: 0
+  cipher: auto
+  name: '德国 024 #1'
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '德国 075 #1'
+  network: ws
+  port: 443
+  server: sgp.kapok.buzz
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c1bac6b8-934a-44e2-9cf2-ee0db1fc1c85
+  ws-opts:
+    headers:
+      Host: sgp.kapok.buzz
+    path: /4befdd8a6/
+- alterId: 0
+  cipher: auto
+  name: '德国 076 #1'
   network: ws
   port: 8880
   server: 185.16.110.212
@@ -654,7 +726,7 @@ proxies:
     path: /dabai
 - alterId: 0
   cipher: auto
-  name: '德国 018 #1'
+  name: '德国 077 #1'
   network: ws
   port: 443
   server: 141.94.155.224
@@ -668,7 +740,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '德国 019 #1'
+  name: '德国 078 #1'
   network: ws
   port: 443
   server: 141.94.155.228
@@ -682,7 +754,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '德国 020 #1'
+  name: '德国 079 #1'
   network: ws
   port: 443
   server: 141.94.155.229
@@ -696,7 +768,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '德国 021 #1'
+  name: '德国 080 #1'
   network: ws
   port: 443
   server: 141.95.126.134
@@ -710,7 +782,7 @@ proxies:
     path: linkvws
 - alterId: 64
   cipher: auto
-  name: '德国 022 #1'
+  name: '德国 081 #1'
   network: ws
   port: 30001
   server: 89.163.247.25
@@ -724,7 +796,7 @@ proxies:
     path: /path/191019072927
 - alterId: 64
   cipher: auto
-  name: '德国 023 #1'
+  name: '德国 082 #1'
   network: ws
   port: 443
   server: 194.15.196.172
@@ -738,7 +810,7 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: '德国 024 #1'
+  name: '德国 083 #1'
   network: ws
   port: 8080
   server: 138.68.90.231
@@ -751,7 +823,7 @@ proxies:
     path: /cctv13/hd.m3u8
 - alterId: 0
   cipher: auto
-  name: '德国 025 #1'
+  name: '德国 084 #1'
   network: http
   port: 40969
   server: 5.161.106.72
@@ -760,7 +832,7 @@ proxies:
   uuid: 2fb9f60e-d4dc-458b-e3b2-d9b44f9bbd9e
 - alterId: 0
   cipher: auto
-  name: '德国 026 #1'
+  name: '德国 085 #1'
   network: http
   port: 50978
   server: 5.161.106.72
@@ -769,7 +841,7 @@ proxies:
   uuid: 89e6248b-0152-4317-a6ed-b6a0cf41f2cb
 - alterId: 0
   cipher: auto
-  name: '德国 027 #1'
+  name: '德国 086 #1'
   network: http
   port: 443
   server: 157.90.20.18
@@ -778,7 +850,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 028 #1'
+  name: '德国 087 #1'
   network: http
   port: 443
   server: 5.75.168.155
@@ -787,7 +859,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 029 #1'
+  name: '德国 088 #1'
   network: http
   port: 443
   server: 94.130.25.155
@@ -796,7 +868,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 030 #1'
+  name: '德国 089 #1'
   network: http
   port: 443
   server: 167.235.136.155
@@ -805,7 +877,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 031 #1'
+  name: '德国 090 #1'
   network: http
   port: 443
   server: 65.21.240.108
@@ -814,7 +886,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 032 #1'
+  name: '德国 091 #1'
   network: http
   port: 443
   server: 5.75.247.192
@@ -823,7 +895,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 0
   cipher: auto
-  name: '德国 033 #1'
+  name: '德国 092 #1'
   network: http
   port: 443
   server: 88.198.104.211
@@ -832,7 +904,7 @@ proxies:
   uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - alterId: 4
   cipher: auto
-  name: '德国 034 #1'
+  name: '德国 093 #1'
   network: ws
   port: 443
   server: 146.0.42.87
@@ -846,7 +918,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '德国 035 #1'
+  name: '德国 094 #1'
   network: ws
   port: 27154
   server: 94.130.237.57
@@ -857,72 +929,21 @@ proxies:
     headers:
       Host: 94.130.237.57
     path: /Telegram=
-- alterId: 0
+- alterId: 1
   cipher: auto
-  name: '德国 036 #1'
-  network: tcp
-  port: 2053
-  server: 178.63.237.158
+  name: '德国 095 #1'
+  network: ws
+  port: 50205
+  server: data-hk-v2.shwjfkw.cn
   skip-cert-verify: true
   type: vmess
-  uuid: 2d4dd672-180f-415c-9035-e2fc461dd95a
-- alterId: 64
-  cipher: auto
-  name: '德国 037 #1'
-  network: tcp
-  port: 31484
-  server: 168.119.107.162
-  skip-cert-verify: true
-  type: vmess
-  uuid: 943961b8-4e27-4bdf-a048-c2f724f542fb
-- alterId: 0
-  cipher: aes-128-gcm
-  name: '德国 038 #1'
-  network: tcp
-  port: 443
-  server: 46.183.187.73
-  skip-cert-verify: true
-  type: vmess
-  uuid: 92a048ec-a160-497e-8069-c2e902626d7a
-- alterId: 0
-  cipher: auto
-  name: '德国 039 #1'
-  network: tcp
-  port: 2083
-  server: 91.107.149.64
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 90a8b839-feea-43a9-9554-9b4ad5ead3e2
-- alterId: 0
-  cipher: auto
-  name: '德国 040 #1'
-  network: tcp
-  port: 80
-  server: 128.140.109.232
-  skip-cert-verify: true
-  type: vmess
-  uuid: 05a178f9-e6ba-4006-93d7-3d980cdc3a76
-- alterId: 0
-  cipher: auto
-  name: '德国 041 #1'
-  network: tcp
-  port: 11674
-  server: 176.65.151.175
-  skip-cert-verify: true
-  type: vmess
-  uuid: a98a98cb-ae86-43ae-b695-cf0dbcad3fc2
-- alterId: 0
-  cipher: auto
-  name: '德国 042 #1'
-  network: tcp
-  port: 34029
-  server: 185.19.33.123
-  skip-cert-verify: true
-  type: vmess
-  uuid: 577c13ab-311a-432f-83e6-336f0e445fa7
+  uuid: b1478e24-4916-3abe-8f17-15931012ecbe
+  ws-opts:
+    headers:
+      Host: data-hk-v2.shwjfkw.cn
+    path: /hls/cctv5phd.m3u8
 - cipher: chacha20-ietf-poly1305
-  name: 'برای اتصال دائمی جوین شو🦠 Tele... #21'
+  name: 🇩🇪 DE | 136.176.66.193
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: 136.176.66.193
@@ -932,6 +953,12 @@ proxies:
   password: 03y5gbnyl4o1hc2n
   port: 8080
   server: 51.38.127.93
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪04 | ⚡Telegram = t.me/ex_pro... #2'
+  password: jUDK-dnkLe5inwlcZKkUa8xcz-JrtsTV
+  port: 1080
+  server: 185.20.136.240
   type: ss
 - cipher: aes-128-gcm
   name: '🇩🇪AZARBAYJB 1 #1'
@@ -946,16 +973,10 @@ proxies:
   server: leviko-de3729.shopingggg.ir
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪 DE | 185.176.204.18
+  name: 🇩🇪 DE | SS | @mtproxy22_v2ray ...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
-  type: ss
-- cipher: xchacha20-ietf-poly1305
-  name: '🇩🇪04 | ⚡Telegram = t.me/ex_pro... #1'
-  password: A1HOFF4+qLDckdnVKpNe6lmqQpy4LKqsGjGUcqhHpUI=
-  port: 8080
-  server: 185.27.45.79
   type: ss
 - name: '🇩🇪All⁷ | @BigSmoke_Config #8'
   network: tcp
@@ -1014,19 +1035,6 @@ proxies:
     path: /---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP
 - alpn:
   - http/1.1
-  name: 🇩🇪@Azaranv2ray
-  network: ws
-  password: mitivpn
-  port: 443
-  server: 167.82.64.46
-  skip-cert-verify: false
-  sni: firefox.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: mitivpn-mitivpn.ac.ir
-- alpn:
-  - http/1.1
   name: '@cnetvpn 🇩🇪 #1'
   network: ws
   password: mitivpn
@@ -1053,20 +1061,6 @@ proxies:
     headers:
       Host: mitivpn-mitivpn.ac.ir
     path: /---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/---@MetiVIP---@MetiVIP/des---@MetiVIP---@MetiVIP/---@MetiVIP---@@MetiVIP/---@@MetiVIP---@MetiVIP
-- alpn:
-  - http/1.1
-  name: '🇩🇪@Azaranv2ray #1'
-  network: ws
-  password: mitivpn
-  port: 443
-  server: 199.232.78.160
-  skip-cert-verify: false
-  sni: community.fastly.steamstatic.com
-  type: trojan
-  ws-opts:
-    headers:
-      Host: mitivpn-mitivpn.ac.ir
-    path: /?DailyConfigs--DailyConfigs--DailyConfigs?ed=2048
 - alterId: 0
   cipher: auto
   name: '🇩🇪139810 | ⚡️Telegram = t.me/S... #1'
@@ -1099,7 +1093,7 @@ proxies:
   uuid: 4d765598-33d4-4ef5-87d6-b3fa61918875
 - alterId: 0
   cipher: auto
-  name: '🇩🇪07 | ⚡Telegram = t.me/ex_pro... #3'
+  name: '🇩🇪07 | ⚡Telegram = t.me/ex_pro... #5'
   network: tcp
   port: 44580
   server: 94.184.18.130
@@ -1109,22 +1103,13 @@ proxies:
   uuid: 45dc5086-f30d-4b34-aac4-612c074243c8
 - alterId: 0
   cipher: auto
-  name: '🇩🇪01 | ⚡Telegram = t.me/ex_pro... #7'
+  name: '🇩🇪01 | ⚡Telegram = t.me/ex_pro... #8'
   network: tcp
   port: 2030
   server: Ir.wbzo.ir
   tls: false
   type: vmess
   uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪235696 | ⚡️Telegram = t.me/S...
-  network: tcp
-  port: 42188
-  server: x4.topspeedarash.com
-  tls: false
-  type: vmess
-  uuid: 71de2c01-72b3-41c2-ac0c-2bf40d0a615d
 - alterId: 0
   cipher: auto
   name: '🇩🇪@NOFILTERING2 #4'
@@ -1137,24 +1122,19 @@ proxies:
   uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
   ws-opts:
     path: /truth
-- cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1618... #2'
-  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
-  port: 51628
-  server: 156.67.120.205
+- cipher: rc4-md5
+  name: 🇩🇪DE_1|216KB/s|A004-260618
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 146.70.20.147
+  sub_tag: A004-260618
   type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: DE 🇩🇪 | @Raydikalx | A76A05
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: DE 🇩🇪 | @Raydikalx | C25D0E
-  password: itzvpn@321
-  port: 8388
-  server: 178.162.254.38
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1165,10 +1145,10 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: NL 🇳🇱 | @Raydikalx | DE6B5F
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.182
+  name: DE 🇩🇪 | @Raydikalx | B6322B
+  password: sEGndYhnZ6RdJhJeXqeWuw
+  port: 23272
+  server: 5.61.37.19
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -1178,21 +1158,32 @@ proxies:
   server: 136.176.66.193
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 2B859B
-  network: tcp
-  port: 4443
-  server: 178.105.180.142
-  tls: false
-  type: vmess
+- cipher: chacha20-ietf-poly1305
+  name: NL 🇳🇱 | @Raydikalx | DE6B5F
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.182
+  type: ss
   udp: true
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
 - cipher: chacha20-ietf-poly1305
   name: NL 🇳🇱 | @Raydikalx | DE1FC2
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE 🇩🇪 | @Raydikalx | C25D0E
+  password: itzvpn@321
+  port: 8388
+  server: 178.162.254.38
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: DE 🇩🇪 | @Raydikalx | D27672
+  password: XKFKl2rULjIp74
+  port: 8008
+  server: 185.226.172.8
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -1204,32 +1195,21 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | 0FD656
-  network: tcp
-  port: 1270
-  server: 209.38.42.238
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 60BAE9
-  network: tcp
-  port: 1270
-  server: 193.108.117.61
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | FBF92D
+  name: DE 🇩🇪 | @Raydikalx | B4B36C
   network: tcp
   port: 1270
   server: 193.108.119.87
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 4C31D4
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1263,225 +1243,201 @@ proxies:
     path: /
     v2ray-http-upgrade: true
     v2ray-http-upgrade-fast-open: true
-- cipher: chacha20-ietf-poly1305
-  name: DE 🇩🇪 | @Raydikalx | 870BAF
-  password: SWBJ2eOCrLJkAAA
-  port: 443
-  server: leviko-de9126.shopingggg.ir
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 07BDFA
+  name: DE 🇩🇪 | @Raydikalx | 2B859B
+  network: tcp
+  port: 4443
+  server: 178.105.180.142
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 3DA64C
+  network: ws
+  port: 16622
+  server: planb.mojcn.com.linuxlh.xin
+  tls: false
+  type: vmess
+  uuid: 00736f0b-8715-45b7-888b-ced7aaa637bf
+  ws-opts:
+    headers:
+      Host: 71863cd408e0a1b6626012d168c0b94e.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | B5A51B
+  network: tcp
+  port: 54258
+  server: 109.70.74.172
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: df4a663d-9404-44d6-bd38-ebaae75b2c1b
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE-51.75.70.34-7468
+  network: ws
+  port: 443
+  server: 51.75.70.34
+  servername: goodfamily19.site
+  tls: true
+  type: vmess
+  uuid: 572126f8-5301-83c2-0a26-c30ced3db7c4
+  ws-opts:
+    path: /wmzmvws
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 6422AD
+  network: ws
+  port: 23981
+  server: 176.65.140.210
+  tls: false
+  type: vmess
+  uuid: f3c9c73e-4361-474d-8d4d-ed80decc63d5
+  ws-opts:
+    headers:
+      Host: bobo.badrangteb.ir
+    path: /
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 4341B2
+  network: tcp
+  port: 41592
+  server: 195.177.255.233
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 5fcb1ea3-c97f-436a-8fe5-373c2f9de92e
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | FEC0D0
   network: xhttp
   port: 442
   server: 193.148.253.210
   servername: 193.148.253.210
   tls: true
   type: vmess
-  uuid: 874b6ac7-1f58-4792-8b41-f6bb1256ed85
+  uuid: 3eb0669f-a5f4-45bd-8bf0-0b67791a6c50
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | A0EC13
-  network: tcp
-  port: 2087
-  server: ezdqguqp7faf.dop69.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 6b306661-93c7-4653-94d6-a8adb742b82f
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 523227
-  network: tcp
-  port: 45055
-  server: xdd.dashuai.cyou
-  tls: false
-  type: vmess
-  uuid: 45048c5c-9aaa-4e43-a990-bb887672609a
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 0A5F4D
-  network: tcp
-  port: 33554
-  server: 195.26.26.74
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b2619c4b-2f47-4464-8de9-bb0576be7687
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 30012A
+  name: DE 🇩🇪 | @Raydikalx | D80F9B
   network: ws
-  port: 8080
-  server: octpus1.gsmonline.ir
-  servername: ''
+  port: 8018
+  server: d2.anonix.cloud
+  servername: null
   tls: false
   type: vmess
-  uuid: 6a6726c0-89c1-4f25-a1a7-9659a98cef37
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   ws-opts:
     headers:
-      Host: snapp.ir
-    path: /
+      Host: shit.67133767.xyz
+    path: /websocket/transfer/gayporn
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | B2E2E5
-  network: ws
-  port: 46001
-  server: mmhk01.micloud.buzz
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 638501f6-0ba0-47cb-bcfe-200cc1169e81
-  ws-opts:
-    path: /zh-cn
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 54E94F
+  name: DE 🇩🇪 | @Raydikalx | 1FF6D1
   network: tcp
-  port: 50407
-  server: ger-1.berzulo.ir
+  port: 8585
+  server: 165.227.138.218
   servername: ''
   tls: false
   type: vmess
-  uuid: 06e769f1-96f8-4071-8910-b8f81b25d724
+  uuid: afedd970-62a2-46f5-88c4-e1f5305d3758
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 5746FA
-  network: ws
-  port: 16626
-  server: planb.mojcn.com.linuxlh.xin
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: d7e9f3c3-57c6-457e-b10f-df27907ef081
-  ws-opts:
-    headers:
-      Host: 18a598fcab3909734096beb9fe7bc5b4.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | A8D567
+  name: DE 🇩🇪 | @Raydikalx | BCD53A
   network: tcp
-  port: 28110
-  server: 91.107.255.181
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9b4cf5b4-7fd9-436b-a441-6e9dfe601bf9
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | E72D01
-  network: ws
   port: 443
-  server: 130.185.122.177
+  server: 1jrif9hab2fe.dop100.com
+  tls: false
+  type: vmess
+  uuid: c44c4ee0-6294-45b5-8a34-98e19f92e92a
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | DF8AD1
+  network: tcp
+  port: 36812
+  server: 91.107.128.44
+  tls: false
+  type: vmess
+  uuid: 6cdfc27b-a0cc-4ea1-802a-e98552be430d
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 869A92
+  network: tcp
+  port: 19829
+  server: 109.70.74.217
   servername: ''
   tls: false
   type: vmess
-  uuid: f232d454-b014-4e00-a7ae-430341909db4
+  uuid: a83f3700-e75b-47c1-aff8-808ea793f23d
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | EB15D8
+  network: ws
+  port: 46277
+  server: 136.243.83.105
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: aa8a26cd-94f4-4f11-a3b3-48f30a127627
   ws-opts:
     headers:
-      Host: 130.185.122.177
+      Host: 136.243.83.105
+    path: /Telegram=@VPNine1
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 6CC48B
+  network: ws
+  port: 16632
+  server: 162.19.192.89
+  servername: 407a2bc6d452ff93e6d7b73078539d9e.mobgslb.tbcache.com
+  tls: false
+  type: vmess
+  uuid: 97c638c6-86d5-4cf6-b70b-114c6809b637
+  ws-opts:
+    headers:
+      Host: 407a2bc6d452ff93e6d7b73078539d9e.mobgslb.tbcache.com
     path: /
 - alterId: 0
   cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | DEC616
+  name: DE 🇩🇪 | @Raydikalx | E94E3F
   network: tcp
-  port: 36822
-  server: dashboard.nixonvhost.top
+  port: 54041
+  server: 109.70.74.149
   servername: ''
   tls: false
   type: vmess
-  uuid: f5a1ea85-6a36-41d1-ac46-b971ef23a42f
+  uuid: 9ab56e30-f430-418d-a6ae-1a052a8ac1e4
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-57.129.25.22-1301
-  network: ws
+  name: 🇩🇪DE-157.90.20.18-1630
+  network: http
   port: 443
-  server: 57.129.25.22
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: o.metuji.com
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 9C0B4E
-  network: tcp
-  port: 28110
-  server: 91.107.255.181
+  server: 157.90.20.18
   servername: ''
   tls: false
   type: vmess
-  uuid: be711f12-6fb3-42d8-8025-18551677363f
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 1AFDDE
-  network: tcp
-  port: 54738
-  server: 109.70.74.94
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c220c66e-9188-4a95-b9d2-4f633fa1605c
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 1F4D9D
-  network: tcp
-  port: 15307
-  server: 5.75.192.206
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1c3b61a1-cfd5-41e3-99b7-061203decf66
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | D3AE36
-  network: tcp
-  port: 8083
-  server: good3.node-url.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b6083df7-1310-4b29-8caa-cc03148135c3
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 875198
-  network: ws
-  port: 8080
-  server: tgju.org
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e8b1500b-e9e8-5492-8312-f4eadf7d0767
-  ws-opts:
-    headers:
-      Host: nasnet-571296497.iranpress.co
-    path: /nasnet/cdn
-- alterId: 0
-  cipher: auto
-  name: '[🇩🇪]t.me/ConfigsHub|||14050912...'
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪04 | ⚡Telegram = t.me/ex_pro... #6'
-  password: jUDK-dnkLe5inwlcZKkUa8xcz-JrtsTV
-  port: 1080
-  server: 185.20.136.240
+  name: 🇩🇪 Germany Limburg an der Lahn...
+  password: m9yb7ozl5jko5brj
+  port: 8080
+  server: 2001:41d0:701:1100::b4b7
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪237096 | ⚡️Telegram = t.me/S...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.108.116.98
   type: ss
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU 7 #2'
+  name: '🇩🇪 德国 | DEU 7 #1'
   port: 36467
   server: 65.109.184.160
   skip-cert-verify: true
@@ -1491,7 +1447,58 @@ proxies:
   uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
 - alterId: 0
   cipher: auto
-  name: 🇩🇪_德国 (22)
+  name: 🇩🇪_德国 (17)
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+  skip-cert-verify: false
+  sni: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪_德国 (19)
+  network: ws
+  port: 443
+  server: 13.140.28.46
+  servername: renderer-stream-2-62.mirra.now
+  skip-cert-verify: false
+  sni: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  udp: true
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪_德国 (20)
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: false
+  sni: avgobeat.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪_德国 (21)
   network: ws
   port: 80
   server: 91.107.169.224
@@ -1503,7 +1510,16 @@ proxies:
   ws-opts:
     v2ray-http-upgrade: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇩🇪_德国 (51)
+  name: 🇩🇪_德国 (64)
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: 136.176.66.193
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪_德国 (69)
   password: SWBJ2eOCrLJkAAA
   port: 443
   server: leviko-de9126.shopingggg.ir
@@ -1511,11 +1527,11 @@ proxies:
   tls: false
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇩🇪 DE | 57.129.76.233 #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.76.233
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪 DE | 51.38.127.93
+  password: 2bys77ppnat6w2yg
+  port: 8080
+  server: 51.38.127.93
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪 DE | 213.202.216.117
@@ -1631,10 +1647,27 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 36467
-  server: 65.109.184.160
-  tls: false
+  name: 🇩🇪_德国 (17) - 215ms
+  network: ws
+  port: 16622
+  server: m.cnmjin.net
+  tls: true
   type: vmess
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪_德国 (19) - 92ms
+  network: ws
+  port: 443
+  server: 13.140.28.46
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
