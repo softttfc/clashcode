@@ -1,5 +1,13 @@
 proxies:
 - cipher: aes-256-gcm
+  name: 🇯🇵JP_3|85KB/s|A004-260618 [db4...
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: 🇯🇵JP_1|66KB/s|B006-260618 [271...
   password: '123456'
   port: 5555
@@ -279,14 +287,6 @@ proxies:
   skip-cert-verify: false
   type: trojan
   udp: true
-- name: 分享日记_409
-  network: tcp
-  password: NQ26071394
-  port: 443
-  server: thorough-falcon.rooster465.autos
-  skip-cert-verify: false
-  type: trojan
-  udp: true
 - name: 分享日记_411
   network: ws
   password: humanity
@@ -335,43 +335,6 @@ proxies:
   udp: true
   ws-opts:
     path: assignment
-- alterId: 0
-  cipher: auto
-  name: 分享日记_3_2
-  network: tcp
-  port: 443
-  server: 140.238.2.250
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- alterId: 0
-  cipher: auto
-  name: 分享日记_4_2
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: 分享日记_5_2
-  network: ws
-  port: 80
-  server: 152.67.8.205
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  ws-opts:
-    path: /
 - alterId: 0
   cipher: auto
   name: 分享日记_7_2
@@ -922,6 +885,15 @@ proxies:
     headers:
       host: www.multiplydose.com
     path: /assignment
+- name: 分享日记_515
+  network: tcp
+  password: XG59623478
+  port: 443
+  server: 193.169.239.76
+  skip-cert-verify: false
+  sni: renewed-chigger.rooster465.autos
+  type: trojan
+  udp: true
 - name: 分享日记_525
   network: ws
   password: humanity
@@ -1559,14 +1531,6 @@ proxies:
     headers:
       host: www.calmlunch.com
     path: /assignment
-- name: 分享日记_554_2
-  network: tcp
-  password: NQ26071394
-  port: 443
-  server: thorough-falcon.rooster465.autos
-  skip-cert-verify: true
-  type: trojan
-  udp: true
 - name: 分享日记_556_2
   network: tcp
   password: PD07395842
@@ -2585,47 +2549,7 @@ proxies:
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
 - alterId: 0
   cipher: auto
-  name: '日本 044 #1'
-  network: ws
-  port: 443
-  server: fullaccesstojapannetsubnode1.azurewebsites.net
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
-  ws-opts:
-    headers:
-      Host: fullaccesstojapannetsubnode1.azurewebsites.net
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '日本 045 #1'
-  network: ws
-  port: 35412
-  server: 18.183.218.89
-  skip-cert-verify: true
-  type: vmess
-  uuid: 10c0bf3e-9d0d-4a32-9e32-151aa8e46330
-  ws-opts:
-    headers:
-      Host: 18.183.218.89
-    path: /cctv13/hd.m3u8
-- alterId: 0
-  cipher: auto
-  name: '日本 046 #1'
-  network: ws
-  port: 44455
-  server: 54.248.175.71
-  skip-cert-verify: true
-  type: vmess
-  uuid: 10c0bf3e-9d0d-4a32-9e32-151aa8e46330
-  ws-opts:
-    headers:
-      Host: 54.248.175.71
-    path: /cctv13/hd.m3u8
-- alterId: 0
-  cipher: auto
-  name: '日本 047 #1'
+  name: '日本 035 #1'
   network: ws
   port: 80
   server: 103.35.188.226
@@ -2636,9 +2560,27 @@ proxies:
     headers:
       Host: 103.35.188.226
     path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '日本 036 #1'
+  network: tcp
+  port: 49499
+  server: 139.162.125.97
+  skip-cert-verify: true
+  type: vmess
+  uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
+- alterId: 0
+  cipher: auto
+  name: '日本 037 #1'
+  network: tcp
+  port: 14935
+  server: 167.179.111.237
+  skip-cert-verify: true
+  type: vmess
+  uuid: e961894f-8e90-472f-98d3-09402e4be453
 - alterId: 64
   cipher: auto
-  name: '日本 048 #1'
+  name: '日本 045 #1'
   network: ws
   port: 46666
   server: 103.72.5.227
@@ -2652,7 +2594,7 @@ proxies:
     path: /path/191019072927
 - alterId: 64
   cipher: auto
-  name: '日本 049 #1'
+  name: '日本 046 #1'
   network: ws
   port: 48885
   server: 134.122.184.88
@@ -2664,104 +2606,11 @@ proxies:
     headers:
       Host: www.13146165.xyz
     path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: '日本 050 #1'
-  network: ws
-  port: 443
-  server: 146.56.162.25
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-  ws-opts:
-    headers:
-      Host: lg30.cfcdn3.xyz
-    path: /ray
-- alterId: 0
-  cipher: auto
-  name: '日本 051 #1'
-  network: ws
-  port: 443
-  server: 172.105.223.136
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
-  ws-opts:
-    headers:
-      Host: www.microsoft.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '日本 052 #1'
-  network: ws
-  port: 443
-  server: 124.156.225.184
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
-  ws-opts:
-    headers:
-      Host: azjp.pengui.xyz
-    path: /
-- alterId: 4
-  cipher: auto
-  name: '日本 053 #1'
-  network: ws
-  port: 443
-  server: 202.61.141.130
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-  ws-opts:
-    headers:
-      Host: 202.61.141.130
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '日本 054 #1'
-  network: ws
-  port: 12889
-  server: gtm1.ktmwan.net
-  skip-cert-verify: true
-  type: vmess
-  uuid: 4941aa8d-07d2-408c-be2c-117debecba30
-  ws-opts:
-    headers:
-      Host: gtm1.ktmwan.net
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '日本 055 #1'
-  network: tcp
-  port: 49499
-  server: 139.162.125.97
-  skip-cert-verify: true
-  type: vmess
-  uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
-- alterId: 0
-  cipher: auto
-  name: '日本 056 #1'
-  network: tcp
-  port: 14935
-  server: 167.179.111.237
-  skip-cert-verify: true
-  type: vmess
-  uuid: e961894f-8e90-472f-98d3-09402e4be453
 - cipher: aes-128-gcm
-  name: 🇯🇵 JP | 161.33.200.217
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  port: 443
-  server: 161.33.200.217
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵237619 | ⚡️Telegram = t.me/S... #1'
-  password: 3eOFeNssde7PYYMv
-  port: 443
-  server: 84.247.155.196
+  name: 🇯🇵238547 | ⚡️Telegram = t.me/S...
+  password: Vk1Zid3Cjybl80vYCWPk/g==
+  port: 10001
+  server: 138.2.6.122
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵05 | ⚡Telegram = #1'
@@ -2776,6 +2625,12 @@ proxies:
   server: 8.216.16.102
   type: ss
 - cipher: aes-256-gcm
+  name: 🇯🇵07 | ⚡Telegram = t.me/ex_pro...
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
   name: 'T.me/Vpn_Mafia 🇯🇵 #4'
   password: '123456'
   port: 5555
@@ -2787,12 +2642,6 @@ proxies:
   port: 5555
   server: 8.216.8.185
   type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵11 | ⚡Telegram = t.me/ex_pro... #1'
-  password: gEn69LY5Vd9698rf
-  port: 8388
-  server: 167.17.179.9
-  type: ss
 - name: 'T.me/Vpn_Mafia 🇯🇵 #5'
   network: tcp
   password: PQ05174892
@@ -2802,7 +2651,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: '🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵 #3'
+  name: '🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵 #1'
   network: ws
   port: 8081
   server: 168.110.63.247
@@ -2813,75 +2662,20 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '🇯🇵237620 | ⚡️Telegram = t.me/S... #1'
+  name: '🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵 #7'
   network: ws
-  port: 8081
-  server: 168.110.63.247
-  servername: ''
-  tls: false
+  port: 443
+  server: JP032006.ssgreen.org
+  tls: true
   type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: '@ConfigV2RayNG 🇯🇵 #4'
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
+  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
   ws-opts:
     headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+      Host: JP032006.ssgreen.org
+    path: /wes
 - alterId: 0
   cipher: auto
-  name: '@ConfigV2RayNG 🇯🇵 #5'
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '@ConfigV2RayNG 🇯🇵 #6'
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '@ConfigV2RayNG 🇯🇵 #7'
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: '🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵 #4'
+  name: '🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵 #8'
   network: ws
   port: 80
   server: 168.138.43.75
@@ -2893,17 +2687,29 @@ proxies:
     headers:
       Host: None
     path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-168.110.63.247-5397
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
 - cipher: aes-128-gcm
-  name: '@SylphNet | 1405-09-14 #158'
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-168.138.205.100-0302
+  name: '@SylphNet | 1405-09-15 #162'
   password: Bwlqh7GcFB
   port: 53758
   server: jpa.123069.xyz
+  type: ss
+- cipher: aes-128-gcm
+  name: 🇯🇵238410 | ⚡️Telegram = t.me/S...
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1544... #2'
@@ -2911,40 +2717,24 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-149.22.87.204-0267
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-149.22.87.240-0265
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-149.22.87.241-0263
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇯🇵JP_1|159KB/s|K001-260618
-  password: wZMrP9NAAYp7RVDmqUjnEg
-  port: 443
-  server: 167.17.179.141
-  sub_tag: K001-260618
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_2|112KB/s|M003-260806
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  sub_tag: M003-260806
+  name: 🇯🇵JP-84.247.155.196-0239
+  password: 3eOFeNssde7PYYMv
+  port: 443
+  server: 84.247.155.196
   type: ss
-  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-172.111.146.64-0211
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    path: /
 - name: 🇭🇰_HK_中国香港->🇯🇵_JP_日本
   password: ba07a8af-5544-48ac-ab62-3b6c00a44fa6
   port: 20004
@@ -2954,130 +2744,32 @@ proxies:
   tls: false
   type: trojan
   udp: true
-- cipher: aes-128-gcm
-  name: JP 🇯🇵 | @Raydikalx | 7A5B1A
-  password: 2YhnADP7vEcr6f+FAtiZS7Fr801gbcX3
-  port: 17938
-  server: 103.106.228.33
+- cipher: chacha20-ietf-poly1305
+  name: JP 🇯🇵 | @Raydikalx | 566D20
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  port: 1080
+  server: 172.237.13.73
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 12CA47
-  password: '123456'
-  port: 5555
-  server: 8.211.129.80
+- cipher: chacha20-ietf-poly1305
+  name: JP 🇯🇵 | @Raydikalx | 8F9A07
+  password: r711ALsXTIQgmPTvUCqVkw
+  port: 1081
+  server: jp.sth-outline.giize.com
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 528814
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
+- cipher: chacha20-ietf-poly1305
+  name: JP 🇯🇵 | @Raydikalx | 893988
+  password: fuckfuckxjpgfw
+  port: 8087
+  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 59DCBE
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2E5748
-  password: '123456'
-  port: 5555
-  server: 8.209.197.190
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D9A12C
-  password: '123456'
-  port: 5555
-  server: 47.91.18.202
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | BB3AD6
-  password: '123456'
-  port: 5555
-  server: 8.216.5.89
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 8D3961
-  password: '123456'
-  port: 5555
-  server: 8.216.9.142
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 715FDC
-  password: '123456'
-  port: 5555
-  server: 8.216.5.230
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EC5E49
-  password: '123456'
-  port: 5555
-  server: 8.216.8.185
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 5C8144
-  password: '123456'
-  port: 5555
-  server: 8.216.17.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2EC390
-  password: '123456'
-  port: 5555
-  server: 8.216.9.190
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | BB4A82
-  password: '123456'
-  port: 5555
-  server: 8.216.18.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2A8AB3
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41974C
-  password: '123456'
-  port: 5555
-  server: 47.74.27.11
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EC4CA8
-  password: '123456'
-  port: 5555
-  server: 8.216.16.98
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 98A01D
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: JP 🇯🇵 | @Raydikalx | 66A632
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
+- cipher: chacha20-ietf-poly1305
+  name: JP 🇯🇵 | @Raydikalx | 3C964C
+  password: l687GgWVkR2hOKCmp799zA
+  port: 1081
+  server: jp.sth-outline.giize.com
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -3088,73 +2780,101 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: JP 🇯🇵 | @Raydikalx | D39A28
-  password: wZMrP9NAAYp7RVDmqUjnEg
+  name: JP 🇯🇵 | @Raydikalx | E8035B
+  password: 0B3jjobcauNj7T9MQvjvls
   port: 443
-  server: 167.17.179.141
+  server: 103.115.18.88
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | F2683E
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 98A489
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | CC8FC7
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EBC150
-  password: '123456'
-  port: 5555
-  server: 8.216.15.55
+- cipher: aes-128-gcm
+  name: JP 🇯🇵 | @Raydikalx | 1A14DC
+  password: Bwlqh7GcFB
+  port: 53758
+  server: 168.138.205.100
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | CDF196
+  name: JP 🇯🇵 | @Raydikalx | 12CA47
   password: '123456'
   port: 5555
-  server: 47.74.49.154
+  server: 8.211.129.80
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 80E313
+  name: JP 🇯🇵 | @Raydikalx | 59DCBE
   password: '123456'
   port: 5555
-  server: 8.211.130.59
+  server: 47.245.40.193
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 1F1F05
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 3B0B05
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: JP 🇯🇵 | @Raydikalx | 4D55CC
+  password: Vk1Zid3Cjybl80vYCWPk/g==
+  port: 10001
+  server: 138.2.6.122
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2EC390
+  password: '123456'
+  port: 5555
+  server: 8.216.9.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 715FDC
+  password: '123456'
+  port: 5555
+  server: 8.216.5.230
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 180A2A
+  password: '123456'
+  port: 5555
+  server: 8.216.8.84
+  type: ss
+  udp: true
+- cipher: aes-128-gcm
+  name: JP 🇯🇵 | @Raydikalx | 66A632
+  password: Bwlqh7GcFB
+  port: 53758
+  server: jpa.123069.xyz
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | BB3AD6
+  password: '123456'
+  port: 5555
+  server: 8.216.5.89
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | DD482C
+  password: '123456'
+  port: 5555
+  server: 47.91.31.150
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 4AAAE2
+  password: '123456'
+  port: 5555
+  server: 8.209.249.205
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3165,40 +2885,80 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D68081
+  name: JP 🇯🇵 | @Raydikalx | EBC150
   password: '123456'
   port: 5555
-  server: 47.91.2.13
+  server: 8.216.15.55
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3BCB69
+  name: JP 🇯🇵 | @Raydikalx | 897FE2
   password: '123456'
   port: 5555
-  server: 8.209.221.90
+  server: 47.74.40.77
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
+  name: JP 🇯🇵 | @Raydikalx | CEDBEE
   password: '123456'
   port: 5555
-  server: 8.216.9.15
+  server: 8.216.14.14
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 180A2A
-  password: '123456'
-  port: 5555
-  server: 8.216.8.84
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 9B5C33
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  tls: false
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 36F42C
-  password: '123456'
-  port: 5555
-  server: 8.216.8.135
-  type: ss
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 23C275
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  servername: 172.111.146.64
+  tls: false
+  type: vmess
   udp: true
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    headers:
+      Host: 172.111.146.64
+    path: /vmess/
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 50EB39
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  servername: zoom.us
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    headers:
+      Host: zoom.us
+    path: /vmess/
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 7B4ED8
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    path: /vmess/
 - alterId: 0
   cipher: auto
   name: JP 🇯🇵 | @Raydikalx | CE63C1
@@ -3216,21 +2976,40 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 9B5C33
+  name: JP 🇯🇵 | @Raydikalx | 98A489
   network: ws
-  port: 8081
-  server: 168.110.63.247
+  port: 8880
+  server: 161.33.20.255
   tls: false
   type: vmess
   udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  uuid: e0856508-d693-450a-a099-455091dc4f25
   ws-opts:
-    path: /vless
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | E4E31B
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1E069E
+  name: JP 🇯🇵 | @Raydikalx | 3BCB69
   password: '123456'
   port: 5555
-  server: 8.216.16.102
+  server: 8.209.221.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | B58132
+  password: '123456'
+  port: 5555
+  server: 8.216.8.176
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3241,38 +3020,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F13930
-  password: '123456'
-  port: 5555
-  server: 8.216.7.248
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1A14DC
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 25E1FF
-  password: '123456'
-  port: 5555
-  server: 8.216.15.46
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3B0B05
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 3BBBF0
   password: '123456'
   port: 5555
   server: 8.209.249.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | EC4CA8
+  password: '123456'
+  port: 5555
+  server: 8.216.16.98
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3283,66 +3041,81 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41533A
+  name: JP 🇯🇵 | @Raydikalx | 389011
   password: '123456'
   port: 5555
-  server: 47.74.0.207
+  server: 8.216.9.41
+  type: ss
+  udp: true
+- name: JP 🇯🇵 | @Raydikalx | B042FC
+  network: tcp
+  password: gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs
+  port: 9443
+  server: jpk.wentibuxiaobuda.xyz
+  sni: jpk.wentibuxiaobuda.xyz
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2671D7
+  password: '123456'
+  port: 5555
+  server: 47.74.41.139
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D025D6
+  name: JP 🇯🇵 | @Raydikalx | F554AD
   password: '123456'
   port: 5555
-  server: 47.245.54.15
+  server: 8.216.18.173
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 78F51C
+  name: JP 🇯🇵 | @Raydikalx | 2A8AB3
   password: '123456'
   port: 5555
-  server: 8.216.9.217
+  server: 8.216.15.30
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | C34866
+  name: JP 🇯🇵 | @Raydikalx | 1E069E
   password: '123456'
   port: 5555
-  server: 8.209.236.164
+  server: 8.216.16.102
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 9FBC75
+  name: JP 🇯🇵 | @Raydikalx | B5851B
   password: '123456'
-  port: 6666
-  server: 8.216.7.10
+  port: 5555
+  server: 8.216.18.167
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 4A0C02
+  name: JP 🇯🇵 | @Raydikalx | 24274E
   password: '123456'
   port: 5555
-  server: 8.216.3.160
+  server: 8.216.9.151
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 5FE767
+  name: JP 🇯🇵 | @Raydikalx | 5C8144
   password: '123456'
   port: 5555
-  server: 8.209.236.2
+  server: 8.216.17.19
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E6EE98
+  name: JP 🇯🇵 | @Raydikalx | 25E1FF
   password: '123456'
   port: 5555
-  server: 8.211.174.191
+  server: 8.216.15.46
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F666C6
+  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
   password: '123456'
   port: 5555
-  server: 47.91.16.50
+  server: 8.216.9.15
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -3352,66 +3125,167 @@ proxies:
   server: 8.211.132.94
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | A55DB8
+  password: '123456'
+  port: 5555
+  server: 8.209.199.75
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | AE8501
+  password: '123456'
+  port: 5555
+  server: 47.74.24.29
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | B3A7A1
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 43302E
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 3B0749
+  network: tcp
+  port: 55216
+  server: 155.248.176.44
+  tls: false
+  type: vmess
+  uuid: 154dbc39-0921-cf11-29bd-156c5000d763
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 37A1AB
+  name: JP 🇯🇵 | @Raydikalx | 63A33B
   network: tcp
-  port: 46486
-  server: l3qw7xi-g05.jp05-h6-vm0.entry.fr0528.art
-  servername: ''
+  port: 11777
+  server: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
   tls: false
   type: vmess
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+- alterId: 1
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 8FD0FE
+  network: tcp
+  port: 11773
+  server: 3wdoup6-g01.jp02-e3-vm0.entry.fr0528.art
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-172.104.78.98-2180
+  network: ws
+  port: 443
+  server: 172.104.78.98
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 927094d3-d678-4763-8591-e240d0bcae87
+  ws-opts:
+    path: /chat
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #4'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #1'
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵237729 | ⚡️Telegram = t.me/S...
-  password: '123456'
-  port: 5555
-  server: 8.209.221.183
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇯🇵237916 | ⚡️Telegram = t.me/S...
-  password: '123456'
-  port: 5555
-  server: 8.209.222.150
-  type: ss
+- name: '🇺🇸 美国 | USA #11'
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.78.169.69
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
 - alterId: 1
   cipher: auto
-  name: JP VMESS-02 | free-nodes
+  name: 🇯🇵JP_1|4.9MB/s
   network: tcp
-  port: 21583
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  tls: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-- alterId: 0
-  cipher: auto
-  name: 日期：12-05
-  network: ws
-  port: 443
-  server: 5.188.26.85
-  servername: renderer-stream-2-62.mirra.now
+  port: 28787
+  server: uwz9g-g05.jp07-1f28-vm0.entry.fr0307a.art
   skip-cert-verify: false
-  sni: renderer-stream-2-62.mirra.now
-  tls: true
+  tls: false
   type: vmess
   udp: true
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  uuid: d4b889ad-dd2e-39ee-ba1a-05821751bb3a
+  xudp: true
+- client-fingerprint: safari
+  name: 日期：12-06
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 94.183.191.227
+  servername: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
   ws-opts:
     headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- cipher: aes-128-gcm
-  name: 🇯🇵_日本 (6)
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (3)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: a.xstupid.com
+  server: 45.192.200.133
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (4)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 35.78.169.69
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 🇯🇵_日本 (5)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 172.234.89.153
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- cipher: chacha20-ietf-poly1305
+  name: 🇯🇵_日本 (19)
+  password: 0B3jjobcauNj7T9MQvjvls
+  port: 443
+  server: 103.115.18.88
   skip-cert-verify: false
   tls: false
   type: ss
@@ -3437,59 +3311,49 @@ proxies:
   server: 154.36.158.197
   type: ss
   udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s
-  network: tcp
-  port: 21583
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-  xudp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇯🇵 日本 | JPN
-  network: ws
+- name: 🇯🇵 日本 | JPN 3
+  password: xtEhO9PxYujukjjVhHgsPhc7
   port: 443
-  server: JP032006.ssgreen.org
+  server: starlink-jp2.1card.cc
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
-  ws-opts:
-    headers:
-      Host: JP032006.ssgreen.org
-    path: /wes
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 2
-  network: ws
+- name: 🇯🇵 日本 | JPN 4
+  password: NJpH2C2BFTiRi56XH3yc-OMc
   port: 443
-  server: JP032011.ssgreen.org
+  server: starlink-jp6.1card.cc
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
-  ws-opts:
-    headers:
-      Host: JP032011.ssgreen.org
-    path: /wes
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s - 273ms
-  network: tcp
-  port: 21583
-  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
-  tls: true
-  type: vmess
-  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+- name: 🇯🇵 日本 | JPN 5
+  password: H0HtGAr01NqMADjEdV3NZg0k
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 6
+  password: G56238Q0EQESm3j5LFzql2DR
+  port: 443
+  server: starlink-jp6.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: 🇯🇵 日本 | JPN 7
+  password: OcxQQbblgRmqwNzMVxFhGs7Q
+  port: 443
+  server: starlink-jp7.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_3
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss

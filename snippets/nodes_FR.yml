@@ -41,6 +41,70 @@ proxies:
   udp: true
   ws-opts:
     path: /assignment
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_4|795KB/s|M003-260806
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.137.99.183
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇷FR_24|199KB/s|M003-260806 [3...
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 104.19.9.47
+  skip-cert-verify: false
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.162 Safari/537.36
+    max-early-data: 2560
+    path: /tr/lqCTAonDgcErIZylZuNyy
+- client-fingerprint: chrome
+  name: 🇫🇷FR_12|320KB/s|C002-260622 [5...
+  network: ws
+  password: 19877587-ed94-4033-88cd-4ac50a5e8718
+  port: 443
+  server: 104.16.148.5
+  skip-cert-verify: false
+  sni: dimskiee.biz.id
+  sub_tag: C002-260622
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /WangCai-8
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇫🇷FR_10|373KB/s|M003-260806 [5...
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 443
+  server: 104.21.79.17
+  skip-cert-verify: false
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+    max-early-data: 2560
+    path: /tr/xgIpW572ghv1vWk0aW9
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
@@ -71,31 +135,6 @@ proxies:
     headers:
       User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610F Build/NRD90M) AppleWebKit/537.36
         (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇷FR_10|72KB/s|S004-260618 [c6...
-  password: ySGkGhr2sKHV
-  port: 443
-  server: 23.162.152.245
-  sub_tag: S004-260618
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 法国(yudou99.com 玉豆分享)
-  network: ws
-  port: 16622
-  server: m.cnmjin.net
-  servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  skip-cert-verify: false
-  sni: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
-  ws-opts:
-    headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     path: /
 - name: 🇫🇷 FR 1 → tg@nicevpn123
   password: bc7593fe-0604-4fbe-a70bYWVzLTI1Ni1nY206Q1VuZFNabllzUEtjdTaclWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272
@@ -511,59 +550,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '法国 007 #1'
-  network: tcp
-  port: 1270
-  server: 79.137.99.183
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '法国 008 #1'
-  network: tcp
-  port: 1270
-  server: 46.105.222.155
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '法国 009 #1'
-  network: tcp
-  port: 1270
-  server: 46.105.222.157
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '法国 010 #1'
-  network: ws
-  port: 80
-  server: 145.239.55.210
-  skip-cert-verify: true
-  type: vmess
-  uuid: 2bc80e77-9590-4ded-a48b-0eda493f611b
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '法国 011 #1'
-  network: tcp
-  port: 26126
-  server: 188.165.61.68
-  skip-cert-verify: true
-  type: vmess
-  uuid: b09b111e-f41c-4145-83c9-029027a5a745
-- alterId: 0
-  cipher: auto
-  name: '法国 033 #1'
+  name: '法国 089 #1'
   network: ws
   port: 443
   server: 91.134.8.88
@@ -577,7 +564,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 034 #1'
+  name: '法国 090 #1'
   network: ws
   port: 443
   server: 91.134.8.92
@@ -591,7 +578,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 035 #1'
+  name: '法国 091 #1'
   network: ws
   port: 443
   server: 91.134.8.93
@@ -605,7 +592,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 036 #1'
+  name: '法国 092 #1'
   network: ws
   port: 443
   server: 91.134.8.100
@@ -619,7 +606,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 037 #1'
+  name: '法国 093 #1'
   network: ws
   port: 443
   server: 91.134.8.102
@@ -633,7 +620,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 038 #1'
+  name: '法国 094 #1'
   network: ws
   port: 443
   server: 146.59.118.250
@@ -647,7 +634,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 039 #1'
+  name: '法国 095 #1'
   network: ws
   port: 443
   server: 146.59.55.50
@@ -661,7 +648,7 @@ proxies:
     path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 040 #1'
+  name: '法国 096 #1'
   network: ws
   port: 443
   server: 146.59.70.146
@@ -675,7 +662,7 @@ proxies:
     path: linkvws
 - alterId: 0
   cipher: auto
-  name: '法国 041 #1'
+  name: '法国 097 #1'
   network: ws
   port: 443
   server: 146.59.85.226
@@ -688,6 +675,12 @@ proxies:
       Host: pelang.org
     path: linkvws
 - cipher: chacha20-ietf-poly1305
+  name: 'برای اتصال دائمی جوین شو🍀 Tele... #7'
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  type: ss
+- cipher: chacha20-ietf-poly1305
   name: 'FRE   ترکیه 300 گیگ استفاده کن... #1'
   password: gg4ze2bpu0wsy6s6
   port: 1008
@@ -699,19 +692,15 @@ proxies:
   port: 51058
   server: 173.212.251.231
   type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
 - alterId: 0
   cipher: auto
-  name: '@OutlineReleasedKey #53'
-  network: tcp
-  port: 1270
-  server: 162.19.82.57
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷FR_31_@Surfboardv2ray #1'
+  name: 'ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐙 #3'
   network: tcp
   port: 1270
   server: 46.105.222.155
@@ -725,16 +714,6 @@ proxies:
   network: tcp
   port: 1270
   server: 46.105.222.157
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷 #5'
-  network: tcp
-  port: 1270
-  server: 162.19.82.57
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -758,55 +737,76 @@ proxies:
       Host: www.calmlunch.com
     path: //assignment
 - cipher: aes-256-gcm
-  name: ❓Other_4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #14'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #11'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #12'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #13'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_1|1.3MB/s|M003-260806
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  sub_tag: M003-260806
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | A4263F
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.137.99.183
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | AA9C25
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #11'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-164.132.68.14-0055
+  network: ws
+  port: 443
+  server: 164.132.68.14
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 1f4322e1-0e7e-4af2-cc09-84666ac15616
+  ws-opts:
+    headers:
+      Host: w1.800876.xyz
+    path: /?ed=2048
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_1|133KB/s|M003-260806
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇫🇷FR_2|339KB/s|M003-260806
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: russia.com
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+        Slackware/Chrome/12.0.742.100 Safari/534.30
+    max-early-data: 2560
+    path: /tr
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇷 France/Paris [GH:SoliSpirit...
+  password: ySGkGhr2sKHV
+  port: 443
+  server: leviko-fr5455.shopingggg.ir
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -814,6 +814,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | B6CFAF
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | AA9C25
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -831,19 +845,48 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | B6CFAF
+  name: FR 🇫🇷 | @Raydikalx | 5ED390
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 167.17.64.22
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: FR 🇫🇷 | @Raydikalx | 046A2A
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
-  port: 19327
-  server: 62.210.101.87
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | 3BA11E
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | A4263F
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.137.99.183
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | EDB8FC
+  network: tcp
+  port: 1270
+  server: 46.105.222.157
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 367911
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 779CB4
@@ -857,54 +900,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | E109AA
+  name: FR 🇫🇷 | @Raydikalx | 1C94AB
   network: tcp
   port: 1270
-  server: 23.162.152.127
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 2A32AA
-  network: tcp
-  port: 1270
-  server: 46.105.222.153
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 5C2071
-  network: tcp
-  port: 1270
-  server: 162.19.82.57
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | A8B388
-  network: tcp
-  port: 1270
-  server: 46.105.222.157
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | EA2344
-  network: tcp
-  port: 1270
-  server: 79.137.99.183
+  server: 46.105.222.155
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -923,10 +922,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 8D380D
+  name: FR 🇫🇷 | @Raydikalx | 2A32AA
   network: tcp
   port: 1270
-  server: 46.105.222.155
+  server: 46.105.222.153
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -934,10 +933,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 4C225F
+  name: FR 🇫🇷 | @Raydikalx | EA2344
   network: tcp
   port: 1270
-  server: 46.105.222.156
+  server: 79.137.99.183
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -945,65 +944,67 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 967D8A
+  name: FR 🇫🇷 | @Raydikalx | B6B5B0
   network: ws
-  port: 80
-  server: fr3.niekotin.de
+  port: 20222
+  server: 51.75.118.5
   servername: ''
   tls: false
   type: vmess
-  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
+  uuid: 541d46d8-5fc6-4d57-a7c4-9ccd3b5966eb
   ws-opts:
     headers:
-      Host: fr3.niekotin.de
-    path: /vmess
+      Host: 51.75.118.5
+    path: /parham-confing-vmess?u=6991fbdd-51e0-4970-b159-f9af46890c43-beda239a407a7eed66f791c6
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 20ADF1
+  name: 'FR 🇫🇷 | @Raydikalx | 09C126 #1'
+  network: tcp
+  port: 1270
+  server: 172.99.189.239
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.159.2.152-3096
   network: ws
   port: 80
-  server: 145.239.55.210
+  server: 51.159.2.152
+  servername: ''
   tls: false
   type: vmess
-  uuid: c5443f55-d405-4990-ac36-8fd83ae2c17e
+  uuid: 43587dc1-34f1-4254-ab90-56507e72d7a8
   ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
     path: /
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
-  name: '🇬🇧 英国 | GBR #2'
-  network: ws
-  port: 16645
-  server: r5g9m.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
+  name: '🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷 #7'
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #5 #1'
-  network: ws
-  port: 16622
-  server: b3z1a.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
+  - h2
+  - http/1.1
+  name: 🚹13@oneclickvpnkeys
+  password: 86b37665aed94eb0e1673363e9ea4b6b
+  port: 2083
+  server: 77.216.141.104
+  sni: v2.bitfabric.cam
+  type: trojan
+- alpn:
+  - http/1.1
+  name: 🚹12@oneclickvpnkeys
+  password: 96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY
+  port: 8443
+  server: 136.176.67.243
+  sni: fr.pipewer.com
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 🇫🇷_法国
@@ -1019,7 +1020,7 @@ proxies:
     path: /github.com/Alvin9999-newpac/fanqiang?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM#TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
 - alterId: 0
   cipher: auto
-  name: 🇫🇷_法国 (2)
+  name: 🇫🇷_法国 (3)
   network: ws
   port: 18901
   server: 2001:bc8:32d7:1a9::2
@@ -1032,7 +1033,20 @@ proxies:
     path: /github.com/Alvin9999-newpac/fanqiang
 - alterId: 0
   cipher: auto
-  name: 🇫🇷_法国 (3)
+  name: 🇫🇷_法国 (4)
+  network: ws
+  port: 18901
+  server: 2001:bc8:32d7:1a9::2
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang?ed
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷_法国 (5)
   network: ws
   port: 18901
   server: 2001:bc8:32d7:1a9::2
@@ -1049,3 +1063,63 @@ proxies:
   port: 443
   server: 35.181.4.41
   type: ss
+- name: 🇫🇷 法国 | FRA 2
+  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  port: 443
+  server: starlink-fr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- alpn:
+  - http/1.1
+  name: 🇫🇷FR_10
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 443
+  server: 104.21.79.17
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- alpn:
+  - http/1.1
+  name: 🇫🇷FR_24
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 104.19.9.47
+  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
+  type: trojan
+  ws-opts:
+    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
+- name: 🇫🇷
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.152
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
+- name: '🇫🇷 #1'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.50
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
+- name: '🇫🇷 #2'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.77
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
