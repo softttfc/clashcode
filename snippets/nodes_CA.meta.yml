@@ -109,21 +109,22 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇨🇦CA加拿大丨yoyapai.com
+- client-fingerprint: chrome
+  name: CA加拿大丨yoyapai.com
   network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
+  port: 443
+  server: 162.159.8.42
+  servername: t1s1.rittbo.kdns.fr
   skip-cert-verify: false
-  sni: xstack.mahanfixe.workers.dev
-  tls: false
+  sni: t1s1.rittbo.kdns.fr
+  tls: true
   type: vless
   udp: true
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
   ws-opts:
     headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
+      Host: t1s1.rittbo.kdns.fr
+    path: /
 - name: 🇨🇦加拿大丨yoyapai.com
   network: ws
   port: 8880
@@ -166,7 +167,7 @@ proxies:
       Host: svn-panel-team.lorqino.ir
     path: /mmd
     v2ray-http-upgrade: true
-- name: 🇨🇦CA加拿大丨yoyapai.com (2)
+- name: 🇨🇦CA加拿大丨yoyapai.com
   network: ws
   port: 8880
   server: 155.46.167.30
@@ -179,7 +180,7 @@ proxies:
     headers:
       Host: vms.lifetime50.workers.dev
     path: /
-- name: 🇨🇦CA加拿大丨yoyapai.com (3)
+- name: 🇨🇦CA加拿大丨yoyapai.com (2)
   network: ws
   port: 8880
   server: 104.21.23.72
@@ -192,7 +193,7 @@ proxies:
     headers:
       Host: calm-haze-d105.21-7cd.workers.dev
     path: /pyip=ProxyIP.SG.CMLiussss.net
-- name: 🇨🇦CA加拿大丨yoyapai.com (4)
+- name: 🇨🇦CA加拿大丨yoyapai.com (3)
   network: ws
   port: 8880
   server: 104.21.23.72
@@ -206,7 +207,7 @@ proxies:
       Host: rapid-lab-95ef.173-74c.workers.dev
     path: /
 - client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (5)
+  name: 🇨🇦CA加拿大丨yoyapai.com (4)
   network: ws
   password: humanity
   port: 443
@@ -220,7 +221,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  name: 🇨🇦CA加拿大丨yoyapai.com (5)
   network: ws
   password: humanity
   port: 443
@@ -250,6 +251,21 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
+- name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  sni: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  udp: true
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
 - alpn:
   - h3
   client-fingerprint: chrome
@@ -283,21 +299,37 @@ proxies:
     headers:
       Host: top-e4s.pages.dev
     path: /
-- name: CA加拿大(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 443
-  server: 172.64.152.19
-  servername: jp3.yohototo.top
-  skip-cert-verify: false
-  sni: jp3.yohototo.top
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_2|214KB/s|A004-260618 [8f...
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  sub_tag: A004-260618
+  type: ss
   udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_3|278KB/s|B007-260618 [90...
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|206KB/s|M003-260806 [9a...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  servername: '@VPNine1'
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA_2|307KB/s|A004-260618 [66...
@@ -321,6 +353,21 @@ proxies:
   sub_tag: B007-260618
   type: ss
   udp: true
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 9de69a52a650
+  name: 波兰_FBBCA5
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+    short-id: '761e084bfa7e0c78'
+  server: 153.56.231.249
+  servername: b1fca7g.pl11.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
 - cipher: rc4-md5
   name: 🇨🇦CA_1|92KB/s|A004-260618 [377...
   password: 14fFPrbezE3HDZzsMOr6
@@ -337,20 +384,21 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- alterId: '0'
-  cipher: auto
-  name: 🇨🇦CA_2|211KB/s|C002-260622 [79...
-  network: raw
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
+- name: CA加拿大(mibei77.com 米贝节点分享) (2)
+  network: ws
+  port: 443
+  server: 172.64.152.19
+  servername: jp3.yohototo.top
   skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
+  sni: jp3.yohototo.top
+  tls: true
+  type: vless
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: chrome
   name: CA加拿大(mibei77.com 米贝节点分享) (3)
   network: ws
@@ -383,23 +431,9 @@ proxies:
     headers:
       Host: v1n4.11676767.xyz
     path: /pdf/out.html
-- alterId: '0'
-  cipher: auto
-  name: 🇨🇦CA_1|76KB/s|C002-260622 [b28...
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
 - alpn:
   - http/1.1
-  name: 加拿大(yudou99.com 玉豆分享) (3)_2
+  name: 加拿大(yudou99.com 玉豆分享) (3)
   network: ws
   port: 443
   server: 188.114.98.0
@@ -415,7 +449,7 @@ proxies:
       Host: senflarelink-node-2ott2x.pages.dev
     path: /flow=fp=unsafe
 - client-fingerprint: chrome
-  name: 加拿大(yudou99.com 玉豆分享)_3
+  name: 加拿大(yudou99.com 玉豆分享)_2
   network: ws
   port: 443
   server: 162.159.198.1
@@ -430,6 +464,52 @@ proxies:
     headers:
       Host: v6-95o.pages.dev
     path: /
+- name: 加拿大(yudou99.com 玉豆分享) (5)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.61
+  servername: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: false
+  sni: 44-ml-2.ccc4vortex.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- name: 加拿大(yudou99.com 玉豆分享) (6)
+  network: ws
+  port: 443
+  server: 23.227.38.171
+  servername: eeeccc.ttttlefjljl.xyz
+  skip-cert-verify: false
+  sni: eeeccc.ttttlefjljl.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  ws-opts:
+    headers:
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
+- client-fingerprint: chrome
+  name: 加拿大(yudou99.com 玉豆分享) (7)
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  servername: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - cipher: aes-256-cfb
   name: 🇨🇦 CA 1 → tg@nicevpn123
   password: amazonskr05
@@ -1594,47 +1674,9 @@ proxies:
     headers:
       Host: www.11640247.xyz
     path: /path/1704188270531
-- alterId: 0
-  cipher: auto
-  name: '加拿大 017 #1'
-  network: tcp
-  port: 22324
-  server: 198.57.27.212
-  skip-cert-verify: true
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- client-fingerprint: chrome
-  name: '加拿大 018 #1'
-  network: tcp
-  port: 443
-  server: 142.132.161.197
-  servername: followme.amin-1.ir
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2f5e1739-8007-4f66-9ea6-577f0e574976
-- client-fingerprint: chrome
-  flow: ''
-  name: '加拿大 019 #1'
-  network: ws
-  port: 15801
-  server: 142.171.156.182
-  servername: kejiland.freewarp.eu.org
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
-  ws-opts:
-    headers:
-      Host: kejiland.freewarp.eu.org
-    path: /snippets/ip=proxyip.fxxk.dedyn.io:443?ed=2560
 - alterId: 64
   cipher: auto
-  name: '加拿大 020 #1'
+  name: '加拿大 017 #1'
   network: ws
   port: 30005
   server: 74.48.6.211
@@ -1648,7 +1690,7 @@ proxies:
     path: /path/191019072927
 - alterId: 64
   cipher: auto
-  name: '加拿大 021 #1'
+  name: '加拿大 018 #1'
   network: ws
   port: 443
   server: 71.19.248.160
@@ -1660,14 +1702,143 @@ proxies:
     headers:
       Host: www.57024853.xyz
     path: /path/191019072927
+- alterId: 0
+  cipher: auto
+  name: '加拿大 019 #1'
+  network: ws
+  port: 443
+  server: hohm.microsoft.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
+  ws-opts:
+    headers:
+      Host: hohm.microsoft.com
+    path: /9JZFDTKE
+- alterId: 0
+  cipher: auto
+  name: '加拿大 020 #1'
+  network: ws
+  port: 80
+  server: 165.154.246.71
+  skip-cert-verify: true
+  type: vmess
+  uuid: 13581ae8-65c9-4fbe-9c78-77fac9ca503a
+  ws-opts:
+    headers:
+      Host: 165.154.246.71
+    path: ?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '加拿大 021 #1'
+  network: ws
+  port: 443
+  server: tw-1.qwqjsq.top
+  skip-cert-verify: true
+  type: vmess
+  uuid: b0543a3b-d690-3ed9-9a81-f24f852e74f7
+  ws-opts:
+    headers:
+      Host: tw-1.qwqjsq.top
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '加拿大 022 #1'
+  network: ws
+  port: 80
+  server: 165.154.246.107
+  skip-cert-verify: true
+  type: vmess
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    headers:
+      Host: tms.dingtalk.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '加拿大 023 #1'
+  network: ws
+  port: 443
+  server: aidrivercat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: aidrivercat.org
+    path: /linkvws
+- name: '加拿大 024 #1'
+  network: xhttp
+  port: 443
+  server: 104.234.135.88
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0aec6598-7fb5-44e6-bff7-a4d550117830
+- flow: ''
+  name: '加拿大 025 #1'
+  network: ws
+  port: 443
+  server: fr-free.fastestrelay.com
+  servername: fr-free.fastestrelay.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 364D2D52-E61E-4E52-80EC-2BC6BDF15349
+  ws-opts:
+    headers:
+      Host: fr-free.fastestrelay.com
+    path: /700gvl?ed
+- client-fingerprint: chrome
+  name: '加拿大 026 #1'
+  network: ws
+  port: 443
+  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
+  ws-opts:
+    headers:
+      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+    path: /vless
+- name: '加拿大 027 #1'
+  network: tcp
+  port: 443
+  server: 184.107.106.68
+  servername: lizca2.footballfantasyforum.com
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 716426fa-bcb7-4eb9-b460-36399ebf740d
+- alterId: 0
+  cipher: auto
+  name: '加拿大 028 #1'
+  network: tcp
+  port: 22324
+  server: 198.57.27.212
+  skip-cert-verify: true
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - cipher: aes-256-gcm
-  name: 🇨🇦 Canada
+  name: '@SylphNet | 1405-09-16 #147'
   password: itzvpn@321
   port: 8388
   server: 184.107.106.77
   type: ss
 - cipher: aes-256-gcm
-  name: 'برای اتصال دائمی جوین شو🦠 Tele... #51'
+  name: 'برای اتصال دائمی جوین شو🦠 Tele... #30'
   password: itzvpn@321
   port: 8388
   server: 184.107.106.78
@@ -1679,7 +1850,13 @@ proxies:
   server: 198.100.154.175
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇨🇦238457 | ⚡️Telegram = t.me/S...
+  name: 'تلگرام ما MTMVPN #8'
+  password: bel7vxco6e742k9y
+  port: 8080
+  server: 15.235.121.109
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 'برای اتصال دائمی جوین شو🦠 Tele... #22'
   password: gpw3chbi1bquce0s
   port: 8080
   server: 54.39.96.233
@@ -1709,18 +1886,6 @@ proxies:
     headers:
       Host: Abu.ac.ir
     path: /—@MiTiVPN—@MiTiVPN
-- name: '🏳[www.v2nodes.com] trojan- #1 #2'
-  network: ws
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  port: 8443
-  server: www.wto.org
-  skip-cert-verify: true
-  sni: jiangjc.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: jiangjc.pages.dev
-    path: /
 - alpn:
   - h3
   - h2
@@ -1810,6 +1975,34 @@ proxies:
     headers:
       Host: bahari.kiamobilepart.com
     path: /api
+- client-fingerprint: chrome
+  name: '@WallWeb Acqua 🇨🇦-IP #2'
+  network: ws
+  port: 443
+  server: 172.67.143.104
+  servername: wallweb-285c.acq.lat
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 285c39ff-a58f-4bd3-b7c7-c1da44396081
+  ws-opts:
+    headers:
+      Host: wallweb-285c.acq.lat
+    path: /vless
+- client-fingerprint: chrome
+  name: '@WallWeb Acqua 🇨🇦 #2'
+  network: ws
+  port: 443
+  server: wallweb-285c.acq.lat
+  servername: wallweb-285c.acq.lat
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 285c39ff-a58f-4bd3-b7c7-c1da44396081
+  ws-opts:
+    headers:
+      Host: wallweb-285c.acq.lat
+    path: /vless
 - name: '🇨🇦139898 | ⚡️Telegram = t.me/S... #1'
   network: ws
   port: 443
@@ -1851,7 +2044,47 @@ proxies:
     headers:
       Host: 69565ce3109804e7813f98ee.mmdbay.blog
     path: /graphql
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #1'
+- name: '[🇨🇦]t.me/v2ray_configs_pools #5'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  uuid: 30e6520c-b1a6-4a3f-864c-e39dbfe22bf4
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /wsfp=chrome
+- client-fingerprint: chrome
+  name: '@WallWeb Ghaymah 🇨🇦-IP #2'
+  network: ws
+  port: 443
+  server: 184.107.141.234
+  servername: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 34828cb8-369c-4aae-8814-24c2e4e60559
+  ws-opts:
+    headers:
+      Host: wallweb-3482-web-9ec8daf9.hosted.cumin.dev
+    path: /vless
+- client-fingerprint: chrome
+  name: '@WallWeb Ghaymah 🇨🇦-Proxy #2'
+  network: ws
+  port: 443
+  server: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
+  servername: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 34828cb8-369c-4aae-8814-24c2e4e60559
+  ws-opts:
+    headers:
+      Host: ghaymah-3482-proxy.1w-allw-eb-2.workers.dev
+    path: /vless
+- name: '🏳[www.v2nodes.com] vless- #1 #1'
   network: ws
   port: 443
   server: kozel.cc.cd
@@ -1864,7 +2097,7 @@ proxies:
       Host: kozel.cc.cd
     path: /118.151.222.66=17317fp=chromefp=chrome
 - client-fingerprint: chrome
-  name: '🔥Join+Telegram:@Farah_VPN🟣 #55'
+  name: '🇨🇦139911 | ⚡️Telegram = t.me/S... #1'
   network: ws
   port: 443
   server: 104.18.151.172
@@ -1893,6 +2126,19 @@ proxies:
     headers:
       Host: cdn.rubyshow.ir
     path: /sendx
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 'AhmadV2ray 🇨🇦 #1'
+  network: tcp
+  port: 2083
+  reality-opts:
+    public-key: duP4YUdCodVF7wvLlCBd5zYFzatViPJ6r2OF2gQXOHA
+    short-id: 'd774703ebee04d5f'
+  server: 201.24.201.58
+  servername: nl.cloud-media-store.ru
+  tls: true
+  type: vless
+  uuid: 585fd0f9-3f6e-4b88-a5ec-3c9a5b1fea21
 - name: '🇨🇦139769 | ⚡️Telegram = t.me/S... #1'
   network: ws
   port: 443
@@ -1981,17 +2227,62 @@ proxies:
     headers:
       Host: Goxfxgh.francee1.postshup.ir
     path: /?ed=2082
-- name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+- client-fingerprint: chrome
+  name: '@WallWeb Acqua 🇨🇦-IP #3'
   network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
+  port: 443
+  server: 172.67.143.104
+  servername: wallweb-a214.acq.lat
+  skip-cert-verify: false
+  tls: true
   type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  uuid: a214d671-56eb-4064-ae03-94f84c1ff1ea
   ws-opts:
     headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
+      Host: wallweb-a214.acq.lat
+    path: /vless
+- client-fingerprint: chrome
+  name: '@WallWeb Acqua 🇨🇦 #3'
+  network: ws
+  port: 443
+  server: wallweb-a214.acq.lat
+  servername: wallweb-a214.acq.lat
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: a214d671-56eb-4064-ae03-94f84c1ff1ea
+  ws-opts:
+    headers:
+      Host: wallweb-a214.acq.lat
+    path: /vless
+- client-fingerprint: chrome
+  name: '@WallWeb Ghaymah 🇨🇦-IP #3'
+  network: ws
+  port: 443
+  server: 184.107.141.234
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  ws-opts:
+    headers:
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+    path: /vless
+- client-fingerprint: chrome
+  name: '@WallWeb Ghaymah 🇨🇦-Proxy #3'
+  network: ws
+  port: 443
+  server: ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev
+  servername: ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  ws-opts:
+    headers:
+      Host: ghaymah-bf4d-proxy.1w-allw-eb-2.workers.dev
+    path: /vless
 - name: '🇨🇦139773 | ⚡️Telegram = t.me/S... #1'
   network: ws
   port: 443
@@ -2007,7 +2298,7 @@ proxies:
     path: /udfyfws@soskeynets
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦 #8'
+  name: '🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦 #4'
   network: tcp
   port: 443
   reality-opts:
@@ -2029,6 +2320,18 @@ proxies:
     headers:
       Host: ofgqv.fc2.havray2025.ir
     path: /?ed=8192
+- name: '[🇨🇦]t.me/v2ray_configs_pools #6'
+  network: ws
+  port: 443
+  server: barbered-mattocks.video-streams.org
+  servername: barbered-mattocks.video-streams.org
+  tls: true
+  type: vless
+  uuid: cbd0ff6d-2dff-4ceb-a049-388d9a8079fc
+  ws-opts:
+    headers:
+      Host: barbered-mattocks.video-streams.org
+    path: /wsfp=chrome
 - name: '🇨🇦139816 | ⚡️Telegram = t.me/S... #1'
   network: ws
   port: 443
@@ -2083,6 +2386,18 @@ proxies:
     headers:
       Host: ccc.010304.xyz
     path: /
+- name: '[🇨🇦]t.me/v2ray_configs_pools #7'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  uuid: e01864bc-ec35-4628-b1ce-6486e5651c49
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /wsfp=chrome
 - alpn:
   - h3
   - h2
@@ -2128,16 +2443,6 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 0
   cipher: auto
-  name: '@proxy_online_net #56'
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
   name: '🇨🇦139900 | ⚡️Telegram = t.me/S... #1'
   network: httpupgrade
   port: 80
@@ -2146,6 +2451,20 @@ proxies:
   tls: false
   type: vmess
   uuid: cf692710-935d-4a93-a294-71171b207d60
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA | 188.114.96.1 #1'
+  network: ws
+  port: 443
+  server: 188.114.96.1
+  servername: www.windowsmsidownloads.com
+  tls: true
+  type: vmess
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  ws-opts:
+    headers:
+      Host: www.windowsmsidownloads.com
+    path: /truth
 - cipher: chacha20-ietf-poly1305
   name: '>>@oneclickvpnkeys::CA'
   password: ytw2awn
@@ -2165,16 +2484,10 @@ proxies:
   server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
+  name: '>>@outline_vpn::CA'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.79.49.116
-  type: ss
-- cipher: rc4-md5
-  name: 🇨🇦CA-137.184.174.93-0183
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1557... #2'
@@ -2183,28 +2496,22 @@ proxies:
   server: 51.222.136.236
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #2'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #4'
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
+  name: 🇨🇦6@shadowsockskeys
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦CA-196.247.59.156-5901
-  password: G!yBwPWH3Vao
-  port: 809
-  server: 196.247.59.156
+- cipher: rc4-md5
+  name: 🇨🇦CA-137.184.174.93-0187
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇦CA-134.195.196.231-0082
@@ -2212,27 +2519,6 @@ proxies:
   port: 7001
   server: 134.195.196.231
   type: ss
-- alterId: '0'
-  cipher: auto
-  name: 🇨🇦CA_1|198KB/s|C002-260622
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  skip-cert-verify: false
-  sub_tag: C002-260622
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: CA 🇨🇦 | @Raydikalx | 6AE18C
-  password: qXOkXQ1RuWoCcruQEaeJ9u
-  port: 443
-  server: 212.193.6.205
-  type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: CA 🇨🇦 | @Raydikalx | 5A302E
   password: PmCqK98WqhSC
@@ -2240,53 +2526,116 @@ proxies:
   server: 134.195.198.163
   type: ss
   udp: true
-- name: CA 🇨🇦 | @Raydikalx | 31F939
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: farsnewsir.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- name: CA 🇨🇦 | @Raydikalx | 5FDB94
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: farsnewsir.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
-  ws-opts:
-    headers:
-      Host: farsnewsir.pages.dev
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
 - cipher: chacha20-ietf-poly1305
-  name: CA 🇨🇦 | @Raydikalx | 4F7DBE
-  password: gpw3chbi1bquce0s
-  port: 8080
-  server: 54.39.96.233
+  name: CA 🇨🇦 | @Raydikalx | 6AE18C
+  password: qXOkXQ1RuWoCcruQEaeJ9u
+  port: 443
+  server: 212.193.6.205
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | 810F88
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | A7D452
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: 134.195.196.211
+  tls: false
+  type: vmess
   udp: true
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | FB6887
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3876CE
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
+  tls: false
+  type: vmess
   udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 0940F6
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  servername: 23.162.200.198
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 391CAA
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 02EBF1
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 00DD16
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3B92E3
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- client-fingerprint: firefox
+  name: CA 🇨🇦 | @Raydikalx | AA49AD
+  network: ws
+  port: 8443
+  server: 149.248.55.175
+  servername: e6pk0ecg.easyiran.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 758a3b08-dbf2-4ab6-9f32-92cceafe6d6d
+  ws-opts:
+    headers:
+      Host: e6pk0ecg.easyiran.org
+    path: /
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: CA 🇨🇦 | @Raydikalx | 31AC44
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: 'f98843107912e782'
+  server: 209.200.246.148
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
 - client-fingerprint: chrome
   name: CA 🇨🇦 | @Raydikalx | 4FA40B
   network: tcp
@@ -2301,12 +2650,30 @@ proxies:
   udp: true
   uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
 - cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | F06147
+  name: CA 🇨🇦 | @Raydikalx | 810F88
   password: itzvpn@321
   port: 8388
-  server: 184.107.106.78
+  server: 192.99.151.230
   type: ss
   udp: true
+- client-fingerprint: chrome
+  name: CA 🇨🇦 | @Raydikalx | 55C6D9
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs
+    short-id: '916f4eab'
+  server: 185.194.29.177
+  servername: www.hornbach.de
+  tls: true
+  type: vless
+  udp: true
+  uuid: 40af2e3c-2db0-45fe-9612-f05a76b1cafd
+  xhttp-opts:
+    host: www.hornbach.de
+    mode: auto
+    path: /x7k2m9qa
+    x-padding-bytes: 100-1000
 - cipher: aes-256-gcm
   name: CA 🇨🇦 | @Raydikalx | F23C4D
   password: itzvpn@321
@@ -2314,20 +2681,52 @@ proxies:
   server: 184.107.106.77
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: CA 🇨🇦 | @Raydikalx | 6FC70D
+- name: CA 🇨🇦 | @Raydikalx | 4EF59A
   network: ws
-  port: 8080
+  port: 443
   server: 188.114.98.0
-  servername: free.nadun.store
-  tls: false
+  servername: farsnewsir.pages.dev
+  tls: true
   type: vless
   udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
   ws-opts:
     headers:
-      Host: free.nadun.store
-    path: /
+      Host: farsnewsir.pages.dev
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+- name: CA 🇨🇦 | @Raydikalx | 840CB2
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: content.plumstatic.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  ws-opts:
+    headers:
+      Host: content.plumstatic.com
+    path: /ws
+- name: CA 🇨🇦 | @Raydikalx | C48135
+  network: ws
+  port: 443
+  server: 188.114.98.0
+  servername: farsnewsir.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5f4e9bd0-4c9a-416b-92c3-ca43174728de
+  ws-opts:
+    headers:
+      Host: farsnewsir.pages.dev
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- cipher: aes-256-gcm
+  name: CA 🇨🇦 | @Raydikalx | FB6887
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: LV 🇱🇻 | @Raydikalx | BCA2AE
@@ -2342,8 +2741,15 @@ proxies:
   type: vless
   udp: true
   uuid: 24073efa-b561-4a0f-bc4c-7ef4e73f641c
+- cipher: aes-256-gcm
+  name: CA 🇨🇦 | @Raydikalx | AE85DD
+  password: cdBIDV42DCwnfIN
+  port: 8119
+  server: 51.79.64.198
+  type: ss
+  udp: true
 - client-fingerprint: edge
-  name: CA 🇨🇦 | @Raydikalx | 5B1E52
+  name: CA 🇨🇦 | @Raydikalx | BB0A18
   network: ws
   port: 2083
   server: 162.159.152.118
@@ -2356,35 +2762,54 @@ proxies:
     headers:
       Host: site.check-looks.space
     path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 7b9452553f64
-  name: NL 🇳🇱 | @Raydikalx | 3F9CA3
-  network: grpc
+- name: CA 🇨🇦 | @Raydikalx | 9D4A61
+  network: xhttp
   port: 443
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: '54a479e84023e8c0'
-  server: c2a3fcg.de27.hopnode.icu
-  servername: c2a3fcg.de27.hopnode.icu
+  server: 188.114.98.0
+  servername: pics.plumstatic.com
   tls: true
   type: vless
   udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: CA 🇨🇦 | @Raydikalx | 31AC44
-  network: tcp
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  xhttp-opts:
+    host: pics.plumstatic.com
+    mode: auto
+    path: /xh
+- cipher: aes-256-gcm
+  name: CA 🇨🇦 | @Raydikalx | F06147
+  password: itzvpn@321
+  port: 8388
+  server: 184.107.106.78
+  type: ss
+  udp: true
+- name: CA 🇨🇦 | @Raydikalx | 184CDA
+  network: ws
   port: 443
-  reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: 'f98843107912e782'
-  server: 209.200.246.148
-  servername: www.cloudflare.com
+  server: 188.114.98.0
+  servername: vless.kingdudu.top
   tls: true
   type: vless
   udp: true
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  ws-opts:
+    headers:
+      Host: vless.kingdudu.top
+    path: /vless-cf-ws
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 213182
+  network: ws
+  port: 8443
+  server: 188.114.96.3
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - client-fingerprint: chrome
   name: NL 🇳🇱 | @Raydikalx | CA7995
   network: xhttp
@@ -2411,243 +2836,261 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 4A0CA4
-  network: tcp
-  port: 1085
-  server: dd2.extraservices.ir
-  tls: false
-  type: vmess
-  uuid: 7e52d64b-9156-4b3b-9afe-9784269b0b4e
-- alterId: 0
-  cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 5ECAF4
-  network: tcp
-  port: 3051
-  server: 91.108.152.89
-  tls: false
-  type: vmess
-  uuid: 7b752188-1bc0-466f-b1a9-1f840f3c3aed
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 46E1FB
+  name: CA 🇨🇦 | @Raydikalx | 39BCBB
   network: ws
   port: 443
-  server: grab-assistance-crawford-capital.trycloudflare.com
-  servername: grab-assistance-crawford-capital.trycloudflare.com
+  server: 188.114.96.3
+  servername: vmess.lbw666.dpdns.org
   tls: true
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      Host: grab-assistance-crawford-capital.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
 - alterId: 0
   cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | CA380C
+  name: CA 🇨🇦 | @Raydikalx | 4B08FB
   network: ws
-  port: 42376
-  server: 37.202.228.23
+  port: 443
+  server: node8.liudonghoe.com
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 47050e4e-965d-41ca-976d-73c1f11e6905
+  ws-opts:
+    path: /hoe8
+- alterId: 0
+  cipher: auto
+  name: 'CA 🇨🇦 | @Raydikalx | 39BCBB #1'
+  network: ws
+  port: 443
+  server: 188.114.96.3
+  servername: vmess.lbw666.dpdns.org
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | C793D2
+  network: httpupgrade
+  port: 80
+  server: cd0.bmi.ir.kolman.com.de
+  servername: bmi.ir.draft.co.impossible.com.ir.bmi.ir.com.iran.ir6.ifilmino.com.
+  tls: false
+  type: vmess
+  uuid: fbdb6334-3f17-484f-8c78-1218423727d5
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 05F8F5
+  network: tcp
+  port: 2053
+  server: ca.connfull.org
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 3aea687d-c6c0-4609-8719-ed8a5614fc47
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 7E81C8
+  network: httpupgrade
+  port: 80
+  server: cd0.bmi.ir.kolman.com.de
   servername: ''
   tls: false
   type: vmess
-  uuid: 0b1c0bdc-d987-498a-ad54-6882595510cd
-  ws-opts:
-    path: /V2RayyNGvpn/t.me/V2RayyNGvpn
+  uuid: 2da85937-93d9-4509-8491-63b1921cf447
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F2383C
-  network: tcp
-  port: 1270
-  server: 134.195.196.154
-  servername: ''
+  name: CA 🇨🇦 | @Raydikalx | 41150D
+  network: ws
+  port: 2052
+  server: 172.64.175.223
+  tls: false
+  type: vmess
+  uuid: d6b6d982-d52f-465a-b988-85670b23f64a
+  ws-opts:
+    headers:
+      Host: cdn2.freegradely.xyz
+    path: github.com/Alvin9999
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | FF7228
+  network: ws
+  port: 2083
+  server: cdn.sfacg.uk
+  servername: or3.sfacg.uk
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: ac251237-576f-40c8-a543-554960c958b1
+  ws-opts:
+    headers:
+      Host: or3.sfacg.uk
+    path: /or3
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | F6B67A
+  network: ws
+  port: 443
+  server: gov.uk
+  tls: true
+  type: vmess
+  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+  ws-opts:
+    headers:
+      Host: zheshiscp.com
+    path: /77848824
 - cipher: aes-256-gcm
-  name: 🇨🇦CA_1
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #4'
   password: Y6R9pAtvxxzmGC
   port: 5601
   server: 51.222.155.113
   type: ss
-- name: 🇨🇦 加拿大 | CAN
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: '🇨🇦 加拿大 | CAN #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: '🇨🇦CA_18_@Surfboardv2ray #1'
-  network: raw
-  port: 18000
-  server: 23.162.200.198
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #5'
+  password: g5MeD6Ft3CWlJId
+  port: 5003
+  server: 51.222.155.32
+  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇨🇦238412 | ⚡️Telegram = t.me/S...
+  name: 🇨🇦 CA | 198.100.154.175
   password: 9dtksxhydjbjkg0w
   port: 8080
   server: 198.100.154.175
   type: ss
-- name: '[🇨🇦]t.me/v2ray_configs_pools #2'
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
-  tls: true
-  type: vless
-  uuid: 30e6520c-b1a6-4a3f-864c-e39dbfe22bf4
-  ws-opts:
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /wsfp=chrome
 - client-fingerprint: chrome
-  name: 🇨🇦238465 | ⚡️Telegram = t.me/S...
-  network: ws
-  port: 443
-  server: anecdotal-part.video-streams.org
-  servername: anecdotal-part.video-streams.org
-  tls: true
-  type: vless
-  uuid: 5f8a578b-f5c0-46aa-b580-36c6ee616978
-  ws-opts:
-    headers:
-      Host: anecdotal-part.video-streams.org
-    path: /ws
-- client-fingerprint: chrome
-  name: 🇨🇦238468 | ⚡️Telegram = t.me/S...
-  network: ws
-  port: 8080
-  server: 188.114.96.6
-  skip-cert-verify: true
-  tls: false
-  type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  ws-opts:
-    headers:
-      Host: free.nadun.store
-- name: '[🇨🇦]t.me/v2ray_configs_pools #3'
-  network: ws
-  port: 443
-  server: barbered-mattocks.video-streams.org
-  servername: barbered-mattocks.video-streams.org
-  tls: true
-  type: vless
-  uuid: cbd0ff6d-2dff-4ceb-a049-388d9a8079fc
-  ws-opts:
-    headers:
-      Host: barbered-mattocks.video-streams.org
-    path: /wsfp=chrome
-- name: '[🇨🇦]t.me/v2ray_configs_pools #4'
-  network: ws
-  port: 443
-  server: guessable-turnpikes.cdn-content.com
-  servername: guessable-turnpikes.cdn-content.com
-  tls: true
-  type: vless
-  uuid: e01864bc-ec35-4628-b1ce-6486e5651c49
-  ws-opts:
-    headers:
-      Host: guessable-turnpikes.cdn-content.com
-    path: /wsfp=chrome
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇨🇦 Canada/Toronto [GH:SoliSpir...
-  port: 443
+  name: 🇨🇦239129 | ⚡️Telegram = t.me/S...
+  network: xhttp
+  port: 63969
   reality-opts:
-    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
-    short-id: 'f98843107912e782'
-  server: 209.200.246.148
-  servername: www.cloudflare.com
+    public-key: _mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ
+    short-id: 'b49d36bc2b688e9a'
+  server: kana-up.mycarservhpdd10.ir
+  servername: www.icloud.com
   tls: true
   type: vless
+  uuid: e82fb509-5254-438d-a724-cbc2c8e79adc
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦 0748 | Join➡️@ConfigV2RayNG...
+  network: ws
+  port: 443
+  server: 104.21.3.99
+  servername: www.windowsmsidownloads.com
+  tls: true
+  type: vmess
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  ws-opts:
+    headers:
+      Host: www.windowsmsidownloads.com
+    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+- name: '🇨🇦 加拿大 | CAN #3'
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  skip-cert-verify: true
+  sni: likejennie.pages.dev
+  type: trojan
   udp: true
-  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  ws-opts:
+    headers:
+      Host: likejennie.pages.dev
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #2 #1'
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  servername: avgobeat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
 - name: '🇨🇦 加拿大 | CAN #1 #1'
-  password: Hy2
-  port: 443
-  server: 66.154.102.29
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
   skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: 🇨🇦CA_1|2.5MB/s
-  port: 9443
-  server: 198.44.157.19
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: ProxyPool | 🇨🇦 加拿大 | CAN
-  password: 186f91b5-400a-40aa-9c47-d811865a358c
-  port: 443
-  server: im.lovehk.xyz
-  skip-cert-verify: true
-  sni: im.lovehk.xyz
-  type: anytls
-  udp: true
-- name: 🇨🇦_加拿大
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.61
-  servername: 44-ml-2.ccc4vortex.top
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  tls: true
+  sni: likejennie.pages.dev
   type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: 🇨🇦_加拿大 (2)
+- client-fingerprint: chrome
+  name: 🇨🇦_加拿大
   network: ws
   port: 443
-  server: 23.227.38.171
-  servername: eeeccc.ttttlefjljl.xyz
+  server: 184.107.141.234
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
+  sni: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
   tls: true
   type: vless
   udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
   ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- client-fingerprint: chrome
-  name: 🇨🇦_加拿大 (3)
+    path: /vless
+- client-fingerprint: firefox
+  name: 🇨🇦_加拿大 (2)
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 23.227.38.99
-  servername: uuu-2-8uuu.ccc3cosmo.top
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 2053
+  server: 104.248.107.186
+  servername: likejennie.pages.dev
   skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: likejennie.pages.dev
   tls: true
   type: trojan
   udp: true
   ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- cipher: chacha20-ietf-poly1305
+    path: /
+- client-fingerprint: firefox
   name: 🇨🇦_加拿大 (4)
+  network: ws
+  port: 443
+  server: 104.248.107.186
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- client-fingerprint: firefox
+  name: 🇨🇦_加拿大 (5)
+  network: ws
+  port: 443
+  server: 51.161.11.51
+  servername: vip.freevpn.cloudns.biz
+  skip-cert-verify: false
+  sni: vip.freevpn.cloudns.biz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0bb8b560-b056-4245-8b9d-231a0a78c54b
+  ws-opts:
+    headers:
+      Host: vip.freevpn.cloudns.biz
+    path: /0bb8b560-b056-4245-8b9d-231a0a78c54b
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇦_加拿大 (3)
   password: qXOkXQ1RuWoCcruQEaeJ9u
   port: 443
   server: 212.193.6.205
@@ -2859,45 +3302,43 @@ proxies:
     headers:
       Host: capitalnet.sameasyou.sbs
     path: /
-- auth: Hy2@66.154.102.29#Secure
-  name: '🇨🇦 加拿大 | CAN #3'
-  password: Hy2@66.154.102.29#Secure
-  port: 8444
-  server: 66.154.102.29
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: hysteria2
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: 🇨🇦 加拿大 | CAN 2
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-ca.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 5CD3EB
+  network: ws
+  port: 8443
+  server: 162.159.140.245
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - name: 🇨🇦
   network: ws
-  port: 8880
-  server: 104.21.23.72
-  tls: false
-  type: vless
-  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
+  password: humanity
+  port: 443
+  server: 104.18.152.208
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
   ws-opts:
-    headers:
-      Host: calm-haze-d105.21-7cd.workers.dev
-    path: /pyip=ProxyIP.SG.CMLiussss.net
-- name: 加拿大_4
+    path: /assignment
+- client-fingerprint: unsafe
+  name: 'CA加拿大 #7'
   network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
+  port: 443
+  server: 172.64.149.88
+  servername: top-e4s.pages.dev
   tls: true
   type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
   ws-opts:
     headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
+      Host: top-e4s.pages.dev
+    path: /
 - name: '🇨🇦 #1'
   network: ws
   port: 8880
@@ -2919,18 +3360,42 @@ proxies:
   type: trojan
   ws-opts:
     path: /assignment
-- client-fingerprint: unsafe
-  name: 'CA加拿大 #2'
+- name: 'CA加拿大 #4'
   network: ws
   port: 443
-  server: 172.64.149.88
-  servername: top-e4s.pages.dev
+  server: 23.227.38.171
+  servername: eeeccc.ttttlefjljl.xyz
   tls: true
   type: vless
-  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   ws-opts:
     headers:
-      Host: top-e4s.pages.dev
+      Host: eeeccc.ttttlefjljl.xyz
+    path: /images
+- name: 加拿大_4
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  tls: true
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
+- client-fingerprint: chrome
+  name: 'CA加拿大 #10'
+  network: ws
+  port: 443
+  server: 162.159.198.1
+  servername: v6-95o.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v6-95o.pages.dev
     path: /
 - name: 加拿大_1
   network: ws
@@ -2944,66 +3409,10 @@ proxies:
     headers:
       Host: b.rack.sxsc.dpdns.org
     path: /?ed=2048
-- name: '🇨🇦 #3'
-  network: httpupgrade
-  port: 2052
-  server: 104.21.88.174
-  tls: false
-  type: vless
-  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
-  ws-opts:
-    headers:
-      Host: nexo.xelviro.ir
-    path: /wss
-- name: '🇨🇦 #4'
-  network: ws
-  port: 8080
-  server: 104.21.70.21
-  servername: xstack.mahanfixe.workers.dev
-  tls: false
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      Host: xstack.mahanfixe.workers.dev
-    path: /xiron
-- name: 加拿大_7
-  network: ws
-  port: 443
-  server: 172.64.152.19
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: '🇨🇦 #5'
-  network: httpupgrade
-  port: 8880
-  server: 104.17.121.110
-  tls: false
-  type: vless
-  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
-  ws-opts:
-    headers:
-      Host: svn-panel-team.lorqino.ir
-    path: /mmd
-- name: '🇨🇦 #6'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.208
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: /assignment
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: '🇨🇦 #7'
+  name: '🇨🇦 #3'
   network: ws
   port: 443
   server: 104.17.147.208
@@ -3016,6 +3425,76 @@ proxies:
     headers:
       Host: b.rack.sxsc.dpdns.org
     path: /?ed=2048
+- name: 'CA加拿大 #11'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: '🇨🇦 #4'
+  network: httpupgrade
+  port: 8880
+  server: 104.17.121.110
+  tls: false
+  type: vless
+  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
+  ws-opts:
+    headers:
+      Host: svn-panel-team.lorqino.ir
+    path: /mmd
+- name: '🇨🇦 #5'
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
+- name: '🇨🇦 #6'
+  network: ws
+  port: 8880
+  server: 104.21.23.72
+  tls: false
+  type: vless
+  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
+  ws-opts:
+    headers:
+      Host: calm-haze-d105.21-7cd.workers.dev
+    path: /pyip=ProxyIP.SG.CMLiussss.net
+- client-fingerprint: chrome
+  name: 🇫🇷FR_24
+  network: ws
+  port: 443
+  server: 172.67.67.89
+  servername: v1n4.11676767.xyz
+  tls: true
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n4.11676767.xyz
+    path: /pdf/out.html
+- name: 加拿大_7
+  network: ws
+  port: 443
+  server: 172.64.152.19
+  servername: jp3.yohototo.top
+  tls: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - name: 加拿大_3
   network: ws
   port: 443
@@ -3028,3 +3507,14 @@ proxies:
     headers:
       Host: 1.proxy2.us.ci.
     path: /?ed=2560
+- name: '🇨🇦 #7'
+  network: httpupgrade
+  port: 2052
+  server: 104.21.88.174
+  tls: false
+  type: vless
+  uuid: 81e09a82-fe8d-4393-aefb-747322b20795
+  ws-opts:
+    headers:
+      Host: nexo.xelviro.ir
+    path: /wss
