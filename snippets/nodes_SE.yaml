@@ -1,29 +1,21 @@
 proxies:
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
+- name: SE%E7%91%9E%E5%85%B8%28v2clash...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 89.22.233.52
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - name: SE 12 → tg@nicevpn123
   password: dGKXcHgs3P
   port: 80
   server: 185.146.173.66
   skip-cert-verify: true
   type: trojan
-- alterId: 64
-  cipher: auto
-  name: SE 17 → tg@nicevpn123
-  network: ws
-  port: 443
-  server: 148.135.33.228
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: 148.135.33.228
-    path: /
 - alterId: 0
   cipher: auto
   name: SE 20 → tg@nicevpn123
@@ -36,6 +28,19 @@ proxies:
   ws-opts:
     headers:
       Host: 185.146.173.129
+    path: /
+- alterId: 64
+  cipher: auto
+  name: SE 17 → tg@nicevpn123
+  network: ws
+  port: 443
+  server: 148.135.33.228
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: 148.135.33.228
     path: /
 - alterId: 0
   cipher: auto
@@ -68,27 +73,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: SE%E7%91%9E%E5%85%B8%28v2clash...
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 89.22.233.52
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪_SE_瑞典
-  network: ws
-  port: 80
-  server: 185.146.173.167
-  tls: false
-  type: vmess
-  uuid: b1fecac5-0eb0-440c-ba9b-a937b34881d6
-  ws-opts:
-    headers:
-      Host: 185.146.173.167
-    path: /

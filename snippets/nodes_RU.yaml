@@ -1,4 +1,12 @@
 proxies:
+- alpn:
+  - h2
+  name: RU%E4%BF%84%E7%BD%97%E6%96%AF%...
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
 - cipher: chacha20-ietf-poly1305
   name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
   password: VVlAff77CnAU43Aoc5j15Y
@@ -9,12 +17,6 @@ proxies:
   name: 🇷🇺 RU 13 → tg@nicevpn123
   password: U6qnYRhfyDmn8sgn
   port: 9041
-  server: 5.188.181.201
-  type: ss
-- cipher: aes-256-cfb
-  name: 🇷🇺 RU 16 → tg@nicevpn123
-  password: BwcAUZk8hUFAkDGN
-  port: 9031
   server: 5.188.181.201
   type: ss
 - alterId: 0
@@ -31,28 +33,15 @@ proxies:
       Host: 185.148.104.118
     path: /
 - cipher: aes-256-cfb
+  name: 🇷🇺 RU 16 → tg@nicevpn123
+  password: BwcAUZk8hUFAkDGN
+  port: 9031
+  server: 5.188.181.201
+  type: ss
+- cipher: aes-256-cfb
   name: 🇷🇺 RU 23 → tg@nicevpn123
   password: S7KwUu7yBy58S3Ga
   port: 9042
-  server: 5.188.181.201
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺 RU 32 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: de1-vmess.greenssh.xyz
-  tls: false
-  type: vmess
-  uuid: 12612b4e-e426-4b7c-84bd-4a02850abb1e
-  ws-opts:
-    headers:
-      Host: de1-vmess.greenssh.xyz
-    path: /
-- cipher: aes-256-cfb
-  name: 🇷🇺 RU 30 → tg@nicevpn123
-  password: GeregetR8cvQHzYr
-  port: 9030
   server: 5.188.181.201
   type: ss
 - alterId: 0
@@ -67,6 +56,25 @@ proxies:
   ws-opts:
     headers:
       Host: is3-vmess.sshmax.xyz
+    path: /
+- cipher: aes-256-cfb
+  name: 🇷🇺 RU 30 → tg@nicevpn123
+  password: GeregetR8cvQHzYr
+  port: 9030
+  server: 5.188.181.201
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 RU 32 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: de1-vmess.greenssh.xyz
+  tls: false
+  type: vmess
+  uuid: 12612b4e-e426-4b7c-84bd-4a02850abb1e
+  ws-opts:
+    headers:
+      Host: de1-vmess.greenssh.xyz
     path: /
 - cipher: aes-256-cfb
   name: 🇷🇺 RU 43 → tg@nicevpn123

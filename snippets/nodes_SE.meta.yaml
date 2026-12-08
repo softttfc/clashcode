@@ -1,4 +1,15 @@
 proxies:
+- name: SE%E7%91%9E%E5%85%B8%28v2clash...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 89.22.233.52
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -12,31 +23,6 @@ proxies:
   tls: true
   type: vless
   uuid: 84a28628-23f2-41b4-a13e-e24dbe39da23
-- client-fingerprint: firefox
-  encryption: none
-  name: 瑞典_E6A24C
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 6d0d3ct.se1.h1clayd.click
-  tls: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 瑞典_F5F0FC
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
-    short-id: '!!str 54325343'
-  server: 2.26.124.209
-  tls: true
-  type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -52,28 +38,62 @@ proxies:
   uuid: 8786e3f7-8cac-4a17-a555-f3845291a476
 - client-fingerprint: firefox
   encryption: none
-  name: 🇸🇪SE_3|1.4MB/s
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 瑞典_F5F0FC
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
-    short-id: '!!str 4a77484861415543'
-  server: f1a8d9g.se5.hopnode.icu
+    public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
+    short-id: '!!str 54325343'
+  server: 2.26.124.209
   tls: true
   type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
 - client-fingerprint: firefox
   encryption: none
-  name: 🇸🇪SE_2|1021KB/s
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇸🇪 瑞典 | SWE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: '!!str 1c3e8241a8743df9'
+  server: 94.185.83.38
+  tls: true
+  type: vless
+  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇸🇪SE_1|2.7MB/s
   network: grpc
   port: 443
   reality-opts:
     public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
     short-id: '!!str 95f0026670f74aee'
-  server: 45.86.158.103
+  server: 136.148.213.89
   tls: true
   type: vless
   uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇪SE_2|3.7MB/s
+  network: ws
+  port: 443
+  server: 177.3.209.36
+  tls: true
+  type: vless
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
 - client-fingerprint: chrome
   encryption: none
   name: 🇸🇪SE_3|2.9MB/s
@@ -88,46 +108,22 @@ proxies:
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: firefox
   encryption: none
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: 🇸🇪SE_6|2.0MB/s
   network: grpc
-  port: 48115
-  server: 138.124.86.230
+  port: 443
+  reality-opts:
+    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
+    short-id: '!!str 4a77484861415543'
+  server: f1a8d9g.se5.hopnode.icu
   tls: true
   type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- encryption: none
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  network: ws
-  port: 14430
-  server: 5.178.109.174
-  tls: false
-  type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
 - name: SE 12 → tg@nicevpn123
   password: dGKXcHgs3P
   port: 80
   server: 185.146.173.66
   skip-cert-verify: true
   type: trojan
-- alterId: 64
-  cipher: auto
-  name: SE 17 → tg@nicevpn123
-  network: ws
-  port: 443
-  server: 148.135.33.228
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: 148.135.33.228
-    path: /
 - alterId: 0
   cipher: auto
   name: SE 20 → tg@nicevpn123
@@ -140,6 +136,19 @@ proxies:
   ws-opts:
     headers:
       Host: 185.146.173.129
+    path: /
+- alterId: 64
+  cipher: auto
+  name: SE 17 → tg@nicevpn123
+  network: ws
+  port: 443
+  server: 148.135.33.228
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: 148.135.33.228
     path: /
 - alterId: 0
   cipher: auto
@@ -176,15 +185,6 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 5C118B
-  network: tcp
-  port: 1270
-  server: 62.93.166.184
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -198,114 +198,24 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: SE 🇸🇪 | @Raydikalx | 5C118B
+  network: tcp
+  port: 1270
+  server: 62.93.166.184
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: firefox
   encryption: none
-  name: 瑞典_A7EC9E
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '!!str 5d790b096b251cd7'
-  server: 196.196.148.227
-  tls: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 瑞典_4799E3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: '!!str 1c3e8241a8743df9'
-  server: 94.185.83.38
-  tls: true
-  type: vless
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇸🇪SE_1|2.7MB/s
+  name: 🇸🇪SE_3|2.2MB/s
   network: grpc
   port: 443
   reality-opts:
-    public-key: Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8
-    short-id: '!!str 95f0026670f74aee'
-  server: 136.148.213.89
+    public-key: C6nh6hqFTbtizgSH8vGmw2XUxsQAbAW3jPylpgGvfl4
+    short-id: '!!str a1b2c3d4e5f6a7b8'
+  server: 88.216.60.147
   tls: true
   type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_2|3.7MB/s
-  network: ws
-  port: 443
-  server: 177.3.209.36
-  tls: true
-  type: vless
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇪SE_1|2.3MB/s
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
-    short-id: '!!str 441f606393768ae4'
-  server: 31.57.211.76
-  tls: true
-  type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-- name: SE%E7%91%9E%E5%85%B8%28v2clash...
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 89.22.233.52
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪_SE_瑞典
-  network: ws
-  port: 80
-  server: 185.146.173.167
-  tls: false
-  type: vmess
-  uuid: b1fecac5-0eb0-440c-ba9b-a937b34881d6
-  ws-opts:
-    headers:
-      Host: 185.146.173.167
-    path: /
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: SE 🇸🇪 | @Raydikalx | AB4E82
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 138.199.55.246
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: SE 🇸🇪 | @Raydikalx | 63D5AA
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: '!!str 1c3e8241a8743df9'
-  server: 94.185.83.38
-  tls: true
-  type: vless
-  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+  uuid: 1434e9d6-6407-421e-90c9-49e68e81bcea

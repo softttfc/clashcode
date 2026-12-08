@@ -23,19 +23,6 @@ proxies:
     path: /images
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR韩国
-  network: ws
-  port: 16616
-  server: dp8yk.xiaoyan.io
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: dp8yk.xiaoyan.io
-    path: /
-- alterId: 0
-  cipher: auto
   name: qilan.de | KR VMESS 4075821 | ...
   network: tcp
   port: 443
@@ -52,6 +39,19 @@ proxies:
   tls: false
   type: vmess
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR韩国
+  network: ws
+  port: 16616
+  server: dp8yk.xiaoyan.io
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: dp8yk.xiaoyan.io
+    path: /
 - cipher: aes-256-cfb
   name: 🇰🇷 KR 31 → tg@nicevpn123
   password: amazonskr05
@@ -73,22 +73,38 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 30C2DD
+  name: KR 🇰🇷 | @Raydikalx | 168118
+  network: tcp
+  port: 80
+  server: 217.142.138.61
+  tls: false
+  type: vmess
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷239388 | ⚡️Telegram = t.me/S...
   network: tcp
   port: 800
   server: 129.154.61.196
   tls: false
   type: vmess
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- name: '🇰🇷 韩国 | KOR #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+- name: 🇰🇷 韩国 | KOR
+  password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
-  server: starlink-kr1.251313.xyz
+  server: starlink-kr3.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-- name: '🇰🇷 韩国 | KOR #2'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+- name: 🇰🇷 韩国 | KOR 2
+  password: 2tGvJsF7BayQpvr071fYtIYo
+  port: 443
+  server: starlink-kr4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: 🇰🇷 韩国 | KOR 3
+  password: 2tGvJsF7BayQpvr071fYtIYo
   port: 443
   server: starlink-kr2.251313.xyz
   skip-cert-verify: true
