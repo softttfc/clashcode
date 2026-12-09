@@ -3,6 +3,17 @@ proxies:
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
+  server: 206.189.146.48
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
   server: 209.97.161.7
   sni: 0o3vr2n5k2.bpuk2026.top
   type: trojan
@@ -10,7 +21,7 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #1'
+- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #2'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -21,17 +32,33 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- name: 'SG%E6%96%B0%E5%8A%A0%E5%9D%A1%... #2'
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_4|248KB/s|M003-260806 [a0...
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 206.189.146.48
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
+  server: sg-vm.5577472.xyz
+  tls: true
+  type: vmess
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
   ws-opts:
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
+      Host: sg-vm.5577472.xyz
+    path: /
+- name: 🇸🇬SG_2|1.8MB/s
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 179.43.156.121
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+- name: 🇸🇬SG_4|3.2MB/s
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 3456f1.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 新加坡_7ED260
@@ -72,61 +99,12 @@ proxies:
   tls: false
   type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬_SG_新加坡
-  network: ws
-  port: 443
-  server: 128.199.128.117
-  sni: sg.dalxy.eu.org
-  tls: true
-  type: vmess
-  uuid: a88a71fa-ed7c-48d3-89e0-74a00d605d88
-  ws-opts:
-    headers:
-      Host: sg.dalxy.eu.org
-    path: /a88a71fa-ed7c-48d3-89e0-74a00d605d88-vm
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_4|248KB/s|M003-260806 [a0...
-  network: ws
-  port: 443
-  server: sg-vm.5577472.xyz
-  tls: true
-  type: vmess
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  ws-opts:
-    headers:
-      Host: sg-vm.5577472.xyz
-    path: /
-- name: 🇸🇬SG_1|3.4MB/s
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 213.239.156.175
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: 🇸🇬SG_3|1.2MB/s
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 46.250.244.12
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: 🇸🇬SG_2|1.8MB/s
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 179.43.156.121
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-- name: 🇸🇬SG_4|3.2MB/s
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
+- cipher: rc4-md5
+  name: qilan.de | SG OpenRay 7 | 1.9M...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.73
+  type: ss
 - name: 🇸🇬 SG 16 → tg@nicevpn123
   password: yR7hP9aw5L
   port: 443
@@ -152,12 +130,6 @@ proxies:
   server: 139.162.39.206
   skip-cert-verify: true
   type: trojan
-- cipher: aes-256-cfb
-  name: 🇸🇬 SG 40 → tg@nicevpn123
-  password: amazonskr05
-  port: 443
-  server: 13.250.57.60
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇸🇬 SG 37 → tg@nicevpn123
@@ -171,6 +143,12 @@ proxies:
     headers:
       Host: 8.217.85.14
     path: /
+- cipher: aes-256-cfb
+  name: 🇸🇬 SG 40 → tg@nicevpn123
+  password: amazonskr05
+  port: 443
+  server: 13.250.57.60
+  type: ss
 - name: 🇸🇬 SG 7 → tg@nicevpn123
   password: I4bO2YDEgs
   port: 443
@@ -178,6 +156,12 @@ proxies:
   skip-cert-verify: true
   sni: aka.ms
   type: trojan
+- cipher: aes-256-gcm
+  name: SG 🇸🇬 | @Raydikalx | 1B824A
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.73
+  type: ss
 - alterId: 0
   cipher: auto
   name: SG 🇸🇬 | @Raydikalx | 4692CE
@@ -187,12 +171,6 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 1B824A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.73
-  type: ss
 - alterId: 0
   cipher: auto
   name: SG 🇸🇬 | @Raydikalx | 8B6F73
@@ -217,22 +195,43 @@ proxies:
   port: 443
   server: 84.247.155.196
   type: ss
-- name: 🇸🇬 新加坡 | SGP 5
-  password: 2tGvJsF7BayQpvr071fYtIYo
+- name: '%F0%9F%87%B8%F0%9F%87%ACSG_3%7...'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: starlink-sg8.6send.com
+  server: 46.250.244.12
   skip-cert-verify: true
-  sni: www.cloudflare.com
+  sni: 44-ml-2.ccc4vortex.top
   type: trojan
-- cipher: rc4-md5
-  name: qilan.de | SG OpenRay 7 | 1.9M...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.1.186.73
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: SG 🇸🇬 | @Raydikalx | 5A74D2
-  password: 3042ff85fdcd417596b4924248632819
-  port: 1080
-  server: sg-telegram-khp25-viber-09773510813.premiumx.giize.com
-  type: ss
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 敏感时期，更新暂停
+  network: tcp
+  port: 443
+  server: web.51.la
+  tls: true
+  type: vmess
+  uuid: c6e84072-2e69-4928-90af-436b3fcd0663
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 3C463B
+  network: ws
+  port: 54327
+  server: 8.222.172.146
+  tls: false
+  type: vmess
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /
+- name: SG 🇸🇬 | @Raydikalx | 58922D
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: leviko-sg7036.shopingggg.ir
+  sni: hk.catxstar.com
+  type: trojan

@@ -1,15 +1,20 @@
 proxies:
-- name: 🇹🇼[www.v2nodes.com] trojan-TW-...
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+- name: 🇹🇼TW_6|2.1MB/s
+  password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
+- name: 🇹🇼TW_3|1.8MB/s
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zhilegelian2.bpca2026.top
+  sni: zhilegelian2.bpca2026.top
   type: trojan
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼 台湾5
+  name: 🇹🇼TW_1|1.8MB/s
   network: tcp
   port: 443
   reality-opts:
@@ -35,20 +40,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼 台湾8
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
-    short-id: '!!str 7dfc093ffd580612'
-  server: xw600.tw.fastinterbf.com
-  tls: true
-  type: vless
-  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇹🇼 台湾4_1
+  name: 🇹🇼 台湾4
   network: tcp
   port: 443
   reality-opts:
@@ -58,15 +50,33 @@ proxies:
   tls: true
   type: vless
   uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
-- name: 🇹🇼TW_6|2.1MB/s
-  password: 2c366360-0333-4738-9423-6d5b378e3594
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰_HK_中国香港->🇹🇼_TW_中国台湾
+  network: tcp
+  port: 2510
+  server: world.t.51guangtaobao.com
+  tls: false
+  type: vmess
+  uuid: 1d3d868e-ae7b-3762-b9d9-a7f267494c7e
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇹🇼TW_2|2.8MB/s
+  network: ws
   port: 443
-  server: zephyr-tw2.bpca2026.top
-  sni: zephyr-tw2.bpca2026.top
-  type: trojan
-- name: 🇹🇼TW_3|1.8MB/s
-  password: 2c366360-0333-4738-9423-6d5b378e3594
+  server: 151.242.188.249
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+- name: '%F0%9F%87%B9%F0%9F%87%BCTW_1%7...'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: zhilegelian2.bpca2026.top
-  sni: zhilegelian2.bpca2026.top
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
   type: trojan
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
