@@ -1,33 +1,8 @@
 proxies:
-- name: 🇹🇼TW_6|2.1MB/s
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  port: 443
-  server: zephyr-tw2.bpca2026.top
-  sni: zephyr-tw2.bpca2026.top
-  type: trojan
-- name: 🇹🇼TW_3|1.8MB/s
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  port: 443
-  server: zhilegelian2.bpca2026.top
-  sni: zhilegelian2.bpca2026.top
-  type: trojan
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼TW_1|1.8MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
-    short-id: '!!str dabd7ab0701e8e66'
-  server: xw1.tw.fastline0927.com
-  tls: true
-  type: vless
-  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇹🇼 台湾1
+  name: 🇹🇼 台湾1_1
   network: tcp
   port: 443
   reality-opts:
@@ -40,7 +15,20 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼 台湾4
+  name: 🇹🇼 台湾5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: YtwDx6ADPfWS2nZ4rfOyhAviKvPhZH5O2znWd-wW-XY
+    short-id: '!!str dabd7ab0701e8e66'
+  server: xw1.tw.fastline0927.com
+  tls: true
+  type: vless
+  uuid: 9770c2ad-b14d-4830-87fd-6032331fdab9
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇹🇼 台湾4_3
   network: tcp
   port: 443
   reality-opts:
@@ -50,6 +38,36 @@ proxies:
   tls: true
   type: vless
   uuid: 6c42fef6-9438-4d14-84f0-8937e30cd00c
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇹🇼TW_2|2.8MB/s
+  network: ws
+  port: 443
+  server: 151.242.188.249
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+- name: 🇹🇼TW_6|2.1MB/s
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
+- name: 🇹🇼TW_3|1.8MB/s
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zhilegelian2.bpca2026.top
+  sni: zhilegelian2.bpca2026.top
+  type: trojan
+- encryption: none
+  name: TW台湾(mibei77.com 米贝节点分享) (11)
+  network: grpc
+  port: 8443
+  server: 212.115.55.88
+  sni: lesnoy-cherdak.duckdns.org
+  tls: true
+  type: vless
+  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
 - alterId: 0
   cipher: auto
   name: 🇭🇰_HK_中国香港->🇹🇼_TW_中国台湾
@@ -61,22 +79,28 @@ proxies:
   uuid: 1d3d868e-ae7b-3762-b9d9-a7f267494c7e
 - client-fingerprint: chrome
   encryption: none
-  name: 🇹🇼TW_2|2.8MB/s
-  network: ws
+  flow: xtls-rprx-vision
+  name: 🇹🇼 台湾8
+  network: tcp
   port: 443
-  server: 151.242.188.249
+  reality-opts:
+    public-key: 4OC3KaKmVLLb1opkA9C0HdcATtIJlYy_VQlkCMm0eVc
+    short-id: '!!str 7dfc093ffd580612'
+  server: xw600.tw.fastinterbf.com
   tls: true
   type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-- name: '%F0%9F%87%B9%F0%9F%87%BCTW_1%7...'
-  network: ws
+  uuid: f3d6326a-795c-4cd7-bd2a-13ef05ec93a3
+- name: 🇹🇼 台湾1
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 25476
+  server: ddrr2.tube-cat.com
+  skip-cert-verify: true
+  sni: r.KR3.cat.bilibili.com
+  type: trojan
