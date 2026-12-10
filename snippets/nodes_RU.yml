@@ -875,18 +875,9 @@ proxies:
   tls: false
   type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: '俄罗斯 051 #1'
-  network: tcp
-  port: 11052
-  server: 45.67.230.79
-  skip-cert-verify: true
-  type: vmess
-  uuid: 314185f7-931d-4656-922d-0857e7afd224
 - alterId: 64
   cipher: auto
-  name: '俄罗斯 052 #1'
+  name: '俄罗斯 007 #1'
   network: ws
   port: 30002
   server: 185.173.94.1
@@ -898,6 +889,46 @@ proxies:
     headers:
       Host: www.17336793.xyz
     path: /path/191019072927
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 008 #1'
+  network: ws
+  port: 80
+  server: 195.54.174.18
+  skip-cert-verify: true
+  type: vmess
+  uuid: 6d6f413f-3dc2-4d02-8d35-8b45e39feb72
+  ws-opts:
+    headers:
+      Host: 195.54.174.18
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 009 #1'
+  network: http
+  port: 26743
+  server: 194.87.248.27
+  skip-cert-verify: true
+  type: vmess
+  uuid: 59952a8e-b712-4190-d85e-f9aadd65faa0
+- alterId: 64
+  cipher: auto
+  name: '俄罗斯 010 #1'
+  network: http
+  port: 37672
+  server: 176.119.159.245
+  skip-cert-verify: true
+  type: vmess
+  uuid: 86b4e35c-1061-47b3-8c6c-811d1853a477
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 011 #1'
+  network: tcp
+  port: 22324
+  server: 89.223.95.77
+  skip-cert-verify: true
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - cipher: aes-256-gcm
   name: '🇷🇺139908 | ⚡️Telegram = t.me/S... #1'
   password: 6b39ae3234dfd68b
@@ -910,21 +941,24 @@ proxies:
   port: 18443
   server: 91.206.92.158
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺RU-193.46.56.210-0098
-  network: ws
-  port: 27625
-  server: 193.46.56.210
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9ede1821-81cf-484b-d710-f9c4712a30bc
-  ws-opts:
-    path: /
-- name: 🇷🇺RU-159.194.246.98-0202
+- cipher: chacha20-ietf-poly1305
+  name: '🇦🇱[www.v2nodes.com] ss-AL-1490... #2'
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  port: 43558
+  server: 130.49.189.158
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #2'
+  password: VVlAff77CnAU43Aoc5j15Y
+  port: 5112
+  server: 90.156.203.62
+  type: ss
+- alpn:
+  - h2
+  name: 'RU俄罗斯 #1'
+  network: tcp
   password: 5GLNLmNZFM
-  port: 2053
+  port: 8443
   server: 159.194.246.98
   sni: 159.194.246.98
   type: trojan
@@ -936,16 +970,7 @@ proxies:
   type: trojan
 - alpn:
   - h2
-  name: 'RU俄罗斯 #5'
-  network: tcp
-  password: 5GLNLmNZFM
-  port: 8443
-  server: 159.194.246.98
-  sni: 159.194.246.98
-  type: trojan
-- alpn:
-  - h2
-  name: 'RU俄罗斯 #7'
+  name: 'RU俄罗斯 #6'
   network: tcp
   password: 5GLNLmNZFM
   port: 2095
