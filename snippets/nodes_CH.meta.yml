@@ -68,11 +68,39 @@ proxies:
   sub_tag: A004-260618
   type: ss
   udp: true
+- name: 🇨🇭CH_2|93KB/s|R002-260618 [3a6...
+  port: 9443
+  server: 37.120.213.210
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇨🇭CH_3|395KB/s|B007-260618 [44...
+  network: xhttp
+  packet-encoding: xudp
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
+  sub_tag: B007-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  xhttp-opts:
+    host: ch3.skskks.top
+    mode: auto
+    path: /xh
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇨🇭CH_2|225KB/s|M003-260806 [7d...
+  name: 🇨🇭CH_2|81KB/s|M003-260806 [9c9...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.166.88.127
+  server: 79.127.184.104
   sub_tag: M003-260806
   type: ss
   udp: true
@@ -84,6 +112,20 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇨🇭_CH_瑞士
+  port: 443
+  reality-opts:
+    public-key: q_lfutznS1iTS7bGphTIGMYVeht-8clcf_IfzIf4mBQ
+    short-id: '10a5c8e2f4b7d936'
+  server: 199.68.196.79
+  servername: ch.tunnelx.space
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: ab7d5ea9-6eca-47c3-b14b-67378fc2d7c2
 - name: CH 1 → tg@nicevpn123
   password: 55319b01-5d85-48a2-a40a-0b3fc1985755
   port: 11005
@@ -119,22 +161,10 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
-- name: '瑞士 001 #1'
-  network: ws
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
-  tls: false
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -143,7 +173,7 @@ proxies:
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
 - client-fingerprint: chrome
-  name: '瑞士 003 #1'
+  name: '瑞士 002 #1'
   network: ws
   password: eeb6823c-b926-4ea2-866a-5542edd26e59
   port: 443
@@ -154,7 +184,7 @@ proxies:
     headers:
       Host: tjsp.hhxaf.cc.cd
     path: /
-- name: '瑞士 005 #1'
+- name: '瑞士 004 #1'
   network: ws
   packet-encoding: xudp
   port: 443
@@ -171,38 +201,14 @@ proxies:
     path: /proxyip=3cfb8e26.tp30304.ip.090227.xyz
 - alterId: 0
   cipher: auto
-  name: '瑞士 006 #1'
+  name: '瑞士 005 #1'
   network: tcp
   port: 38998
   server: 178.83.45.29
   skip-cert-verify: true
   type: vmess
   uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
-- client-fingerprint: chrome
-  name: '瑞士 007 #1'
-  network: xhttp
-  port: 443
-  server: 138.124.6.228
-  servername: fi1.internium.forum
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 46b43ca5-c192-4e45-9515-f393ed9835b0
-- client-fingerprint: chrome
-  name: '瑞士 008 #1'
-  network: xhttp
-  port: 443
-  server: pl1.internium.forum
-  servername: pl1.internium.forum
-  skip-cert-verify: false
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 46b43ca5-c192-4e45-9515-f393ed9835b0
-- name: '瑞士 009 #1'
+- name: '瑞士 006 #1'
   network: ws
   port: 2032
   server: turkey.nyanners.ir
@@ -219,7 +225,7 @@ proxies:
     path: /audio
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '瑞士 010 #1'
+  name: '瑞士 007 #1'
   network: tcp
   port: 8443
   server: 138.124.244.77
@@ -231,7 +237,7 @@ proxies:
   udp: true
   uuid: 8787dd0a-095a-414e-804f-a7d16a1ae166
 - client-fingerprint: chrome
-  name: '瑞士 011 #1'
+  name: '瑞士 008 #1'
   network: tcp
   port: 443
   server: 179.43.187.67
@@ -242,7 +248,7 @@ proxies:
   type: vless
   udp: true
   uuid: 9dd38d60-e683-47c6-bd53-d71bdfee78f3
-- name: '瑞士 012 #1'
+- name: '瑞士 009 #1'
   network: tcp
   port: 2086
   server: 138.124.123.127
@@ -252,17 +258,17 @@ proxies:
   type: vless
   udp: true
   uuid: b6606cb0-e15d-4813-94af-985028c4b9f3
-- cipher: aes-256-gcm
-  name: 🇨🇭CH_1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.75
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇨🇭 CH | 208.69.78.133
   password: ncIkubmoDGslAA
   port: 443
   server: 208.69.78.133
+  type: ss
+- cipher: aes-256-gcm
+  name: '1 #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭241176 | ⚡️Telegram = t.me/S... #1'
@@ -299,27 +305,46 @@ proxies:
     headers:
       Host: db66aft.ch1.h1clayd.click
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #2'
+  name: 🇨🇭CH_1|136KB/s|M003-260806
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.251
+  server: 23.166.88.127
+  sub_tag: M003-260806
   type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇭CH_2|322KB/s|B007-260618
+  password: ncIkubmoDGslAA
+  port: 443
+  server: 208.69.78.133
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇭CH_3|223KB/s|B007-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.189
+  sub_tag: B007-260618
+  type: ss
+  udp: true
 - client-fingerprint: firefox
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇨🇭CH_1|169KB/s|A004-260618
+  name: 🇨🇭CH_4|423KB/s|M003-260806
   network: raw
   packet-encoding: xudp
-  port: 52014
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 186.190.215.12
-  servername: cloudflare.com
-  sub_tag: A004-260618
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: '19253fae84102271'
+  server: 45.90.59.15
+  servername: www.cloudflare.com
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
   xudp: true
 - client-fingerprint: firefox
   name: 🇨🇭CH_1|1.3MB/s
@@ -334,7 +359,7 @@ proxies:
   type: vless
   udp: true
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-- name: '🇨🇭CH_2|2.3MB/s|K001-260618 #1'
+- name: '🇨🇭CH_2|2.3MB/s|K001-260618 #2'
   password: ''
   port: 9443
   server: 149.88.27.33
@@ -346,51 +371,17 @@ proxies:
   username: ''
   x-toolall-mihomo: true
 - cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | ACB330
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: CH 🇨🇭 | @Raydikalx | 68B652
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.189
   type: ss
   udp: true
-- client-fingerprint: safari
-  name: CH 🇨🇭 | @Raydikalx | 4E2043
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
-    short-id: 'e5bf7369f94cab43'
-  server: 208.69.78.217
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: CH 🇨🇭 | @Raydikalx | 15C43B
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-    short-id: '19253fae84102271'
-  server: 45.90.59.15
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
 - cipher: aes-256-gcm
-  name: CH 🇨🇭 | @Raydikalx | A8CFC7
+  name: CH 🇨🇭 | @Raydikalx | ACB330
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: leviko-ch4663.shopingggg.ir
+  server: 23.166.88.127
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -400,20 +391,6 @@ proxies:
   server: 79.127.184.104
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: CH 🇨🇭 | @Raydikalx | 10318C
-  network: xhttp
-  port: 29004
-  server: ch4.timingsupport.ir
-  servername: chtls.timingsupport.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
-  xhttp-opts:
-    host: chtls.timingsupport.ir
-    mode: auto
-    path: /
 - cipher: aes-256-gcm
   name: CH 🇨🇭 | @Raydikalx | 3EA9E3
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -436,6 +413,20 @@ proxies:
   type: vless
   udp: true
   uuid: 43875cea-4940-4e9c-8362-b3858171968f
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: CH 🇨🇭 | @Raydikalx | 15C43B
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: '19253fae84102271'
+  server: 45.90.59.15
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
 - cipher: chacha20-ietf-poly1305
   name: CH 🇨🇭 | @Raydikalx | B03ACD
   password: ncIkubmoDGslAA
@@ -443,38 +434,56 @@ proxies:
   server: 208.69.78.133
   type: ss
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: CH 🇨🇭 | @Raydikalx | 0B7909
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
+    short-id: '19253fae84102271'
+  server: 45.90.59.15
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
 - name: 🇨🇭239510 | ⚡️Telegram = t.me/S...
   port: 33055
   server: 85.208.69.43
   tls: false
   type: vless
   uuid: ce8faf30-b1d6-4a53-95a0-8520dc609db3
-- auth: Mk6sj10DZqYyrZOLFJhXucSV
-  name: 🇨🇭 瑞士 | CHE
-  password: Mk6sj10DZqYyrZOLFJhXucSV
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: OcxQQbblgRmqwNzMVxFhGs7Q
-  name: 🇨🇭 瑞士 | CHE 2
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
-  name: 🇨🇭 瑞士 | CHE 3
-  password: CG-LPMl3zidAEVb2mib0SPkW
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: grpc
+  name: '🇨🇭 瑞士 | CHE #2'
+  network: grpc
+  port: 3280
+  server: ch1-6k9.wcloud.su
+  servername: ch1-6k9.wcloud.su
+  tls: true
+  type: vless
+  udp: true
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇨🇭 瑞士 | CHE #1 #1'
+  network: grpc
+  port: 3280
+  server: ch1-6k9.wcloud.su
+  servername: ch1-6k9.wcloud.su
+  tls: true
+  type: vless
+  uuid: c10d882e-f5e0-4015-9987-c566e43ef8ad
 - client-fingerprint: chrome
-  name: 🇨🇭_瑞士
+  name: 🇨🇭_瑞士 (3)
   network: ws
   port: 443
   server: 199.68.196.28
@@ -489,22 +498,6 @@ proxies:
     headers:
       Host: tvvtvtv.pages.dev
     path: /
-- client-fingerprint: firefox
-  name: 🇨🇭_瑞士 (2)
-  network: ws
-  port: 8443
-  server: 83.228.193.229
-  servername: senflarelink-node-4ov84o.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-4ov84o.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-4ov84o.pages.dev
-    path: /flow=
 - client-fingerprint: chrome
   name: 🇨🇭_瑞士 (4)
   network: ws
@@ -521,6 +514,32 @@ proxies:
     headers:
       Host: uk1.connectsuite.org
     path: /cdn-cgi/ws
+- client-fingerprint: ios
+  name: 🇨🇭 CH | 131.123.34.193
+  network: tcp
+  port: 1350
+  reality-opts:
+    public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
+    short-id: '9b60d3'
+  server: p2real5.greewebservices.ir
+  servername: play.googleapis.com
+  tls: true
+  type: vless
+  uuid: bee52362-4183-42c5-b065-d3a3f344d00c
+- client-fingerprint: firefox
+  name: 🇨🇭 CH | 143.246.202.102
+  network: xhttp
+  port: 8010
+  server: 143.246.202.102
+  servername: ch2.skskks.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch2.skskks.top
+    path: /xh
 - client-fingerprint: ''
   name: '[CH] Art.29'
   network: tcp
@@ -545,10 +564,22 @@ proxies:
   tls: true
   type: vless
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+- client-fingerprint: firefox
+  name: '[CH] Art.29 #3'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: 'e572b6579ea525d4'
+  server: 71b840t.de40.hopnode.icu
+  servername: 71b840t.de40.hopnode.icu
+  tls: true
+  type: vless
+  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
 - client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: fbff9296e4c2
-  name: '[CH] Art.29 #3'
+  name: '[CH] Art.29 #4'
   network: grpc
   port: 443
   reality-opts:
@@ -561,7 +592,7 @@ proxies:
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[CH] Art.29 #4'
+  name: '[CH] Art.29 #5'
   network: tcp
   port: 2408
   reality-opts:
@@ -572,9 +603,22 @@ proxies:
   tls: true
   type: vless
   uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
+- client-fingerprint: ''
+  flow: xtls-rprx-vision
+  name: '[CH] Art.29 #6'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7xixVa1i5CsAiwrPlFXHv7G2mCQbT4AvPFqnqwFrEho
+    short-id: '5e13aacb2a4c9c41'
+  server: 84.75.64.218
+  servername: be54bct.nl12.hopnode.icu
+  tls: true
+  type: vless
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[CH] Art.29 #5'
+  name: '[CH] Art.29 #8'
   network: tcp
   port: 2400
   reality-opts:
@@ -586,7 +630,7 @@ proxies:
   type: vless
   uuid: 71fc1517-a797-459d-9b01-ab495dbe17e6
 - client-fingerprint: firefox
-  name: '[CH] Art.29 #6'
+  name: '[CH] Art.29 #10'
   network: xhttp
   port: 443
   reality-opts:
@@ -627,40 +671,22 @@ proxies:
   tls: true
   type: vless
   uuid: 90157e25-cee1-4217-921e-91f300bc1a24
-- auth: G56238Q0EQESm3j5LFzql2DR
-  name: '🇨🇭 瑞士 | CHE #1'
-  password: G56238Q0EQESm3j5LFzql2DR
+- client-fingerprint: firefox
+  name: 🇨🇭CH_4
+  network: xhttp
   port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇨🇭 瑞士 | CHE #2'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: G56238Q0EQESm3j5LFzql2DR
-  name: '🇨🇭 瑞士 | CHE #3'
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇨🇭 瑞士 | CHE 2 #1'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+  reality-opts:
+    public-key: KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE
+    short-id: 'c898929c408fec52'
+  server: e3b2d8x.ch1.h1clayd.click
+  servername: e3b2d8x.ch1.h1clayd.click
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  ws-opts:
+    headers:
+      Host: e3b2d8x.ch1.h1clayd.click
+    path: /958588e311e6
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇨🇭
@@ -674,6 +700,33 @@ proxies:
   tls: true
   type: vless
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: firefox
+  name: 🇨🇭CH_5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: '8e80a263986b5eac'
+  server: 84.75.64.42
+  servername: db66aft.ch1.h1clayd.click
+  tls: true
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇨🇭CH_3
+  network: xhttp
+  port: 8010
+  server: 185.103.164.69
+  servername: ch3.skskks.top
+  tls: true
+  type: vless
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  ws-opts:
+    headers:
+      Host: ch3.skskks.top
+    path: /xh
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '🇨🇭 #1'
@@ -687,30 +740,21 @@ proxies:
   tls: true
   type: vless
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: vless-grpc-reality
-  name: '🇨🇭 #2'
-  network: grpc
-  port: 2096
+- client-fingerprint: firefox
+  name: 🇨🇭CH_1
+  network: tcp
+  port: 2053
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  server: ns.l90909l.vip
-  servername: id.vk.com
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: 'e5bf7369f94cab43'
+  server: 208.69.78.217
+  servername: www.apple.com
   tls: true
   type: vless
-  uuid: 3fcec4e4-a674-44d2-8cae-c253cec43b9c
-- name: 🇨🇭CH_3
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: 140.238.213.114
-  tls: false
-  type: hysteria2
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇨🇭 #3'
+  name: '🇨🇭 #2'
   network: tcp
   port: 8443
   reality-opts:
@@ -721,3 +765,30 @@ proxies:
   tls: true
   type: vless
   uuid: 7f89560c-b9f0-4c56-b3e0-1b1bdafe0b08
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: vless-grpc-reality
+  name: '🇨🇭 #3'
+  network: grpc
+  port: 2096
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: ns.l90909l.vip
+  servername: id.vk.com
+  tls: true
+  type: vless
+  uuid: 3fcec4e4-a674-44d2-8cae-c253cec43b9c
+- name: CH【高速节点：https://vip.a3f.xyz】7
+  network: ws
+  port: 443
+  server: 194.147.173.117
+  servername: uk1.connectsuite.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  ws-opts:
+    headers:
+      Host: uk1.connectsuite.org
+    path: /cdn-cgi/ws

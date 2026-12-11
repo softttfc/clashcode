@@ -68,6 +68,24 @@ proxies:
   network: ws
   port: 443
   reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: 'b68f7194'
+  server: 45.63.127.213
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_JP_日本_IPV4 (2)
+  network: ws
+  port: 443
+  reality-opts:
     public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
     short-id: '9dde1fdb'
   server: 45.76.100.165
@@ -77,6 +95,24 @@ proxies:
   tls: true
   type: vless
   uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_JP_日本_IPV4 (3)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: '0c0c806b'
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
   ws-opts:
     headers:
       Host: itunes.apple.com
@@ -113,61 +149,88 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇯🇵JP_1|159KB/s|K001-260618 [9b...
-  password: wZMrP9NAAYp7RVDmqUjnEg
+- name: 🇸🇬_新加坡 (6)
+  network: ws
+  port: 8443
+  server: 161.118.227.139
+  servername: senflarelink-node-m3bfbn.pages.dev
+  skip-cert-verify: false
+  sni: senflarelink-node-m3bfbn.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+    path: /flow=
+- name: JP日本(mibei77.com 米贝节点分享) (3)
+  network: ws
   port: 443
-  server: 167.17.179.141
-  sub_tag: K001-260618
+  server: 62.106.70.68
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  sni: jp3.yohototo.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- name: 🇯🇵_日本 (6)
+  network: ws
+  port: 443
+  server: 167.179.77.74
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /go.php/products
+- name: 🇸🇨_塞舌尔
+  port: 443
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: '5d790b096b251cd7'
+  server: 196.196.148.227
+  servername: 6d0d3ct.se5.h1clayd.shop
+  skip-cert-verify: false
+  sni: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_2|259KB/s|B007-260618 [8e...
+  password: '123456'
+  port: 5555
+  server: 47.91.16.50
+  sub_tag: B007-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP日本丨yoyapai.com (4)
+  name: 🇯🇵JP_3|64KB/s|M003-260806 [8f2...
   password: '123456'
   port: 5555
-  server: 47.91.15.175
-  skip-cert-verify: false
-  tls: false
+  server: 8.216.9.151
+  sub_tag: M003-260806
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: 🇯🇵JP_2|278KB/s|M003-260806 [a4...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: jp.cf.877774.xyz
-  servername: 33333.bpjp2027.top
-  sub_tag: M003-260806
-  tls: true
+- name: 🇯🇵JP_1|122KB/s|C002-260622 [d1...
+  network: tcp
+  port: 18461
+  server: 168.110.21.56
+  sub_tag: C002-260622
   type: vless
   udp: true
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
-  ws-opts:
-    headers:
-      Host: 33333.bpjp2027.top
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/43.0.2357.65 Safari/537.36
-    path: /images
-  xudp: true
-- client-fingerprint: chrome
-  name: 🇯🇵JP_1|232KB/s|M003-260806 [f1...
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: jl78lp.cf.877774.xyz
-  servername: jpa01.gg9901.uk
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
-  ws-opts:
-    headers:
-      Host: jpa01.gg9901.uk
-      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/67.0.3396.99 Safari/537.36
-    path: /images
-  xudp: true
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - client-fingerprint: chrome
   name: 🇯🇵 日本3|@ripaojiedian
   network: ws
@@ -265,144 +328,16 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: JP日本(mibei77.com 米贝节点分享)_2
-  network: ws
-  port: 2083
-  server: 167.148.6.161
-  servername: eeeccc.tkgogocsgo.top
+- cipher: aes-256-gcm
+  name: 🇯🇵JP日本丨yoyapai.com (4)
+  password: '123456'
+  port: 5555
+  server: 47.91.15.175
   skip-cert-verify: false
-  sni: eeeccc.tkgogocsgo.top
-  tls: true
-  type: vless
+  tls: false
+  type: ss
   udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-    path: /images
-- name: JP日本(mibei77.com 米贝节点分享) (2)_2
-  network: ws
-  port: 443
-  server: 138.2.44.32
-  servername: eeeccc.tkgogocsgo.top
-  skip-cert-verify: false
-  sni: eeeccc.tkgogocsgo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.tkgogocsgo.top
-    path: /images
-- name: JP日本(mibei77.com 米贝节点分享) (3)
-  network: ws
-  port: 443
-  server: 13.115.139.162
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- name: JP日本(mibei77.com 米贝节点分享) (5)
-  network: ws
-  port: 443
-  server: 160.251.142.20
-  servername: eeeccc.ttttlefjljl.xyz
-  skip-cert-verify: false
-  sni: eeeccc.ttttlefjljl.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  ws-opts:
-    headers:
-      Host: eeeccc.ttttlefjljl.xyz
-    path: /images
-- client-fingerprint: chrome
-  name: JP日本(mibei77.com 米贝节点分享) (6)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 35.78.169.69
-  servername: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- client-fingerprint: safari
-  name: JP日本(mibei77.com 米贝节点分享) (7)
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 13.158.71.221
-  servername: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: false
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: JP日本(mibei77.com 米贝节点分享)_2_2
-  network: ws
-  port: 8443
-  server: 161.118.227.139
-  servername: senflarelink-node-m3bfbn.pages.dev
-  skip-cert-verify: false
-  sni: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-    path: /flow=
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵_日本
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: '9b395e284c122848'
-  server: 116.206.93.33
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: JP日本(mibei77.com 米贝节点分享) (4)_2
-  port: 443
-  reality-opts:
-    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
-    short-id: 'd0a877c75daf7359'
-  server: 38.207.136.188
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 270c089e-f696-4fe1-8596-8b257d274027
-- name: JP日本(mibei77.com 米贝节点分享) (3)_3
+- name: JP日本(mibei77.com 米贝节点分享) (3)_2
   password: ff664ac3-e1e8-4d3a-aa47-b76b89a1930e
   port: 443
   server: tk-006.xiaoxiaobujidao.xyz
@@ -411,34 +346,166 @@ proxies:
   sni: tk-006.xiaoxiaobujidao.xyz
   type: hysteria2
   udp: true
-- name: JP日本(mibei77.com 米贝节点分享) (4)_3
+- client-fingerprint: chrome
+  name: JP日本(mibei77.com 米贝节点分享) (3)_3
   network: ws
-  port: 443
-  server: 62.106.70.68
-  servername: jp3.yohototo.top
+  port: 2083
+  server: 162.159.236.202
+  servername: iok990.pages.dev
   skip-cert-verify: false
-  sni: jp3.yohototo.top
+  sni: iok990.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: 🇸🇨_塞舌尔 (23)
+      Host: iok990.pages.dev
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: JP日本(mibei77.com 米贝节点分享) (4)_3
+  network: ws
   port: 443
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: '5d790b096b251cd7'
-  server: 196.196.148.227
-  servername: 6d0d3ct.se5.h1clayd.shop
+  server: d7.fu-2.ccwu.cc
+  servername: d7.fu-2.ccwu.cc
   skip-cert-verify: false
-  sni: 6d0d3ct.se5.h1clayd.shop
+  sni: d7.fu-2.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  uuid: 6822f33c-55b0-41b1-8f96-644869942882
+  ws-opts:
+    headers:
+      Host: d7.fu-2.ccwu.cc
+    path: /gXUsF8viys9mv5mnZ75b
+    v2ray-http-upgrade: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: 0obt3m53uI6X5DfDWwPF6o
+  name: JP日本(mibei77.com 米贝节点分享) (5)
+  network: grpc
+  port: 443
+  server: g9.fi-9.ccwu.cc
+  servername: g9.fi-9.ccwu.cc
+  skip-cert-verify: false
+  sni: g9.fi-9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: 12f1493e-d731-481d-848e-e4c5ecbcfcc6
+- client-fingerprint: chrome
+  name: JP日本(mibei77.com 米贝节点分享) (6)
+  network: ws
+  port: 2053
+  server: 104.17.178.140
+  servername: iok990.pages.dev
+  skip-cert-verify: false
+  sni: iok990.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: JP日本(mibei77.com 米贝节点分享) (7)
+  network: ws
+  port: 443
+  server: f1.w-2.de5.net
+  servername: f1.w-2.de5.net
+  skip-cert-verify: false
+  sni: f1.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+  ws-opts:
+    headers:
+      Host: f1.w-2.de5.net
+    path: /C9O3rMzaruAHKyDY
+    v2ray-http-upgrade: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: SJbu3BwzPpQdDbMxyRBQmevaj
+  name: JP日本(mibei77.com 米贝节点分享) (8)
+  network: grpc
+  port: 443
+  server: f0.w-2.de5.net
+  servername: f0.w-2.de5.net
+  skip-cert-verify: false
+  sni: f0.w-2.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇸🇨_塞舌尔 (7)
+  port: 443
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: '217d9020b82aa769'
+  server: 196.196.148.187
+  servername: 33999at.de22.hopnode.icu
+  skip-cert-verify: false
+  sni: 33999at.de22.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: 🇸🇨_塞舌尔 (4)
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: '5bdc33e6167b1475'
+  server: 196.196.149.4
+  servername: ec5a2bg.es2.hopnode.icu
+  skip-cert-verify: false
+  sni: ec5a2bg.es2.hopnode.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- client-fingerprint: chrome
+  name: 尼日尔(mibei77.com 米贝节点分享) (4)
+  network: ws
+  port: 2087
+  server: 104.19.59.172
+  servername: iok990.pages.dev
+  skip-cert-verify: false
+  sni: iok990.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+    path: /
+- name: 🇯🇵JP_1|219KB/s|R002-260618 [50...
+  network: tcp
+  port: 18461
+  server: 168.110.21.56
+  sub_tag: R002-260618
+  type: vless
+  udp: true
+  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
 - client-fingerprint: chrome
   name: 分享日记_5
   network: ws
@@ -3588,16 +3655,6 @@ proxies:
   uuid: 0f494b87-2fdd-4978-b467-04f58d7375ce
   ws-opts:
     path: /
-- name: 分享日记_182_2
-  network: ws
-  port: 443
-  server: 152.67.210.234
-  servername: t1s1.rittbo.kdns.fr
-  tls: true
-  type: vless
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  ws-opts:
-    path: /
 - name: 分享日记_185_2
   network: ws
   port: 80
@@ -4034,17 +4091,6 @@ proxies:
   uuid: 186c6afe-7234-4911-839f-77086e9b7278
   ws-opts:
     path: /
-- client-fingerprint: firefox
-  name: 分享日记_268_2
-  network: ws
-  port: 443
-  server: silver.api-tel.xyz
-  servername: dany.api-tel.xyz
-  tls: true
-  type: vless
-  uuid: 1af6107c-4618-464f-9ac1-7fe2986aead9
-  ws-opts:
-    path: /
 - client-fingerprint: qq
   flow: xtls-rprx-vision
   name: 分享日记_269_2
@@ -4195,19 +4241,6 @@ proxies:
   uuid: 13e22efe-0a8d-4bf1-8263-d66294032737
   ws-opts:
     path: /vless
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 分享日记_292_2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: -CKku6lK0Q3xY8AeusATnAvXcW8ZJlquRTGn1MLHYSA
-  server: spa.sempai.site
-  servername: spa.sempai.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: ba0f90b6-3c3c-4701-b2b6-afe57da05527
 - client-fingerprint: chrome
   name: 分享日记_293_2
   network: ws
@@ -5005,7 +5038,7 @@ proxies:
   udp: true
   ws-opts:
     path: /assignment
-- name: 分享日记_478
+- name: 🇺🇸 美国(yudou789.top 玉豆免费节点) 52
   network: ws
   password: humanity
   port: 443
@@ -5016,7 +5049,7 @@ proxies:
   udp: true
   ws-opts:
     headers:
-      host: www.ignitelimit.com
+      Host: www.ignitelimit.com
     path: /assignment
 - name: 分享日记_480
   network: ws
@@ -5170,15 +5203,6 @@ proxies:
   udp: true
   ws-opts:
     path: /assignment
-- name: 分享日记_504
-  network: tcp
-  password: CF68213490
-  port: 443
-  server: 18.184.4.15
-  skip-cert-verify: false
-  sni: harmless-lab.rooster465.autos
-  type: trojan
-  udp: true
 - name: 分享日记_505
   network: ws
   password: humanity
@@ -5498,21 +5522,6 @@ proxies:
   skip-cert-verify: true
   sni: nrealistic.nn-foto.ru
   type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 分享日记_13_3
-  network: ws
-  port: 80
-  server: 3h-kazakhstan1.09vpn.com
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  ws-opts:
-    headers:
-      host: 3h-kazakhstan1.09vpn.com
-    path: /vmess/
 - client-fingerprint: chrome
   name: 分享日记_15_3
   network: ws
@@ -6488,6 +6497,17 @@ proxies:
   uuid: 073d1d50-8478-47bf-a828-7a1b381931d5
   ws-opts:
     path: /odiyfws
+- client-fingerprint: firefox
+  name: 分享日记_275_3
+  network: ws
+  port: 443
+  server: jush.sukario.ir
+  servername: mesh3.mashadiebod.org
+  tls: true
+  type: vless
+  uuid: fb49cbe4-2307-4784-b6d0-b714d058725a
+  ws-opts:
+    path: /mashdi
 - client-fingerprint: chrome
   name: 分享日记_277_3
   network: ws
@@ -7213,46 +7233,6 @@ proxies:
   skip-cert-verify: true
   sni: assets.gateway-stream.com
   type: hysteria2
-- alterId: 2
-  cipher: auto
-  name: 🇭🇰_HK_中国香港->🇯🇵_JP_日本
-  port: 30806
-  server: v6.hdacd.com
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- name: CH【高速节点：https://vip.a3f.xyz】32
-  network: ws
-  port: 443
-  server: 194.147.173.117
-  servername: uk1.connectsuite.org
-  skip-cert-verify: false
-  sni: uk1.connectsuite.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: 日本(yudou99.com 玉豆分享)_3
-  network: ws
-  port: 443
-  server: 167.179.77.74
-  servername: v1n3.11676767.xyz
-  skip-cert-verify: false
-  sni: v1n3.11676767.xyz
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n3.11676767.xyz
-    path: /go.php/products
 - cipher: aes-256-cfb
   name: 🇯🇵 JP 1 → tg@nicevpn123
   password: amazonskr05
@@ -8311,182 +8291,7 @@ proxies:
   type: vmess
   udp: true
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-- alterId: 0
-  cipher: auto
-  name: '日本 035 #1'
-  network: ws
-  port: 443
-  server: fullaccesstojapannetsubnode1.azurewebsites.net
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
-  ws-opts:
-    headers:
-      Host: fullaccesstojapannetsubnode1.azurewebsites.net
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '日本 036 #1'
-  network: ws
-  port: 80
-  server: 103.35.188.226
-  skip-cert-verify: true
-  type: vmess
-  uuid: 098e7cdd-03b4-435d-8c41-ea608fa637c2
-  ws-opts:
-    headers:
-      Host: 103.35.188.226
-    path: /vmess
-- alterId: 64
-  cipher: auto
-  name: '日本 037 #1'
-  network: ws
-  port: 46666
-  server: 103.72.5.227
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.16004350.xyz
-    path: /path/191019072927
-- alterId: 64
-  cipher: auto
-  name: '日本 038 #1'
-  network: ws
-  port: 48885
-  server: 134.122.184.88
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.13146165.xyz
-    path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: '日本 039 #1'
-  network: ws
-  port: 443
-  server: 146.56.162.25
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
-  ws-opts:
-    headers:
-      Host: lg30.cfcdn3.xyz
-    path: /ray
-- alterId: 0
-  cipher: auto
-  name: '日本 040 #1'
-  network: ws
-  port: 443
-  server: 172.105.223.136
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
-  ws-opts:
-    headers:
-      Host: www.microsoft.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '日本 041 #1'
-  network: ws
-  port: 443
-  server: 124.156.225.184
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
-  ws-opts:
-    headers:
-      Host: azjp.pengui.xyz
-    path: /
-- alterId: 4
-  cipher: auto
-  name: '日本 042 #1'
-  network: ws
-  port: 443
-  server: 202.61.141.130
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
-  ws-opts:
-    headers:
-      Host: 202.61.141.130
-    path: /
-- client-fingerprint: chrome
-  name: '日本 043 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 044 #1'
-  network: ws
-  port: 443
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 045 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 046 #1'
-  network: ws
-  port: 443
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- name: '日本 047 #1'
+- name: '日本 035 #1'
   network: ws
   port: 8880
   server: 156.238.18.221
@@ -8501,7 +8306,7 @@ proxies:
     headers:
       Host: inaslnyekosshernist.borogomsho12pa34.kiling-spoooky---dude.spikevpn.cfd.
     path: /telegram-
-- name: '日本 048 #1'
+- name: '日本 036 #1'
   network: tcp
   port: 10000
   server: 14.137.238.40
@@ -8511,8 +8316,23 @@ proxies:
   type: vless
   udp: true
   uuid: 431fe973-a43a-4fac-bf83-2a772e0d0625
+- name: '日本 037 #1'
+  network: ws
+  port: 443
+  server: 207.65.189.9
+  servername: spsudu.pages.dev
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+  ws-opts:
+    headers:
+      Host: spsudu.pages.dev
+    path: /
 - client-fingerprint: chrome
-  name: '日本 049 #1'
+  name: '日本 038 #1'
   network: grpc
   port: 443
   server: 150.40.126.36
@@ -8524,7 +8344,7 @@ proxies:
   udp: true
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
 - client-fingerprint: chrome
-  name: '日本 050 #1'
+  name: '日本 039 #1'
   network: grpc
   port: 443
   server: static-7wpa.sagereef.org
@@ -8535,7 +8355,19 @@ proxies:
   type: vless
   udp: true
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- name: '日本 051 #1'
+- client-fingerprint: chrome
+  name: '日本 040 #1'
+  network: grpc
+  port: 443
+  server: store-s73x.sagereef.org
+  servername: store-s73x.sagereef.org
+  skip-cert-verify: false
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+- name: '日本 041 #1'
   network: tcp
   port: 443
   server: 134.122.154.210
@@ -8545,7 +8377,7 @@ proxies:
   type: vless
   udp: true
   uuid: 7f549a50-4655-46b6-962d-183cfc532fc9
-- name: '日本 052 #1'
+- name: '日本 042 #1'
   network: tcp
   port: 443
   server: 137.220.221.179
@@ -8555,7 +8387,7 @@ proxies:
   type: vless
   udp: true
   uuid: a16a3336-c9ab-489f-9b85-c973f5e2cfa4
-- name: '日本 053 #1'
+- name: '日本 043 #1'
   network: ws
   port: 443
   server: 151.101.109.223
@@ -8572,7 +8404,166 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
+  name: '日本 044 #1'
+  network: ws
+  port: 443
+  server: fullaccesstojapannetsubnode1.azurewebsites.net
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstojapannetsubnode1.azurewebsites.net
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: '日本 045 #1'
+  network: ws
+  port: 80
+  server: 103.35.188.226
+  skip-cert-verify: true
+  type: vmess
+  uuid: 098e7cdd-03b4-435d-8c41-ea608fa637c2
+  ws-opts:
+    headers:
+      Host: 103.35.188.226
+    path: /vmess
+- alterId: 64
+  cipher: auto
+  name: '日本 046 #1'
+  network: ws
+  port: 46666
+  server: 103.72.5.227
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.16004350.xyz
+    path: /path/191019072927
+- alterId: 64
+  cipher: auto
+  name: '日本 047 #1'
+  network: ws
+  port: 48885
+  server: 134.122.184.88
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.13146165.xyz
+    path: /path/191019072927
+- alterId: 0
+  cipher: auto
+  name: '日本 048 #1'
+  network: ws
+  port: 443
+  server: 146.56.162.25
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    headers:
+      Host: lg30.cfcdn3.xyz
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: '日本 049 #1'
+  network: ws
+  port: 443
+  server: 172.105.223.136
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 8964ea79-1422-460e-b6e2-a16e83a22aab
+  ws-opts:
+    headers:
+      Host: www.microsoft.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '日本 050 #1'
+  network: ws
+  port: 443
+  server: 124.156.225.184
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 7a010436-7b4a-4e65-ade4-844ba074ad58
+  ws-opts:
+    headers:
+      Host: azjp.pengui.xyz
+    path: /
+- alterId: 4
+  cipher: auto
+  name: '日本 051 #1'
+  network: ws
+  port: 443
+  server: 202.61.141.130
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: 202.61.141.130
+    path: /
+- client-fingerprint: chrome
+  name: '日本 052 #1'
+  network: ws
+  port: 443
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 053 #1'
+  network: ws
+  port: 443
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
   name: '日本 054 #1'
+  network: ws
+  port: 443
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- alterId: 0
+  cipher: auto
+  name: '日本 055 #1'
   network: tcp
   port: 49499
   server: 139.162.125.97
@@ -8581,7 +8572,7 @@ proxies:
   uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
 - alterId: 0
   cipher: auto
-  name: '日本 055 #1'
+  name: '日本 056 #1'
   network: tcp
   port: 14935
   server: 167.179.111.237
@@ -8672,7 +8663,7 @@ proxies:
   port: 5555
   server: 8.216.8.185
   type: ss
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+- name: '🇯🇵JP-🚀@VPNine1 #2'
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 25476
   server: ddrr2.tube-cat.com
@@ -8733,7 +8724,7 @@ proxies:
   uuid: 57beeeb0-03fc-4fc9-94da-7604488a7134
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🔥Join+Telegram:@Farah_VPN🟣 #38'
+  name: '🔥Join+Telegram:@Farah_VPN🟣 #35'
   network: tcp
   port: 443
   reality-opts:
@@ -8795,12 +8786,18 @@ proxies:
     headers:
       Host: zoom.us
     path: /vmess/
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-168.138.205.100-0265
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-168.110.63.247-5708
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1544... #2'
   password: 3eOFeNssde7PYYMv
@@ -8808,12 +8805,77 @@ proxies:
   server: 84.247.155.196
   type: ss
 - cipher: aes-256-gcm
-  name: ⚡ b2n.ir/v2ray-configs | 675
+  name: 🇯🇵JP-84.247.155.196-0243
   password: 3eOFeNssde7PYYMv
   port: 443
   server: 84.247.155.196
   type: ss
-- name: '🇭🇰_HK_中国香港->🇯🇵_JP_日本 #1'
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_1|192KB/s|B006-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46
+  sub_tag: B006-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_2|196KB/s|B007-260618
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- client-fingerprint: safari
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_3|113KB/s|F003-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: '9b395e284c122848'
+  server: 116.206.93.33
+  servername: www.apple.com
+  sub_tag: F003-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_4|149KB/s|M003-260806
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_5|264KB/s|M003-260806
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: '684c7531e599dec0'
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+- name: 🇭🇰_HK_中国香港->🇯🇵_JP_日本
   password: ba07a8af-5544-48ac-ab62-3b6c00a44fa6
   port: 20004
   server: oplosgru-c.catcat321.com
@@ -8823,31 +8885,24 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
+  name: JP 🇯🇵 | @Raydikalx | 41974C
   password: '123456'
   port: 5555
-  server: 8.216.9.15
+  server: 47.74.27.11
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 389011
+  name: JP 🇯🇵 | @Raydikalx | 25E1FF
   password: '123456'
   port: 5555
-  server: 8.216.9.41
+  server: 8.216.15.46
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 355116
+  name: JP 🇯🇵 | @Raydikalx | 80E313
   password: '123456'
   port: 5555
-  server: 8.209.253.213
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3BBBF0
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
+  server: 8.211.130.59
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -8858,6 +8913,97 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 409BAE
+  password: '123456'
+  port: 5555
+  server: 8.209.222.150
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 53FD8D
+  password: '123456'
+  port: 5555
+  server: 8.209.221.183
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | D68081
+  password: '123456'
+  port: 5555
+  server: 47.91.2.13
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | E6FE7D
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | EC5E49
+  password: '123456'
+  port: 5555
+  server: 8.216.8.185
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 8D3961
+  password: '123456'
+  port: 5555
+  server: 8.216.9.142
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | FA5B93
+  password: '123456'
+  port: 5555
+  server: 8.216.4.158
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | DF6400
+  password: '123456'
+  port: 5555
+  server: 8.216.10.204
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 5C8144
+  password: '123456'
+  port: 5555
+  server: 8.216.17.19
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 3BBBF0
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | EBC150
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | B58132
+  password: '123456'
+  port: 5555
+  server: 8.216.8.176
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | F666C6
+  password: '123456'
+  port: 5555
+  server: 47.91.16.50
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | D9A12C
   password: '123456'
   port: 5555
@@ -8865,33 +9011,47 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2E5748
+  name: JP 🇯🇵 | @Raydikalx | 1C3C00
   password: '123456'
   port: 5555
-  server: 8.209.197.190
+  server: 8.216.1.127
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2EC390
+  name: JP 🇯🇵 | @Raydikalx | E6B419
   password: '123456'
   port: 5555
-  server: 8.216.9.190
+  server: 47.74.40.243
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 1C659B
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: c5WKO-7R68EgLXpsoa0ShJa0jN8adOSXOiKq7Vrr6xU
-    short-id: 'a63367d06006b716'
-  server: 23.175.24.62
-  servername: www.apple.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 180A2A
+  password: '123456'
+  port: 5555
+  server: 8.216.8.84
+  type: ss
   udp: true
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2671D7
+  password: '123456'
+  port: 5555
+  server: 47.74.41.139
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | D025D6
+  password: '123456'
+  port: 5555
+  server: 47.245.54.15
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: JP 🇯🇵 | @Raydikalx | FFFE16
+  password: cac43476cb1542a4830250444128b863
+  port: 1080
+  server: jp-telegram-khp25-viber-09773510813.premiumx.giize.com
+  type: ss
+  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: JP 🇯🇵 | @Raydikalx | AA31A8
@@ -8906,23 +9066,9 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | A399D8
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: '9b395e284c122848'
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | DC8E90
+  name: JP 🇯🇵 | @Raydikalx | 4C8F8D
   network: tcp
   port: 443
   reality-opts:
@@ -8934,6 +9080,77 @@ proxies:
   type: vless
   udp: true
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | CE63C1
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  servername: 168.110.63.247
+  tls: false
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers:
+      Host: 168.110.63.247
+    path: /vless
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 8C2DB5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: '9de0781494911ff3'
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 74A719
+  network: ws
+  port: 80
+  server: 168.138.43.75
+  servername: 168.138.43.75
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: 168.138.43.75
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | F2683E
+  network: ws
+  port: 8880
+  server: 161.33.20.255
+  servername: 161.33.20.255
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  ws-opts:
+    headers:
+      Host: 161.33.20.255
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 75C7ED
+  network: ws
+  port: 80
+  server: 168.138.43.75
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
   name: JP 🇯🇵 | @Raydikalx | CC8FC7
@@ -8949,150 +9166,35 @@ proxies:
     headers:
       Host: 161.33.20.255
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 8C2DB5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 6633AA
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | FFAB94
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: '684c7531e599dec0'
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 98A489
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 47BC84
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: '24a3286fe092a0c5'
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 23C275
+  name: JP 🇯🇵 | @Raydikalx | 69CF0D
   network: ws
   port: 80
-  server: 172.111.146.64
-  servername: 172.111.146.64
+  server: 168.138.43.75
+  servername: jp01.a0a.xyz
   tls: false
   type: vmess
   udp: true
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
   ws-opts:
     headers:
-      Host: 172.111.146.64
-    path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 7B4ED8
-  network: ws
-  port: 80
-  server: 172.111.146.64
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    path: /vmess/
+      Host: jp01.a0a.xyz
+    path: /cctv13.m3u8
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 556F55
+  name: JP 🇯🇵 | @Raydikalx | 355116
   password: '123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.209.253.213
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 1764B5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE
-    short-id: '24a3286fe092a0c5'
-  server: 23.175.24.78
-  servername: www.apple.com
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 24274E
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
   udp: true
-  uuid: a725456f-d38d-40f7-933b-eb477a25731e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 314EC5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: '9c29d5bf24cadfba'
-  server: 23.175.24.80
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 468985
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: '9c29d5bf24cadfba'
-  server: 23.175.24.80
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
 - cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | 4C16E1
   password: '123456'
@@ -9101,10 +9203,43 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | A6BF46
+  name: JP 🇯🇵 | @Raydikalx | F554AD
   password: '123456'
   port: 5555
-  server: 8.209.198.176
+  server: 8.216.18.173
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 9B5C33
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  tls: false
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 389011
+  password: '123456'
+  port: 5555
+  server: 8.216.9.41
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2EC390
+  password: '123456'
+  port: 5555
+  server: 8.216.9.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | B5851B
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -9114,52 +9249,6 @@ proxies:
   server: 8.216.17.52
   type: ss
   udp: true
-- client-fingerprint: edge
-  name: JP 🇯🇵 | @Raydikalx | E81F90
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: '1ae3e2a180b2e0f8'
-  server: 46.250.250.149
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- client-fingerprint: safari
-  name: JP 🇯🇵 | @Raydikalx | 3C1FC6
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: '1ae3e2a180b2e0f8'
-  server: 46.250.250.149
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 220E71
-  password: '123456'
-  port: 5555
-  server: 8.209.196.11
-  type: ss
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 6E0C63
-  network: ws
-  port: 2053
-  server: 46.250.252.14
-  servername: d-au6.mixerobxod.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  ws-opts:
-    headers:
-      Host: d-au6.mixerobxod.site
-    path: /e836aaccf195
 - cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | F13930
   password: '123456'
@@ -9168,244 +9257,33 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 43302E
+  name: JP 🇯🇵 | @Raydikalx | EC4CA8
   password: '123456'
   port: 5555
-  server: 8.216.18.189
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 890048
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ejx56dFtS4LK_Th6HSLFFdm7v7zqRpv8KfjrWAw4Sjg
-    short-id: 'bd6f67b6b2152b45'
-  server: 31.76.91.98
-  servername: fuji.etherhub.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7072eeba-94fd-4fb3-92f2-a4506dd84cd8
-- name: JP 🇯🇵 | @Raydikalx | B88642
-  network: ws
-  port: 2053
-  server: d-au6.mixerobxod.site
-  servername: d-au6.mixerobxod.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  ws-opts:
-    headers:
-      Host: d-au6.mixerobxod.site
-    path: /e836aaccf195
-- client-fingerprint: firefox
-  name: JP 🇯🇵 | @Raydikalx | 2AA3AB
-  network: ws
-  port: 2053
-  server: d-au6.mixerobxod.site
-  servername: d-au6.mixerobxod.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: b5bf9485-f066-448d-afb6-ad4a003573cd
-  ws-opts:
-    headers:
-      Host: d-au6.mixerobxod.site
-    path: /e836aaccf195
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 59DCBE
-  password: '123456'
-  port: 5555
-  server: 47.245.40.193
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1A14DC
-  password: Bwlqh7GcFB
-  port: 53758
-  server: 168.138.205.100
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: JP 🇯🇵 | @Raydikalx | 66A632
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2A8AB3
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E81DC0
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 470CF8
-  password: '123456'
-  port: 5555
-  server: 47.91.15.111
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 94E5C8
-  password: '123456'
-  port: 5555
-  server: 8.211.132.94
-  type: ss
-  udp: true
-- name: JP 🇯🇵 | @Raydikalx | 7680E0
-  network: tcp
-  port: 18461
-  server: 168.110.21.56
-  tls: false
-  type: vless
-  udp: true
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 89A2A2
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | CEDBEE
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | C34866
-  password: '123456'
-  port: 5555
-  server: 8.209.236.164
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 4FE7ED
-  password: '123456'
-  port: 5555
-  server: 47.91.15.175
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3BCB69
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 409BAE
-  password: '123456'
-  port: 5555
-  server: 8.209.222.150
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: JP 🇯🇵 | @Raydikalx | 893988
-  password: fuckfuckxjpgfw
-  port: 8087
-  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: JP 🇯🇵 | @Raydikalx | 645DE6
-  network: ws
-  port: 443
-  server: 43.170.8.95
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- cipher: chacha20-ietf-poly1305
-  name: JP 🇯🇵 | @Raydikalx | CAE100
-  password: fuckfuckxjpgfw
-  port: 8087
-  server: 54.64.16.147
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E6EE98
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41533A
-  password: '123456'
-  port: 5555
-  server: 47.74.0.207
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EBC150
-  password: '123456'
-  port: 5555
-  server: 8.216.15.55
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 75C7ED
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    path: /cctv13.m3u8
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 04EB8D
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
+  server: 8.216.16.98
   type: ss
   udp: true
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 4EF764
+  name: JP 🇯🇵 | @Raydikalx | 078A2B
   network: tcp
   port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
+  server: 2igw74i-g05.jp03-j7-vm0.entry.fr0528.art
   servername: ''
   tls: true
   type: vmess
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 0
+- alterId: 1
   cipher: auto
-  name: 🇯🇵JP-168.110.63.247-0244
-  network: ws
-  port: 8081
-  server: 168.110.63.247
-  servername: ''
+  name: JP 🇯🇵 | @Raydikalx | 63A33B
+  network: tcp
+  port: 11777
+  server: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
   tls: false
   type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /
+  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
 - cipher: aes-256-gcm
-  name: 节点日期：2026-12-10
+  name: Japan_Tokyo_ss_1151
   password: '123456'
   port: 5555
   server: 8.216.8.135
@@ -9420,111 +9298,98 @@ proxies:
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵 Japan [GH:SoliSpirit/v2ray-...
+  name: 🇯🇵 Japan/Tokyo [GH:ermaozi/get...
   port: 443
   reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
+    public-key: nEM6WTxBnW4ZABbfcJ_qOjz4gMyygybhR-RuUB6nbQo
+    short-id: '030f3e53ac56f327'
+  server: jp-04.xinghang.org
+  servername: jp-04.xinghang.org
   tls: true
   type: vless
   udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵 日本 | JPN
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: sdtHCYXPnd5WOnItzlDjKpsg9Dpv0x_-fTY5BKFIq28
+    short-id: 'ff8d2878'
+  server: jp-cloudf.cloud4orbit.com
+  servername: download.epicgames.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇯🇵 Japan [GH:SoliSpirit/v2ray-... #1'
+  name: 🇯🇵 日本 | JPN 2
+  network: tcp
   port: 443
   reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: '9c29d5bf24cadfba'
-  server: 23.175.24.80
-  servername: www.apple.com
+    public-key: Oq_lAVgXJInOOyrmsG92EIGX3kCLJN8YWWyeTz5RLTo
+    short-id: '4fef1ceba530f593'
+  server: jp-03.xinghang.org
+  servername: jp-03.xinghang.org
   tls: true
   type: vless
   udp: true
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
-- client-fingerprint: chrome
-  name: 🇯🇵JP_1|1.1MB/s
-  network: ws
-  port: 2083
-  server: 172.64.229.177
-  servername: 1-5l3.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
-    path: /
-  xudp: true
-- auth: y_iguPbmt1aEvbZFSjVbv17k
-  name: 🇯🇵 日本 | JPN
-  password: y_iguPbmt1aEvbZFSjVbv17k
-  port: 443
-  server: starlink-fjp7.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
-  name: 🇯🇵 日本 | JPN 2
-  password: CG-LPMl3zidAEVb2mib0SPkW
-  port: 443
-  server: starlink-fjp8.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+- client-fingerprint: qq
+  flow: xtls-rprx-vision
   name: 🇯🇵 日本 | JPN 3
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fjp3.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: jdKAsg6qEbypIQ7JZv6QAGXZ
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: sdtHCYXPnd5WOnItzlDjKpsg9Dpv0x_-fTY5BKFIq28
+    short-id: 'ff8d2878'
+  server: jp-cloudf.cloud4orbit.com
+  servername: download.epicgames.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 47e6a676-0816-45b7-a490-39693282aff3
+- auth: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  down: 0
   name: 🇯🇵 日本 | JPN 4
-  password: jdKAsg6qEbypIQ7JZv6QAGXZ
-  port: 443
-  server: starlink-fjp3.1card.cc
+  password: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
+  port: 22288
+  ports: 20000-30000
+  server: jp10.mtf.llc
   skip-cert-verify: true
-  sni: www.cloudflare.com
+  sni: jp10.mtf.llc
   type: hysteria2
-- auth: eoVTZqnEizU6AT5poBZD2DHI
+  up: 0
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 🇯🇵 日本 | JPN 5
-  password: eoVTZqnEizU6AT5poBZD2DHI
+  network: tcp
   port: 443
-  server: starlink-fjp4.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: IhxAvkqJjKQvKDeV3VRlGOwd
+  reality-opts:
+    public-key: nEM6WTxBnW4ZABbfcJ_qOjz4gMyygybhR-RuUB6nbQo
+    short-id: '030f3e53ac56f327'
+  server: jp-04.xinghang.org
+  servername: jp-04.xinghang.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: 🇯🇵 日本 | JPN 6
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+  network: tcp
   port: 443
-  server: starlink-fjp8.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
-  name: 🇯🇵 日本 | JPN 7
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-fjp3.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  name: 🇯🇵 日本 | JPN 8
-  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
-  port: 443
-  server: starlink-fjp4.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
+  reality-opts:
+    public-key: xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag
+    short-id: '0d05a12379880183'
+  server: jp10.mtf.llc
+  servername: www.softbank.jp
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d351be1-e2af-4d0d-84d2-0238b5c3382b
 - client-fingerprint: chrome
   name: JP VLESS-27 | free-nodes
   network: ws
@@ -9538,47 +9403,54 @@ proxies:
     headers:
       Host: vless.kingdudu.top
     path: /vless-cf-ws
-- name: 日期：12-10
+- client-fingerprint: chrome
+  name: 日期：12-11
   network: ws
-  port: 20275
-  server: 51.68.34.78
+  port: 443
+  server: 144.202.123.69
+  servername: byyzz.pages.dev
   skip-cert-verify: false
-  tls: false
+  sni: byyzz.pages.dev
+  tls: true
   type: vless
   udp: true
-  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
-  ws-opts:
-    path: /vless-5
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵_日本 (3)
-  network: ws
-  port: 80
-  server: 172.111.146.64
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵_日本 (4)
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  servername: 168.138.43.75
-  skip-cert-verify: false
-  sni: 168.138.43.75
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  uuid: 0c492b73-98de-4ad2-bbe9-eb25661d17ac
   ws-opts:
     headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
+      Host: byyzz.pages.dev
+    path: /?proxyip=proxyip.oracle.cmliussss.net
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (3)
+  network: ws
+  port: 443
+  server: 141.11.138.167
+  servername: iok.yunn.me
+  skip-cert-verify: false
+  sni: iok.yunn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /info/document/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- client-fingerprint: unsafe
+  name: 🇯🇵_日本 (4)
+  network: ws
+  port: 443
+  server: 62.106.70.68
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  sni: jp3.yohototo.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: chrome
   name: 🇯🇵_日本 (5)
   network: ws
@@ -9595,24 +9467,24 @@ proxies:
     headers:
       Host: tvvtvtv.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: 🇯🇵_日本 (6)
+- client-fingerprint: unsafe
+  name: 🇯🇵_日本 (7)
   network: ws
   port: 443
-  server: 177.2.187.28
-  servername: tvvtvtv.pages.dev
+  server: 13.196.179.169
+  servername: jp3.yohototo.top
   skip-cert-verify: false
-  sni: tvvtvtv.pages.dev
+  sni: jp3.yohototo.top
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   ws-opts:
     headers:
-      Host: tvvtvtv.pages.dev
-    path: /
+      Host: jp3.yohototo.top
+    path: /tyxyws
 - client-fingerprint: chrome
-  name: 🇯🇵_日本 (7)
+  name: 🇯🇵_日本 (8)
   network: ws
   port: 443
   reality-opts:
@@ -9631,7 +9503,7 @@ proxies:
       Host: itunes.apple.com
     path: /ws
 - client-fingerprint: chrome
-  name: 🇯🇵_日本 (8)
+  name: 🇯🇵_日本 (9)
   network: ws
   port: 443
   reality-opts:
@@ -9650,7 +9522,45 @@ proxies:
       Host: itunes.apple.com
     path: /ws
 - client-fingerprint: chrome
-  name: 🇯🇵_日本 (9)
+  name: 🇯🇵_日本 (10)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: 'b68f7194'
+  server: 45.63.127.213
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (11)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: BGiNsUy2Ie9RV9oeisDR6dccAOXrUJuXK-9FfN4zI0c
+    short-id: '83fcd6d1'
+  server: 139.162.91.209
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (12)
   network: ws
   port: 443
   reality-opts:
@@ -9669,7 +9579,45 @@ proxies:
       Host: itunes.apple.com
     path: /ws
 - client-fingerprint: chrome
-  name: 🇯🇵_日本 (10)
+  name: 🇯🇵_日本 (13)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: 'db1a5f5e'
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (14)
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: '772bef67'
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  skip-cert-verify: false
+  sni: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+- client-fingerprint: chrome
+  name: 🇯🇵_日本 (15)
   network: ws
   port: 443
   reality-opts:
@@ -9687,12 +9635,51 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /ws
-- cipher: chacha20-ietf-poly1305
-  name: '🇯🇵 JP | SS | @bored_vpn #1 [fa...'
-  password: fuckfuckxjpgfw
-  port: 8087
-  server: 54.64.16.147
-  type: ss
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵_日本
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: '9b395e284c122848'
+  server: 116.206.93.33
+  servername: www.apple.com
+  skip-cert-verify: false
+  sni: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵_日本 (16)
+  port: 443
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '8cba9f8699227340'
+  server: 107.148.2.129
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵_日本 (17)
+  port: 443
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: '6fe1b8edbe2e29e7'
+  server: 172.81.96.32
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fc1f175c-e90b-436f-8814-f4a742e6fa0e
 - cipher: aes-256-gcm
   name: 🇯🇵 029  | ⬇️ 12KB/s
   password: BeaUf9c0AEWH40Pu
@@ -9700,156 +9687,51 @@ proxies:
   server: 154.36.158.197
   type: ss
   udp: true
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: '🇯🇵 日本 | JPN #1'
-  password: a2iewLmdr9DyvEkdvTFpPNBP
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵 日本2|@ripaojiedian
+  network: tcp
   port: 443
-  server: starlink-fjp6.1card.cc
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: '8cba9f8699227340'
+  server: 107.148.2.129
+  servername: www.17173.com
   skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇯🇵 日本 | JPN #2'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6feca70f-302a-4cfe-ad53-f6ac8c15c54f
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 'JP日本 #8'
+  network: httpupgrade
   port: 443
-  server: starlink-fjp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: '🇯🇵 日本 | JPN #3'
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-fjp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: fozIZtH5Plx3_baKO2REFvHq
-  name: '🇯🇵 日本 | JPN #4'
-  password: fozIZtH5Plx3_baKO2REFvHq
-  port: 443
-  server: starlink-fjp4.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: xtEhO9PxYujukjjVhHgsPhc7
-  name: '🇯🇵 日本 | JPN #5'
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-fjp8.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇯🇵 日本 | JPN #6'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-fjp5.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: MxVP5vREzh_ugO-cdR8F7udW
-  name: '🇯🇵 日本 | JPN #7'
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-fjp5.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇯🇵 日本 | JPN #8'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fjp1.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: '🇯🇵 日本 | JPN #9'
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-fjp6.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇯🇵 日本 | JPN 2 #1'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-fjp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: '🇯🇵 日本 | JPN 3 #1'
-  password: a2iewLmdr9DyvEkdvTFpPNBP
-  port: 443
-  server: starlink-fjp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: fozIZtH5Plx3_baKO2REFvHq
-  name: '🇯🇵 日本 | JPN 4 #1'
-  password: fozIZtH5Plx3_baKO2REFvHq
-  port: 443
-  server: starlink-fjp4.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: xtEhO9PxYujukjjVhHgsPhc7
-  name: '🇯🇵 日本 | JPN 5 #1'
-  password: xtEhO9PxYujukjjVhHgsPhc7
-  port: 443
-  server: starlink-fjp8.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: 224KGDpajJ8B4SYqxtC-lfh2
-  name: '🇯🇵 日本 | JPN 6 #1'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-fjp5.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: MxVP5vREzh_ugO-cdR8F7udW
-  name: '🇯🇵 日本 | JPN 7 #1'
-  password: MxVP5vREzh_ugO-cdR8F7udW
-  port: 443
-  server: starlink-fjp5.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- auth: n1COk2K1Imo1pf3rIGqxPl7R
-  name: '🇯🇵 日本 | JPN 8 #1'
-  password: n1COk2K1Imo1pf3rIGqxPl7R
-  port: 443
-  server: starlink-fjp1.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵_日本 - 116ms
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  server: f1.w-2.de5.net
+  servername: f1.w-2.de5.net
+  tls: true
+  type: vless
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
   ws-opts:
     headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
-- name: 'JP日本 #3'
+      Host: f1.w-2.de5.net
+    path: /C9O3rMzaruAHKyDY
+- client-fingerprint: chrome
+  name: '尼日尔 #1'
+  network: ws
+  port: 2087
+  server: 104.19.59.172
+  servername: iok990.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+    path: /
+- name: 'JP日本 #7'
   network: ws
   port: 8443
   server: 161.118.227.139
@@ -9861,83 +9743,79 @@ proxies:
     headers:
       Host: senflarelink-node-m3bfbn.pages.dev
     path: /flow=
-- name: 🇯🇵
+- client-fingerprint: chrome
+  name: 'JP日本 #9'
   network: ws
-  port: 443
-  server: 89.125.244.28
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
+  port: 2053
+  server: 104.17.178.140
+  servername: iok990.pages.dev
   tls: true
   type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'JP日本 #1'
-  network: tcp
+      Host: iok990.pages.dev
+    path: /
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbff9296e4c2
+  name: '尼日尔 #5'
+  network: grpc
   port: 443
   reality-opts:
-    public-key: u0jGJTANvBFiG0kFLj5hjNVeE5x9DqbGrlkpCjwmWSQ
-    short-id: 'd0a877c75daf7359'
-  server: 38.207.136.188
-  servername: www.apple.com
+    public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+    short-id: '5bdc33e6167b1475'
+  server: 196.196.149.4
+  servername: ec5a2bg.es2.hopnode.icu
   tls: true
   type: vless
-  uuid: 270c089e-f696-4fe1-8596-8b257d274027
-- name: 'JP日本 #2'
-  network: ws
-  port: 443
-  server: 167.179.77.74
-  servername: v1n3.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: v1n3.11676767.xyz
-    path: /go.php/products
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇯🇵 #1'
+  name: '尼日尔 #4'
   network: tcp
   port: 443
   reality-opts:
-    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
-    short-id: '825d392c67e4'
-  server: 2.27.27.64
-  servername: jp.musicwave.net
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: '217d9020b82aa769'
+  server: 196.196.148.187
+  servername: 33999at.de22.hopnode.icu
   tls: true
   type: vless
-  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- name: '🇯🇵 #2'
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: SJbu3BwzPpQdDbMxyRBQmevaj
+  name: 'JP日本 #5'
+  network: grpc
+  port: 443
+  server: f0.w-2.de5.net
+  servername: f0.w-2.de5.net
+  tls: true
+  type: vless
+  uuid: 2150219e-b4fa-461e-8d78-ff1db3f05184
+- client-fingerprint: chrome
+  name: 'JP日本 #11'
   network: ws
-  port: 18122
-  server: 155.248.168.35
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
+  port: 2083
+  server: 162.159.236.202
+  servername: iok990.pages.dev
   tls: true
   type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 'JP日本 #4'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: '9b395e284c122848'
-  server: 116.206.93.33
-  servername: www.apple.com
-  tls: true
-  type: vless
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+      Host: iok990.pages.dev
+    path: /
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_2
+  password: '123456'
+  port: 5555
+  server: 47.91.16.50
+  type: ss
 - name: 日本_87
   network: ws
   port: 4798
@@ -9950,19 +9828,66 @@ proxies:
     headers:
       Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
     path: /@marisa_kristi
-- client-fingerprint: unsafe
-  name: 'JP日本 #5'
-  network: ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵
+  network: tcp
   port: 443
-  server: 62.106.70.68
-  servername: jp3.yohototo.top
+  reality-opts:
+    public-key: qBtxq4RZxDLCJT8i48iaGMhacv8MOI0yhIFiuwYJm08
+    short-id: '825d392c67e4'
+  server: 2.27.27.64
+  servername: jp.musicwave.net
   tls: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_3
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 'JP日本 #10'
+  network: httpupgrade
+  port: 443
+  server: d7.fu-2.ccwu.cc
+  servername: d7.fu-2.ccwu.cc
+  tls: true
+  type: vless
+  uuid: 6822f33c-55b0-41b1-8f96-644869942882
   ws-opts:
     headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
+      Host: d7.fu-2.ccwu.cc
+    path: /gXUsF8viys9mv5mnZ75b
+- name: '🇯🇵 #1'
+  network: ws
+  port: 18122
+  server: 155.248.168.35
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
+- name: '🇯🇵 #2'
+  network: ws
+  port: 11424
+  server: 38.47.96.220
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
 - name: '🇯🇵 #3'
   network: ws
   port: 443
@@ -9978,8 +9903,8 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - name: '🇯🇵 #4'
   network: ws
-  port: 11424
-  server: 38.47.96.220
+  port: 443
+  server: 89.125.244.28
   servername: notls.lukongtou.eu.org
   skip-cert-verify: false
   tls: true
