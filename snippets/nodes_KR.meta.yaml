@@ -1,47 +1,4 @@
 proxies:
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国_2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: '!!str eae565feb749662c'
-  server: se1.kr.fastline0927.com
-  tls: true
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇰🇷 韩国_5
-  network: ws
-  port: 12101
-  server: 14.44.19.57
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇰🇷KR_1|1.7MB/s
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  tls: true
-  type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇰🇷KR_1|1.8MB/s
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: '!!str c78cf8492031bfb0'
-  server: 151.245.106.49
-  tls: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 - encryption: none
   name: 🇰🇷KR韩國丨yoyapai.com
   network: ws
@@ -63,25 +20,49 @@ proxies:
     headers:
       Host: dp8yk.xiaoyan.io
     path: /
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇰🇷 KR VLESS-74 | free-nodes
+- alterId: 0
+  cipher: auto
+  name: 韩国 017 [48d21a12e2d75d76]
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /
+- encryption: none
+  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+- alterId: 0
+  cipher: auto
+  name: qilan.de | KR VMESS 4075821 | ...
   network: tcp
   port: 443
-  server: s2600.okgfwbackxyz.xyz
+  server: 140.238.2.250
+  tls: false
+  type: vmess
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国_1
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: '!!str eae565feb749662c'
+  server: se1.kr.fastline0927.com
   tls: true
   type: vless
-  uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
-- cipher: aes-256-gcm
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  password: qpowi_vip_tunnel_2026_secure
-  port: 8388
-  server: 211.233.33.228
-  type: ss
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
 - name: KR%E9%9F%A9%E5%9B%BD%28v2clash...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -104,24 +85,27 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- alterId: 0
-  cipher: auto
-  name: qilan.de | KR VMESS 4075821 | ...
-  network: tcp
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷KR_1|1.7MB/s
+  network: ws
   port: 443
-  server: 140.238.2.250
-  tls: false
-  type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- alterId: 0
-  cipher: auto
-  name: qilan.de | KR VMESS 7490992 | ...
+  server: 140.245.65.122
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇰🇷KR_1|1.8MB/s
   network: tcp
-  port: 8888
-  server: 146.56.112.110
-  tls: false
-  type: vmess
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: '!!str c78cf8492031bfb0'
+  server: 151.245.106.49
+  tls: true
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
 - cipher: aes-256-cfb
   name: 🇰🇷 KR 31 → tg@nicevpn123
   password: amazonskr05
@@ -141,38 +125,100 @@ proxies:
     headers:
       Host: 52.78.50.117
     path: /
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 168118
-  network: tcp
-  port: 80
-  server: 217.142.138.61
-  tls: false
-  type: vmess
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 30C2DD
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  tls: false
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | C1BBF7
+- client-fingerprint: chrome
+  encryption: none
+  name: 韩国 002 [88332254b41a1152]
   network: ws
-  port: 80
-  server: 132.145.80.230
-  tls: false
+  port: 443
+  server: 141.164.42.2
+  tls: true
+  type: vless
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+- name: 韩国 006 [5978edc37986d14d]
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 118.218.10.159
+  sni: tjsp.hhxaf.cc.cd
+  type: trojan
+- name: 韩国 011 [b2090d79095b51fc]
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 158.247.199.106
+  sni: hhcm.hhxaf.cc.cd
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 韩国 020 [8a40c9193d014f7c]
+  network: ws
+  port: 443
+  server: fullaccesstokoreannetsubnode1.azurewebsites.net
+  tls: true
   type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
   ws-opts:
     headers:
-      Host: 132.145.80.230
+      Host: fullaccesstokoreannetsubnode1.azurewebsites.net
     path: /
-- client-fingerprint: safari
+- name: 韩国 014 [b65ab2f4e2b7bfa8]
+  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 443
+  server: 54.180.151.15
+  sni: hhcm.hhxaf.cc.cd
+  type: trojan
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷_韩国 (4) [c43914b7151e4a6b]
+  network: ws
+  port: 443
+  server: 123.111.169.70
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷_韩国 (3) [6ff276922b32a373]
+  network: ws
+  port: 443
+  server: 43.164.132.109
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇰🇷_韩国 (2) [63bdc4f9d3429eb9]
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: '!!str 9cab9354c40d5f68'
+  server: 43.155.208.90
+  sni: w.fugui.us
+  tls: true
+  type: vless
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷_韩国 (5) [7e2b82d4eb918cdd]
+  network: ws
+  port: 443
+  server: 140.245.65.122
+  sni: tvvtvtv.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+- client-fingerprint: chrome
+  encryption: none
+  name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  port: 443
+  server: 141.164.44.60
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
   name: KR 🇰🇷 | @Raydikalx | 08B5A6
