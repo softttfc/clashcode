@@ -1,13 +1,10 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: 瑞典 001 [05798c5012f657b7]
-  network: tcp
-  port: 80
-  server: 217.142.138.61
-  tls: false
-  type: vmess
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- cipher: aes-256-gcm
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
 - name: SE%E7%91%9E%E5%85%B8%28v2clash...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -19,6 +16,12 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
+- name: SE 12 → tg@nicevpn123
+  password: dGKXcHgs3P
+  port: 80
+  server: 185.146.173.66
+  skip-cert-verify: true
+  type: trojan
 - alterId: 64
   cipher: auto
   name: SE 17 → tg@nicevpn123
@@ -31,25 +34,6 @@ proxies:
   ws-opts:
     headers:
       Host: 148.135.33.228
-    path: /
-- name: SE 12 → tg@nicevpn123
-  password: dGKXcHgs3P
-  port: 80
-  server: 185.146.173.66
-  skip-cert-verify: true
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: SE 22 → tg@nicevpn123
-  network: ws
-  port: 443
-  server: 185.146.173.59
-  tls: true
-  type: vmess
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  ws-opts:
-    headers:
-      Host: 185.146.173.59
     path: /
 - alterId: 0
   cipher: auto
@@ -66,6 +50,28 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
+  name: SE 22 → tg@nicevpn123
+  network: ws
+  port: 443
+  server: 185.146.173.59
+  tls: true
+  type: vmess
+  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
+  ws-opts:
+    headers:
+      Host: 185.146.173.59
+    path: /
+- alterId: 0
+  cipher: auto
+  name: SE 🇸🇪 | @Raydikalx | A3397D
+  network: tcp
+  port: 1270
+  server: 62.93.166.184
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: SE 🇸🇪 | @Raydikalx | 13C720
   network: tcp
   port: 1270
@@ -73,29 +79,3 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 64
-  cipher: auto
-  name: 瑞典 015 [3eecd1b54976f756]
-  network: ws
-  port: 443
-  server: 148.135.33.140
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: 148.135.33.140
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 瑞典 016 [658d9990cff2e362]
-  network: ws
-  port: 80
-  server: 185.146.173.25
-  tls: false
-  type: vmess
-  uuid: e3cb5c38-1168-46ad-aec4-62ffd3614690
-  ws-opts:
-    headers:
-      Host: 185.146.173.25
-    path: /
