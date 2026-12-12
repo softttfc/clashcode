@@ -9,14 +9,6 @@ proxies:
   tls: true
   type: trojan
   udp: true
-- name: 🇭🇰 香港_2
-  password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-  port: 27110
-  server: hkff.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - cipher: aes-128-gcm
   name: 🇭🇰 HK 1 → tg@nicevpn123
   password: a-wym4ovY4Yw
@@ -155,6 +147,25 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
+- name: '🇭🇰11@exclavevpn #2'
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: 185.14.47.138
+  skip-cert-verify: true
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #1'
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    path: /vmess
 - alterId: 0
   cipher: auto
   name: '@fastkanfig | ط³ط±ظˆط± 8 #1'
@@ -171,7 +182,7 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-0256
+  name: 'ConfigV2RayNG 🇭🇰 #1'
   network: ws
   port: 35043
   server: 156.245.232.239
@@ -180,7 +191,49 @@ proxies:
   type: vmess
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   ws-opts:
+    headers:
+      Host: 156.245.232.239
     path: /
+- cipher: aes-256-gcm
+  name: 香港_4F2C0F
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- name: '@Alirewa-1305'
+  password: SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ
+  port: 443
+  server: 219.76.13.181
+  sni: arbettp.freetrade.link
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-219.76.13.180-0111
+  network: ws
+  port: 443
+  server: 219.76.13.180
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  ws-opts:
+    headers:
+      Host: clash6.ssr-free.xyz
+    path: /dongtaiwang.com
+- cipher: aes-128-gcm
+  name: HK 🇭🇰 | @Raydikalx | 8F55E6
+  password: 3f857999-dd70-4629-8dcd-34a56258f643
+  port: 23451
+  server: zf-bgp.tunnel.dlidli.de
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: HK 🇭🇰 | @Raydikalx | E95D58
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+  udp: true
 - name: HK 🇭🇰 | @Raydikalx | D50C2F
   network: tcp
   password: UX82473651
@@ -189,26 +242,21 @@ proxies:
   sni: peaceful-lamprey.otter826.click
   type: trojan
   udp: true
-- name: HK 🇭🇰 | @Raydikalx | D0FCF6
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: peaceful-lamprey.otter826.click
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | B84950
+  name: HK 🇭🇰 | @Raydikalx | 48AE46
   network: ws
-  port: 35043
-  server: 156.245.232.239
-  tls: false
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
   type: vmess
   udp: true
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
-    path: /
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 570F14
@@ -239,106 +287,130 @@ proxies:
     headers:
       Host: 156.245.232.239
     path: /
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 1F2F57
+  network: ws
+  port: 443
+  server: 6JDvArazgU3qQR6Q.v.3dns.vip
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-218.255.149.45-7933
+  network: ws
+  port: 80
+  server: 218.255.149.45
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 4a75c3ba-f2e9-11ed-bf1b-f23c91369f2d
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 4CB282
+  network: ws
+  port: 443
+  server: 194.99.79.26
+  servername: aksai.org
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: aksai.org
+    path: /linkvws
+- alterId: 2
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 06E315
+  network: ws
+  port: 60852
+  server: hkgb707.ifastcdncache.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f8eca8df-a1a5-4918-a194-d34112a3673f
+  ws-opts:
+    path: ''
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 0B095D
+  network: ws
+  port: 443
+  server: 47.83.19.148
+  servername: 6JDvArazgU3qQR6Q.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    headers:
+      Host: 6JDvArazgU3qQR6Q.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 40B4E4
+  network: ws
+  port: 443
+  server: i2psm3knof5qjjix.v.3dns.vip
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    headers:
+      Host: i2psm3knof5qjjix.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-8.210.248.210-1587
+  network: http
+  port: 54570
+  server: 8.210.248.210
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: aa1d02a4-60e6-4671-8107-4d5e6bacd265
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 5D36BD
+  network: ws
+  port: 443
+  server: 47.76.44.32
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    headers:
+      Host: 93ucrn4i0pffuabk.v.3dns.vip
+    path: /ws-vmess
+- cipher: chacha20-ietf-poly1305
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
 - cipher: aes-256-gcm
-  name: '🇭🇰 香港 | HKG #1'
+  name: '🇭🇰 香港 | HKG #1 #1'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 128B4D
-  network: ws
-  port: 54809
-  server: 8.210.140.23
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
-  ws-opts:
-    path: /arki?ed=2048
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.218.80.207-7002
-  network: http
-  port: 58793
-  server: 8.218.80.207
-  servername: 8.218.80.207
-  tls: false
-  type: vmess
-  uuid: 652919af-4b0f-4211-8f06-952958d05038
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 8818D4
-  network: ws
-  port: 443
-  server: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | D6EB60
-  network: ws
-  port: 443
-  server: 82259754d625.oylfmxz.cn
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-47.242.61.125-7019
-  network: http
-  port: 51784
-  server: 47.242.61.125
-  servername: 47.242.61.125
-  tls: false
-  type: vmess
-  uuid: 431c4c01-b596-4d12-a9e6-4f7f21fe82ba
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 4F0C8F
-  network: ws
-  port: 443
-  server: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
-  servername: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
-  tls: true
-  type: vmess
-  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
-  ws-opts:
-    headers:
-      Host: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
-    path: /
-- cipher: aes-256-gcm
-  name: '@SylphNet | 1405-09-20 #199'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | HKG
-  network: ws
-  port: 443
-  server: districts-tunes-advocate-recognition.trycloudflare.com
-  servername: districts-tunes-advocate-recognition.trycloudflare.com
+- name: '🇭🇰 香港 | HKG 3 #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27100
+  server: f01.fzvip1.com
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: districts-tunes-advocate-recognition.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- name: 'undefined HK | 185.14.47.138 #1'
+- name: undefined HK | 185.14.47.138
   password: UX82473651
   port: 443
   server: peaceful-lamprey.otter826.click
@@ -443,71 +515,109 @@ proxies:
     headers:
       Host: EX1oGt73NzPQKAc2.v.3dns.vip
     path: /ws-vmess
+- name: '🇭🇰 香港 | HKG 2 #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27110
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: HK
-  network: tcp
-  port: 52080
-  server: 47.242.81.94
+  network: ws
+  port: 443
+  server: 82259754d625.oylfmxz.cn
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: e47b9f77-60e4-4738-8d53-772b6002e146
+  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
+  ws-opts:
+    headers:
+      host: 82259754d625.oylfmxz.cn
+    path: /
 - alterId: 0
   cipher: auto
   name: HK2
   network: ws
   port: 443
-  server: 47.243.167.44
+  server: n1761296892.4u9ma.icu
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 78b3f149-f037-465d-b2fb-11adb6f73ff8
+  uuid: d6db128f-42b9-40b1-b979-5e0095fa593c
   ws-opts:
     headers:
-      host: rhHiErkwRf6fHs2H.v.3dns.vip
-    path: /ws-vmess
+      host: n1761296892.4u9ma.icu
+    path: /
 - alterId: 0
   cipher: auto
   name: HK3
   network: ws
   port: 443
-  server: wwafj5lhl6bi8au9.v.3dns.vip
+  server: 24864168545164.oylfmxz.cn
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
   ws-opts:
-    path: /ws-vmess
+    headers:
+      host: 24864168545164.oylfmxz.cn
+    path: /
 - alterId: 0
   cipher: auto
   name: HK5
-  network: ws
-  port: 443
-  server: 68.64.182.121
+  network: tcp
+  port: 22324
+  server: 89.223.95.77
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
-  name: HK6
-  network: tcp
-  port: 20143
-  server: 91.149.236.46
+  name: HK7
+  network: ws
+  port: 8443
+  server: 20.2.218.142
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 6785594d-31c8-48ff-c7ad-9f99c9483bf0
-- name: '🇭🇰 #7'
+  uuid: 3960f128-1163-40a3-8dd7-7c91176e14a5
+  ws-opts:
+    headers:
+      host: 01.appleid.bf
+    path: /ws?ed=2048
+- name: 香港
+  network: tcp
+  password: BxceQaOe
+  port: 443
+  server: 58.152.53.174
+  skip-cert-verify: true
+  sni: t.me/ripaojiedian
+  type: trojan
+- name: '🇭🇰 #6'
   network: tcp
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
   server: sclass-00.catcat321.com
   skip-cert-verify: false
   sni: hk.catxstar.com
+  type: trojan
+- name: '香港 #1'
+  network: tcp
+  password: BxceQaOe
+  port: 443
+  server: 219.78.209.224
+  skip-cert-verify: true
+  sni: t.me/ripaojiedian
+  type: trojan
+- name: '香港 #2'
+  network: tcp
+  password: 76d630f2af6619c4a5de0ef953df3c6a
+  port: 443
+  server: 58.152.18.71
+  skip-cert-verify: true
+  sni: www.nintendogames.net
   type: trojan
