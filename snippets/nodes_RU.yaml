@@ -1,10 +1,12 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  password: VVlAff77CnAU43Aoc5j15Y
-  port: 5112
-  server: 90.156.203.62
-  type: ss
+- alpn:
+  - h2
+  name: RU%E4%BF%84%E7%BD%97%E6%96%AF%...
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  sni: 159.194.246.98
+  type: trojan
 - cipher: aes-256-cfb
   name: 🇷🇺 RU 13 → tg@nicevpn123
   password: U6qnYRhfyDmn8sgn
@@ -38,19 +40,6 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇷🇺 RU 31 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: is3-vmess.sshmax.xyz
-  tls: false
-  type: vmess
-  uuid: a8d33442-de64-4980-a779-540c1eedbc25
-  ws-opts:
-    headers:
-      Host: is3-vmess.sshmax.xyz
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇷🇺 RU 32 → tg@nicevpn123
   network: ws
   port: 80
@@ -68,6 +57,19 @@ proxies:
   port: 9030
   server: 5.188.181.201
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 RU 31 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: is3-vmess.sshmax.xyz
+  tls: false
+  type: vmess
+  uuid: a8d33442-de64-4980-a779-540c1eedbc25
+  ws-opts:
+    headers:
+      Host: is3-vmess.sshmax.xyz
+    path: /
 - cipher: aes-256-cfb
   name: 🇷🇺 RU 43 → tg@nicevpn123
   password: TN2YqghxeFDKZfLU
