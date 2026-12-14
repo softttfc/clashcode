@@ -1,4 +1,24 @@
 proxies:
+- alpn:
+  - h2
+  name: 🇪🇪EE_1|2.2MB/s
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: 443
+  server: 31.77.138.59
+  sni: fl.global-cdn.org
+  type: trojan
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇪🇪EE_1|3.4MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: '!!str e8295d03424ff37a'
+  server: ee-tcp.h1.vpnprime.ru
+  tls: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
 - client-fingerprint: firefox
   encryption: none
   name: 🇪🇪EE_2|1.4MB/s
@@ -12,26 +32,6 @@ proxies:
   tls: true
   type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇪🇪EE_1|3.4MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: '!!str e8295d03424ff37a'
-  server: ee-tcp.h1.vpnprime.ru
-  tls: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-- alpn:
-  - h2
-  name: 🇪🇪EE_1|2.2MB/s
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  port: 443
-  server: 31.77.138.59
-  sni: fl.global-cdn.org
-  type: trojan
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -57,3 +57,16 @@ proxies:
   tls: true
   type: vless
   uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: EE 🇪🇪 | @Raydikalx | D81EDB
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: '!!str 4fa44664f6a566d3'
+  server: 31.58.212.10
+  tls: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a

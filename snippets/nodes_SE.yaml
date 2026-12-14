@@ -16,6 +16,12 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- name: SE 12 → tg@nicevpn123
+  password: dGKXcHgs3P
+  port: 80
+  server: 185.146.173.66
+  skip-cert-verify: true
+  type: trojan
 - alterId: 64
   cipher: auto
   name: SE 17 → tg@nicevpn123
@@ -28,25 +34,6 @@ proxies:
   ws-opts:
     headers:
       Host: 148.135.33.228
-    path: /
-- name: SE 12 → tg@nicevpn123
-  password: dGKXcHgs3P
-  port: 80
-  server: 185.146.173.66
-  skip-cert-verify: true
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: SE 22 → tg@nicevpn123
-  network: ws
-  port: 443
-  server: 185.146.173.59
-  tls: true
-  type: vmess
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  ws-opts:
-    headers:
-      Host: 185.146.173.59
     path: /
 - alterId: 0
   cipher: auto
@@ -63,7 +50,20 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | B239B4
+  name: SE 22 → tg@nicevpn123
+  network: ws
+  port: 443
+  server: 185.146.173.59
+  tls: true
+  type: vmess
+  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
+  ws-opts:
+    headers:
+      Host: 185.146.173.59
+    path: /
+- alterId: 0
+  cipher: auto
+  name: SE 🇸🇪 | @Raydikalx | 5C118B
   network: tcp
   port: 1270
   server: 62.93.166.184
@@ -72,10 +72,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 13C720
+  name: SE 🇸🇪 | @Raydikalx | 94F21C
   network: tcp
   port: 1270
   server: 138.199.55.230
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '%F0%9F%87%B8%F0%9F%87%AA_SE_%E...'
+  password: f91f38bb-72d5-4f3e-8311-1788986293f5
+  port: 443
+  server: 185.146.173.29
+  skip-cert-verify: true
+  sni: iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpn_iran_mehr_vpnc.iran-mehr14.ir
+  type: trojan
