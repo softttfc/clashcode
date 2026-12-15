@@ -1,6 +1,6 @@
 proxies:
 - client-fingerprint: chrome
-  name: '🇹🇼 台湾2|@ripaojiedian #2'
+  name: '🇹🇼 台湾2|@ripaojiedian #1'
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -47,17 +47,28 @@ proxies:
   sni: docs.microsoft.com
   tls: true
   type: anytls
-- name: 🇹🇼_TW_台湾_IPV4 (3)
+- name: 🇹🇼TW台湾丨yoyapai.com
   password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
   servername: docs.microsoft.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: docs.microsoft.com
   tls: true
   type: anytls
+  udp: true
+- name: 🇹🇼TW台湾丨yoyapai.com (2)
+  password: 0324fbc29561
+  port: 443
+  server: sdf65h46wr.df6h451rh.xin
+  servername: images.ctfassets.net
+  skip-cert-verify: false
+  sni: images.ctfassets.net
+  tls: true
+  type: anytls
+  udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW台湾丨yoyapai.com
+  name: 🇹🇼TW台湾丨yoyapai.com (3)
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -67,38 +78,45 @@ proxies:
   tls: true
   type: anytls
   udp: true
-- name: 🇹🇼TW台湾丨yoyapai.com (2)
-  password: 2902c46c8493
+- client-fingerprint: chrome
+  name: 🇹🇼TW_36|229KB/s|M003-260806 [2...
+  network: ws
+  packet-encoding: xudp
   port: 443
-  server: rtifgjdr.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: false
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
-  udp: true
-- grpc-opts:
-    grpc-service-name: vless-grpc-reality
-  name: TW台湾(mibei77.com 米贝节点分享) (2)
-  network: grpc
-  port: 8443
-  server: 212.115.55.88
-  servername: lesnoy-cherdak.duckdns.org
-  skip-cert-verify: false
-  sni: lesnoy-cherdak.duckdns.org
+  server: 85.237.207.141
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  sub_tag: M003-260806
   tls: true
   type: vless
   udp: true
-  uuid: ccfeb51c-4d82-498c-a35a-d5681e2e17ef
-- name: TW台湾(mibei77.com 米贝节点分享) (4)
-  password: YlijfGmWucFyK7CWFSvhzNw9
-  port: 443
-  server: sky1.tw.fastline0927.com
-  servername: sky1.tw.fastline0927.com
-  skip-cert-verify: false
-  sni: sky1.tw.fastline0927.com
-  type: hysteria2
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  ws-opts:
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
+  xudp: true
+- name: 🇹🇼TW_32|272KB/s|R002-260618 [b...
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
   udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇹🇼TW_34|140KB/s|R002-260618 [c...
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: tw4-cdn-route.couldflare-cdn.com
+  sni: tw4-cdn-route.couldflare-cdn.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - client-fingerprint: chrome
   name: '🇹🇼 台湾|@ripaojiedian #1'
   password: 0324fbc29561
@@ -115,16 +133,6 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
-- name: 🇹🇼TW台湾丨yoyapai.com (2)_2
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: false
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
   udp: true
 - name: 🇨🇳 TW 1 → tg@nicevpn123
   password: 0cc6b4268dea0ba8
@@ -373,25 +381,45 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
-- name: '🇹🇼[www.v2nodes.com] trojan-TW-... #2'
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27150
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - client-fingerprint: chrome
-  name: '🇹🇼13 | ⚡Telegram = t.me/ex_pro... #1'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 4g6gX0ueJap7pY_iTDx23h6bzo3KIOTcFzP1Uacn0QA
-    short-id: '4ad2e4e660550e43'
-  server: 83.147.13.74
-  servername: github.githubassets.com
+  name: '🇹🇼TW-🚀@VPNine1 #3'
+  network: ws
+  port: 443
+  server: 103.137.22.71
+  servername: senflarelink-node-utchgq.pages.dev
   tls: true
   type: vless
-  uuid: eb8c97f7-a154-4442-91b0-54c0d055ad0b
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-utchgq.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇹🇼TW-🚀@VPNine1 #4'
+  network: ws
+  port: 443
+  server: 203.69.23.30
+  servername: senflarelink-node-6w75nm.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-6w75nm.pages.dev
+    path: /
+- client-fingerprint: chrome
+  name: '🇹🇼TW-🚀@VPNine1 #5'
+  network: ws
+  port: 443
+  server: 35.201.237.248
+  servername: senflarelink-node-z0ipb4.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-z0ipb4.pages.dev
+    path: /
 - name: '>>@oneclickvpnkeys::TW'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -408,36 +436,246 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_1|123KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 103.115.109.49
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_2|247KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2🇨🇳
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_3|102KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2foneclickvpnkeys
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- disable-sni: true
+  down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_4|105KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 103.115.109.49
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_5|122KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_6|246KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_7|136KB/s|B007-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https://t.me/oneclickvpnkeys
+  sub_tag: B007-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_8|154KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_9|128KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: t.me
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_10|135KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: www.bing.com
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_11|109KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: css.rbxcdn.com
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- disable-sni: true
+  down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_12|122KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: 160.187.100.109
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_13|105KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- cipher: aes-256-gcm
+  name: TW【高速节点：https://vip.a3f.xyz】21
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 5C7CA9
+  name: 🇹🇼TW-165.154.246.107-1709
   network: ws
-  port: 52300
-  server: hi.northcluster.info
+  port: 80
+  server: 165.154.246.107
   servername: ''
   tls: false
   type: vmess
-  uuid: 6e571484-4166-4699-8f58-b34a1823691f
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
   ws-opts:
-    path: /video
-- name: '台湾1|@ripaojiedian #2'
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    headers:
+      Host: tms.dingtalk.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 75338C
+  network: ws
   port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
+  server: 9641684.sdf65h4.top
+  servername: 9641684.sdf65h4.top
+  tls: true
+  type: vmess
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
+  ws-opts:
+    path: /
 - name: 🇹🇼 🇨🇳 台湾 | TWN
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 25476
-  server: ddrr2.tube-cat.com
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
-  sni: r.KR3.cat.bilibili.com
-  type: trojan
+  sni: px.ads.linkedin.com
+  type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 2
+- client-fingerprint: chrome
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  network: ws
+  port: 443
+  server: 35.201.237.248
+  servername: senflarelink-node-z0ipb4.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-z0ipb4.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: 🇹🇼 🇨🇳 台湾 | TWN 4
   password: 2902c46c8493
   port: 443
   server: rtifgjdr.df6h451rh.xin
@@ -445,7 +683,21 @@ proxies:
   sni: docs.microsoft.com
   type: anytls
   udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
+- client-fingerprint: chrome
+  name: 🇹🇼 🇨🇳 台湾 | TWN 5
+  network: ws
+  port: 443
+  server: 203.69.23.30
+  servername: senflarelink-node-6w75nm.pages.dev
+  tls: true
+  type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  ws-opts:
+    headers:
+      Host: senflarelink-node-6w75nm.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- name: '🇹🇼 🇨🇳 台湾 | TWN #5'
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
@@ -461,16 +713,6 @@ proxies:
   type: trojan
   ws-opts:
     path: /images
-- name: 🇹🇼_台湾 (4)
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  port: 3462
-  server: a04.taipeicitygovernment.com.ua
-  servername: 45.32.28.232
-  skip-cert-verify: false
-  sni: 45.32.28.232
-  tls: true
-  type: trojan
-  udp: true
 - allowInsecure: '1'
   name: 🇹🇼 006  | ⬇️ 41KB/s
   packet-encoding: ''
@@ -500,88 +742,26 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN 4
+  name: 🇹🇼[www.v2nodes.com] vless-TW-3...
   network: ws
-  packet-encoding: xudp
   port: 443
   server: 140.115.53.51
   servername: senflarelink-node-p46avr.pages.dev
   tls: true
   type: vless
-  udp: true
   uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   ws-opts:
     headers:
       Host: senflarelink-node-p46avr.pages.dev
     path: /
-- client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN #4'
-  network: ws
-  packet-encoding: xudp
+- name: 🇹🇼TW_4
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 118.166.9.114
-  servername: senflarelink-node-572hnr.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-572hnr.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '🇹🇼 🇨🇳 台湾 | TWN 2 #1'
-  network: ws
-  packet-encoding: xudp
-  port: 8444
-  server: 35.221.213.37
-  servername: senflarelink-node-8efn5y.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  ws-opts:
-    headers:
-      Host: senflarelink-node-8efn5y.pages.dev
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇹🇼 台湾4|@ripaojiedian
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: '664f6c2dcbea3b3d'
-  server: 104.192.82.14
-  servername: www.17173.com
+  server: 160.187.100.109
   skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 47a3fa93-16a5-4134-bb22-c3ce7a2a9205
-- name: '🇹🇼 🇨🇳 台湾 | TWN 3 #2'
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: TW
-  network: ws
-  port: 443
-  server: 24864168545164.d6f54hd1j.cc
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: ecdc303d-bcbf-4129-bc02-dd67703f7081
-  ws-opts:
-    headers:
-      host: 24864168545164.d6f54hd1j.cc
-    path: /
+  sni: vpn-tw-002.fastervpn.world
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: 🇹🇼
   network: tcp
@@ -594,14 +774,45 @@ proxies:
   tls: true
   type: vless
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
-- name: 🇹🇼TW_2
+- client-fingerprint: chrome
+  name: 俄罗斯_Moscow_01
+  network: xhttp
+  port: 443
+  server: 201.34.142.108
+  tls: true
+  type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  ws-opts:
+    path: /assets/nlrelay01/
+- name: 🇹🇼TW_14
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: vpn-tw-002.fastervpn.world
+  sni: vk.com
   tls: false
   type: hysteria2
+- name: 🇹🇼TW_33
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%3A
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇹🇼TW_36
+  network: ws
+  port: 443
+  server: 85.237.207.141
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  tls: true
+  type: vless
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  ws-opts:
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: TW_speednode_0026
