@@ -1,4 +1,17 @@
 proxies:
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 荷兰_CAEF59
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: '!!str 371542a1abe2b9f7'
+  server: df1fa7t.fi6.hopnode.icu
+  tls: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
 - name: CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -10,6 +23,37 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
+  password: Y6R9pAtvxxzmGC
+  port: 5601
+  server: 51.222.155.113
+  type: ss
+- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27300
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
@@ -23,42 +67,36 @@ proxies:
   tls: true
   type: vless
   uuid: 3b091901-a07f-408a-9cd8-f7d785b90f77
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
-  password: Y6R9pAtvxxzmGC
-  port: 5601
-  server: 51.222.155.113
+- alterId: 0
+  cipher: auto
+  name: qilan.de | CA CoreForge 6 471 ...
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  sni: v2raynplus-v2raynplus-v2raynplus
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: qilan.de | CA VMESS 3155844 | ...
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- cipher: rc4-md5
+  name: qilan.de | CA 3624479 | 3.6MB/...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 138.197.141.58
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27300
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- cipher: aes-256-gcm
-  name: 🇨🇦_CA_加拿大_1
+  name: qilan.de | CA 408898 | 2.2MB/S...
   password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
+  port: 8119
+  server: 51.79.64.198
   type: ss
 - client-fingerprint: chrome
   encryption: none
@@ -70,14 +108,6 @@ proxies:
   tls: true
   type: vless
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-- encryption: none
-  name: 🇨🇦加拿大丨yoyapai.com
-  network: ws
-  port: 8880
-  server: 104.17.121.110
-  tls: false
-  type: vless
-  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
 - encryption: none
   name: 🇨🇦加拿大丨yoyapai.com (2)
   network: ws
@@ -95,13 +125,13 @@ proxies:
   type: vless
   uuid: c0a7e427-1034-485a-b5c7-4449bd04b28d
 - encryption: none
-  name: 🇨🇦CA加拿大丨yoyapai.com (2)
+  name: 🇨🇦加拿大丨yoyapai.com
   network: ws
   port: 8880
-  server: 104.21.23.72
+  server: 104.17.121.110
   tls: false
   type: vless
-  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
+  uuid: f3d6c244-772a-428f-b8fe-e2d632cd76e4
 - encryption: none
   name: 🇨🇦CA加拿大丨yoyapai.com
   network: ws
@@ -111,6 +141,14 @@ proxies:
   type: vless
   uuid: 6202b230-417c-4d8e-b624-0f71afa9c75d
 - encryption: none
+  name: 🇨🇦CA加拿大丨yoyapai.com (2)
+  network: ws
+  port: 8880
+  server: 104.21.23.72
+  tls: false
+  type: vless
+  uuid: f4e6476f-40d0-40cb-841f-cc2f6909ff20
+- encryption: none
   name: 🇨🇦CA加拿大丨yoyapai.com (3)
   network: ws
   port: 8880
@@ -118,16 +156,16 @@ proxies:
   tls: false
   type: vless
   uuid: 30a88c40-581e-4952-aa4c-8af95686ede0
-- name: 🇨🇦CA加拿大丨yoyapai.com (4)
-  password: humanity
-  port: 443
-  server: 104.18.152.208
-  sni: www.ignitelimit.com
-  type: trojan
 - name: 🇨🇦CA加拿大丨yoyapai.com (5)
   password: humanity
   port: 443
   server: 104.18.152.133
+  sni: www.ignitelimit.com
+  type: trojan
+- name: 🇨🇦CA加拿大丨yoyapai.com (4)
+  password: humanity
+  port: 443
+  server: 104.18.152.208
   sni: www.ignitelimit.com
   type: trojan
 - alterId: 0
@@ -144,56 +182,11 @@ proxies:
     headers:
       Host: hk2.998998.best
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_1|219KB/s|B007-260618 [b7...
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇨🇦CA_1|2.5MB/s
-  network: ws
-  port: 8443
-  server: 149.248.55.175
-  tls: true
-  type: vless
-  uuid: 758a3b08-dbf2-4ab6-9f32-92cceafe6d6d
-- alterId: 0
-  cipher: auto
-  name: qilan.de | CA CoreForge 6 206 ...
-  network: tcp
-  port: 18000
-  server: 23.162.200.198
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: rc4-md5
-  name: qilan.de | CA 3624479 | 3.6MB/...
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.197.141.58
-  type: ss
-- cipher: aes-256-gcm
-  name: qilan.de | CA CoreForge 6 112 ...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
-  name: qilan.de | CA 408898 | 2.2MB/S...
-  password: cdBIDV42DCwnfIN
-  port: 8119
-  server: 51.79.64.198
-  type: ss
 - name: 'CA%E5%8A%A0%E6%8B%BF%E5%A4%A7%... #1'
   network: ws
   password: '!!str 666'
   port: 443
-  server: 104.18.39.216
+  server: 104.18.33.209
   sni: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
   type: trojan
   ws-opts:
@@ -204,7 +197,7 @@ proxies:
   network: ws
   password: '!!str 666'
   port: 443
-  server: 104.18.33.209
+  server: 104.18.39.216
   sni: gdurt.ia6o.2s1.hh.penqiask.ccwu.cc
   type: trojan
   ws-opts:
@@ -311,29 +304,98 @@ proxies:
   tls: true
   type: vless
   uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | A9A2CA
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '!!str '
-  server: 51.158.206.26
-  tls: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 9C03C7
+- encryption: none
+  name: 🇨🇦 CA VLESS-106 | free-nodes
   network: ws
   port: 80
-  server: saas.sin.fan
+  server: www.perplexity.ai
+  tls: false
+  type: vless
+  uuid: c5b129d7-f133-4b34-a9c6-68c9a8f70248
+- encryption: none
+  name: 🇨🇦 CA VLESS-54 | free-nodes
+  network: ws
+  port: 80
+  server: nodejs.org
+  tls: false
+  type: vless
+  uuid: 1a94fbd9-79d2-4aa7-bf1d-074f678d27ab
+- encryption: none
+  name: 🇨🇦 CA VLESS-65 | free-nodes
+  network: ws
+  port: 80
+  server: nodejs.org
+  tls: false
+  type: vless
+  uuid: 3775d133-dc3a-4a02-8095-5c70c328ae9f
+- encryption: none
+  name: 🇨🇦 CA VLESS-91 | free-nodes
+  network: ws
+  port: 80
+  server: nodejs.org
+  tls: false
+  type: vless
+  uuid: 6abc2840-25fd-4dd7-b1aa-0892fe98f2d9
+- encryption: none
+  name: 🇨🇦 CA VLESS-113 | free-nodes
+  network: ws
+  port: 80
+  server: nodejs.org
+  tls: false
+  type: vless
+  uuid: babc17e3-5e67-4e5d-8b34-d1fdf263a144
+- encryption: none
+  name: 🇨🇦 CA VLESS-81 | free-nodes
+  network: ws
+  port: 80
+  server: 104.18.32.47
+  tls: false
+  type: vless
+  uuid: 4a8d4562-7192-4e83-8a24-75515a1666a3
+- encryption: none
+  name: 🇨🇦 CA VLESS-132 | free-nodes
+  network: ws
+  port: 80
+  server: 104.18.32.47
+  tls: false
+  type: vless
+  uuid: e9052516-1e37-4665-a0b4-a5c65dd0ab70
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 712960
+  network: tcp
+  port: 11371
+  server: 178.93.212.231
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- encryption: none
+  name: TR 🇹🇷 | @Raydikalx | 1CA0C8
+  network: tcp
+  port: 8443
+  server: tr.subscriptionservice.ir
+  tls: false
+  type: vless
+  uuid: e63564af-8695-442a-9ca4-b7f2ef74c46e
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: CA 🇨🇦 | @Raydikalx | FF2F55
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: tXT4qv4t7mKzWav_8e7eQdw9qhvoePARvGtvwDiiux4
+    short-id: '!!str 99b8d353e73e0b27'
+  server: 155.94.135.176
+  tls: true
+  type: vless
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦244647 | ⚡️Telegram = t.me/S...
+  network: tcp
+  port: 443
+  server: Ippppp-286262626---------------101010101.kafsh-topakin.ir
   tls: false
   type: vmess
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-  ws-opts:
-    headers:
-      Host: saas.sin.fan
-    path: /
+  uuid: 302970d4-83de-482c-9074-8bf005850b46
