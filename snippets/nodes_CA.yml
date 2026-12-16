@@ -54,8 +54,37 @@ proxies:
       Host: avgobeat.org
     path: /linkvws
   xudp: true
+- name: 🇨🇦CA加拿大丨yoyapai.com (4)
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.225
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
 - client-fingerprint: chrome
   name: 🇨🇦CA加拿大丨yoyapai.com (5)
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.219
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- client-fingerprint: chrome
+  name: 🇨🇦CA加拿大丨yoyapai.com (6)
   network: ws
   password: humanity
   port: 443
@@ -69,7 +98,7 @@ proxies:
   ws-opts:
     path: /assignment
 - client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (6)
+  name: 🇨🇦CA加拿大丨yoyapai.com (7)
   network: ws
   password: humanity
   port: 443
@@ -99,124 +128,6 @@ proxies:
     headers:
       Host: server15.9966338.xyz
     path: /asivewritten
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_3|118KB/s|A004-260618 [0b...
-  network: raw
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
-  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_2|138KB/s|A001-260618 [1f...
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇨🇦CA_1|141KB/s|A004-260618
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
-  sub_tag: A004-260618
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: ❓Other_17|166KB/s|B007-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 134.195.196.211
-  servername: '@vpnine1'
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_4|132KB/s|B007-260618 [e9...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇨🇦CA_3|381KB/s|B007-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- name: 🇨🇦CA加拿大丨yoyapai.com (4)_2
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.225
-  servername: www.ignitelimit.com
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- client-fingerprint: chrome
-  name: 🇨🇦CA加拿大丨yoyapai.com (5)_2
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.219
-  servername: www.ignitelimit.com
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /assignment
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_4|138KB/s|B007-260618 [51...
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.79.49.116
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_2|74KB/s|B004-260618 [dd9...
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  sub_tag: B004-260618
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇨🇦CA_27|859KB/s|B007-260618 [0...
   password: cdBIDV42DCwnfIN
@@ -244,7 +155,22 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_4|185KB/s|A004-260618
+  name: 🇨🇦CA_3|351KB/s|A004-260618 [0b...
+  network: raw
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  servername: /?telegram---planb_net---planb_net---planb_net---planb_net
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_9|763KB/s|A004-260618 [13...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -266,11 +192,44 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🇨🇦CA_2|919KB/s|A001-260618 [1f...
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_4|859KB/s|B007-260618 [a0...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  servername: '@vpnine1'
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: aes-256-gcm
   name: 🇨🇦CA_33|119KB/s|M003-260806 [3...
   password: g5MeD6Ft3CWlJId
   port: 5003
   server: 51.222.155.32
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇨🇦CA_1|706KB/s|A004-260618 [37...
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
+  sub_tag: A004-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -283,7 +242,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_8|138KB/s|A004-260618
+  name: 🇨🇦CA_24|574KB/s|A004-260618 [4...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -321,7 +280,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_5|179KB/s|A004-260618
+  name: 🇨🇦CA_10|207KB/s|A004-260618 [6...
   network: raw
   packet-encoding: xudp
   port: 18000
@@ -334,6 +293,14 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇦CA_17|867KB/s|M003-260806 [6...
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
+  sub_tag: M003-260806
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA_12|157KB/s|A004-260618 [6...
@@ -351,7 +318,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_2|251KB/s|M003-260806
+  name: 🇨🇦CA_15|361KB/s|M003-260806 [7...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -411,7 +378,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_9|139KB/s|A004-260618
+  name: 🇨🇦CA_26|807KB/s|A004-260618 [9...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -451,9 +418,17 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_11|816KB/s|B004-260618 [d...
+  password: itzvpn@321
+  port: 8388
+  server: 192.99.151.230
+  sub_tag: B004-260618
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: ❓Other_58|140KB/s|A004-260618
+  name: 🇨🇦CA_14|866KB/s|A004-260618 [e...
   network: tcp
   packet-encoding: xudp
   port: 18000
@@ -461,6 +436,23 @@ proxies:
   servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
   skip-cert-verify: false
   sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_5|753KB/s|B007-260618 [ed...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 23.162.200.198
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  skip-cert-verify: false
+  sub_tag: B007-260618
   tls: false
   type: vmess
   udp: true
@@ -474,6 +466,60 @@ proxies:
   sub_tag: M003-260806
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_15|549KB/s|A004-260618 [7...
+  network: raw
+  packet-encoding: xudp
+  port: 18000
+  server: 23.162.200.198
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_22|842KB/s|M003-260806 [8...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 23.162.200.198
+  servername: /?telegram---@pirozi_argap---@pirozi_argap---@pirozi_argap---@pirozi_argap
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_4|138KB/s|B007-260618 [51...
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.79.49.116
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_1|126KB/s|B007-260618 [b7...
+  network: tcp
+  packet-encoding: xudp
+  port: 18000
+  server: 134.195.196.211
+  servername: 134.195.196.211
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
 - cipher: aes-256-cfb
   name: 🇨🇦 CA 1 → tg@nicevpn123
   password: amazonskr05
@@ -1494,42 +1540,12 @@ proxies:
   network: tcp
   port: 35034
   server: 165.154.195.38
-  servername: ''
   tls: false
   type: vmess
   uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
-- alterId: 0
-  cipher: auto
-  name: '加拿大 008 #1'
-  network: tcp
-  port: 22324
-  server: 198.57.27.190
-  skip-cert-verify: true
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: '加拿大 009 #1'
-  network: tcp
-  port: 1270
-  server: 38.64.138.135
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '加拿大 010 #1'
-  network: tcp
-  port: 1270
-  server: 38.64.138.187
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 64
   cipher: auto
-  name: '加拿大 017 #1'
+  name: '加拿大 008 #1'
   network: ws
   port: 443
   server: 142.171.79.10
@@ -1543,7 +1559,7 @@ proxies:
     path: /path/1704276466760
 - alterId: 64
   cipher: auto
-  name: '加拿大 018 #1'
+  name: '加拿大 009 #1'
   network: ws
   port: 443
   server: 142.171.215.99
@@ -1557,7 +1573,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: '加拿大 019 #1'
+  name: '加拿大 010 #1'
   network: ws
   port: 443
   server: 142.171.61.106
@@ -1571,7 +1587,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: '加拿大 020 #1'
+  name: '加拿大 011 #1'
   network: ws
   port: 443
   server: 142.171.238.19
@@ -1585,7 +1601,7 @@ proxies:
     path: /path/1703493333049
 - alterId: 64
   cipher: auto
-  name: '加拿大 021 #1'
+  name: '加拿大 012 #1'
   network: ws
   port: 443
   server: 142.171.237.242
@@ -1599,7 +1615,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: '加拿大 022 #1'
+  name: '加拿大 013 #1'
   network: ws
   port: 443
   server: 142.171.141.211
@@ -1613,7 +1629,7 @@ proxies:
     path: /path/1703924658447
 - alterId: 64
   cipher: auto
-  name: '加拿大 023 #1'
+  name: '加拿大 014 #1'
   network: ws
   port: 443
   server: 142.171.215.52
@@ -1627,7 +1643,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: '加拿大 024 #1'
+  name: '加拿大 015 #1'
   network: ws
   port: 443
   server: 142.171.187.178
@@ -1641,7 +1657,7 @@ proxies:
     path: /path/1704188270531
 - alterId: 64
   cipher: auto
-  name: '加拿大 025 #1'
+  name: '加拿大 016 #1'
   network: ws
   port: 443
   server: 142.171.149.75
@@ -1653,9 +1669,18 @@ proxies:
     headers:
       Host: www.11640247.xyz
     path: /path/1704188270531
+- alterId: 0
+  cipher: auto
+  name: '加拿大 017 #1'
+  network: tcp
+  port: 22324
+  server: 198.57.27.212
+  skip-cert-verify: true
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 64
   cipher: auto
-  name: '加拿大 026 #1'
+  name: '加拿大 020 #1'
   network: ws
   port: 30005
   server: 74.48.6.211
@@ -1669,7 +1694,7 @@ proxies:
     path: /path/191019072927
 - alterId: 64
   cipher: auto
-  name: '加拿大 027 #1'
+  name: '加拿大 021 #1'
   network: ws
   port: 443
   server: 71.19.248.160
@@ -1681,79 +1706,17 @@ proxies:
     headers:
       Host: www.57024853.xyz
     path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: '加拿大 028 #1'
-  network: ws
-  port: 443
-  server: hohm.microsoft.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 2b214122-1906-428a-bbb7-a039cbb7cd5c
-  ws-opts:
-    headers:
-      Host: hohm.microsoft.com
-    path: /9JZFDTKE
-- alterId: 0
-  cipher: auto
-  name: '加拿大 029 #1'
-  network: ws
-  port: 80
-  server: 165.154.246.71
-  skip-cert-verify: true
-  type: vmess
-  uuid: 13581ae8-65c9-4fbe-9c78-77fac9ca503a
-  ws-opts:
-    headers:
-      Host: 165.154.246.71
-    path: ?ed=2048
-- alterId: 0
-  cipher: auto
-  name: '加拿大 030 #1'
-  network: ws
-  port: 443
-  server: tw-1.qwqjsq.top
-  skip-cert-verify: true
-  type: vmess
-  uuid: b0543a3b-d690-3ed9-9a81-f24f852e74f7
-  ws-opts:
-    headers:
-      Host: tw-1.qwqjsq.top
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '加拿大 031 #1'
-  network: ws
-  port: 80
-  server: 165.154.246.107
-  skip-cert-verify: true
-  type: vmess
-  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
-  ws-opts:
-    headers:
-      Host: tms.dingtalk.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '加拿大 032 #1'
-  network: tcp
-  port: 22324
-  server: 198.57.27.212
-  skip-cert-verify: true
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- cipher: aes-256-gcm
+  name: 'Channel id: @ShadowProxy66 🇨🇦'
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
+  type: ss
 - cipher: chacha20-ietf-poly1305
   name: '🇨🇦AZARBAYJB1 #1'
   password: 3h3hb2gptqz6suyt
   port: 8080
   server: 198.100.154.175
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦CA_17
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: '[🇨🇦]t.me/v2ray_configs_pools #1'
@@ -1762,17 +1725,23 @@ proxies:
   server: 54.39.96.233
   type: ss
 - cipher: aes-128-gcm
-  name: '🇨🇦244332 | ⚡️Telegram = t.me/S... #1'
-  password: 5hZKc+RN7pHbhXdHmbo9/Fmhbeb9RFBjeCU1yvUirss=
+  name: '🇨🇦244645 | ⚡️Telegram = t.me/S... #1'
+  password: B1C42Aqapzkloylr9oQXVV+tKAEVR+FqgdJgPj9FYK8=
   port: 48768
-  server: ippppp-286262626---------------101010101.kafsh-topakin.ir
+  server: Ippppp-286262626---------------101010101.kafsh-topakin.ir
   type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_27
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
-  type: ss
+- name: '🇸🇬[www.v2nodes.com] trojan-SG ... #2'
+  network: ws
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
 - name: '🇨🇦139770 | ⚡️Telegram = t.me/S... #1'
   network: ws
   password: 6c862415-30d2-4813-8e49-42e99a0bd415
@@ -1798,6 +1767,18 @@ proxies:
     headers:
       Host: Abu.ac.ir
     path: /—@MiTiVPN—@MiTiVPN
+- name: 'DE德国 #12'
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
 - alterId: 0
   cipher: auto
   name: '🇨🇦139759 | ⚡️Telegram = t.me/S... #1'
@@ -1813,7 +1794,7 @@ proxies:
     path: /api/v3/download.getFile
 - alterId: 0
   cipher: auto
-  name: '@FarazV2ray #118'
+  name: '@FarazV2ray #112'
   network: tcp
   port: 18000
   server: 134.195.196.211
@@ -1821,6 +1802,36 @@ proxies:
   tls: false
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 'Telegram 👉🏼 @planB_net  • 10 #7'
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: v2raynplus-v2raynplus-v2raynplus
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦244751 | ⚡️Telegram = t.me/S... #1'
+  network: tcp
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'Telegram 👉🏼 @planB_net  • 12 #1'
+  network: tcp
+  port: 443
+  server: Ippppp-286262626---------------101010101.kafsh-topakin.ir
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 302970d4-83de-482c-9074-8bf005850b46
 - alterId: 0
   cipher: auto
   name: '🇨🇦139900 | ⚡️Telegram = t.me/S... #1'
@@ -1859,10 +1870,30 @@ proxies:
     path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
 - alterId: 0
   cipher: auto
-  name: '🇨🇦07 | ⚡Telegram = t.me/ex_pro... #1'
+  name: '🇨🇦13 | ⚡Telegram = t.me/ex_pro... #1'
+  network: raw
+  port: 11371
+  server: 178.93.212.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦14 | ⚡Telegram = t.me/ex_pro... #1'
   network: tcp
   port: 11371
-  server: 178.93.212.231
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦16 | ⚡Telegram = t.me/ex_pro... #1'
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1880,28 +1911,34 @@ proxies:
   server: ca225.vpnbook.com
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #5'
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- cipher: aes-256-gcm
   name: '>>@outline_vpn::CA'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.79.49.116
   type: ss
 - cipher: rc4-md5
-  name: 🇨🇦CA_1
+  name: 🇨🇦CA_6
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 137.184.174.93
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA_2
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_22
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #4'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.141.125
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_8
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #2'
@@ -1911,126 +1948,10 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_6|384KB/s|A004-260618
-  network: raw
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_10|128KB/s|M003-260806
-  network: tcp
-  packet-encoding: xudp
-  port: 18000
-  server: 23.162.200.198
-  servername: /?telegram---@pirozi_argap---@pirozi_argap---@pirozi_argap---@pirozi_argap
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 3876CE
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | BA5E42
+  name: CA 🇨🇦 | @Raydikalx | F9CAF7
   network: tcp
   port: 18000
   server: 23.162.200.198
-  servername: 23.162.200.198
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 864FE4
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: avgobeat.org
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | FF13DC
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | CEA2FA
-  network: tcp
-  port: 1270
-  server: 178.93.212.170
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 712960
-  network: tcp
-  port: 11371
-  server: 178.93.212.231
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 91E816
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | A7D452
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: 134.195.196.211
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 7A21EB
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
   servername: guanwang.awsno.com
   tls: false
   type: vmess
@@ -2038,28 +1959,20 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F16FAF
+  name: CA 🇨🇦 | @Raydikalx | CD5754
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 594728
   network: tcp
   port: 1270
-  server: 178.93.212.125
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: CA 🇨🇦 | @Raydikalx | 5A302E
-  password: PmCqK98WqhSC
-  port: 443
-  server: 134.195.198.163
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 7FA9DD
-  network: tcp
-  port: 1270
-  server: 178.93.212.107
+  server: 178.93.212.152
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -2067,51 +1980,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F00FD8
-  network: tcp
-  port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 4F06D4
-  network: tcp
-  port: 11371
-  server: 178.93.212.222
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | B36E0A
-  network: tcp
-  port: 11371
-  server: 178.93.212.114
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 6F7505
-  network: tcp
-  port: 1270
-  server: 178.93.212.161
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | C65989
+  name: CA 🇨🇦 | @Raydikalx | E952B2
   network: tcp
   port: 11371
   server: 178.93.212.51
@@ -2122,43 +1991,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F6B9F9
+  name: CA 🇨🇦 | @Raydikalx | B1EC3C
+  network: tcp
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 7A5132
   network: tcp
   port: 11371
   server: 178.93.212.150
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | B22BC6
-  network: tcp
-  port: 1270
-  server: 178.93.212.233
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 6D09E9
-  network: tcp
-  port: 11371
-  server: 178.93.212.78
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 3B145D
-  network: tcp
-  port: 11371
-  server: 178.93.212.168
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -2177,10 +2024,174 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | B59A81
+  name: CA 🇨🇦 | @Raydikalx | D3F0F3
+  network: tcp
+  port: 1270
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 7A21EB
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: guanwang.awsno.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3BC288
+  network: tcp
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3876CE
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3FB0AF
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  servername: avgobeat.org
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 6D09E9
+  network: tcp
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 2B41D1
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: avgobeat.org
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 3B92E3
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 651F64
   network: tcp
   port: 1270
   server: 178.93.212.224
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 4BA3A6
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | B0932D
+  network: tcp
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 02EBF1
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | B22BC6
+  network: tcp
+  port: 1270
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 225BC0
+  network: tcp
+  port: 1270
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 4F06D4
+  network: tcp
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 4C27C3
+  network: tcp
+  port: 1270
+  server: 178.93.212.170
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -2195,21 +2206,10 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | BB1D16
-  network: tcp
-  port: 1270
-  server: 178.93.212.116
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 90BAC1
+  name: CA 🇨🇦 | @Raydikalx | 0EC88D
   network: tcp
   port: 11371
-  server: 178.93.212.159
+  server: 178.93.212.231
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -2217,171 +2217,475 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 970F8F
+  name: CA 🇨🇦 | @Raydikalx | BBEBD0
   network: tcp
   port: 1270
-  server: 178.93.212.80
+  server: 178.93.212.98
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: chacha20-ietf-poly1305
+  name: CA 🇨🇦 | @Raydikalx | 5A302E
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
+  type: ss
+  udp: true
+- name: CA 🇨🇦 | @Raydikalx | 04996C
+  network: ws
+  password: SvCfTrojanbcdd0a945ddc
+  port: 443
+  server: 188.114.98.0
+  sni: proxy.csctvawtfagent.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: proxy.csctvawtfagent.com
+    path: /trojan-cf
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 0A1F72
-  network: tcp
-  port: 1270
-  server: 178.93.212.71
-  servername: xmfhlpy.com
-  tls: true
+  name: KZ 🇰🇿 | @Raydikalx | 112CAC
+  network: ws
+  port: 80
+  server: 3h-kazakhstan1.09vpn.com
+  tls: false
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | FB6887
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  ws-opts:
+    path: /vmess/
+- cipher: chacha20-ietf-poly1305
+  name: UA 🇺🇦 | @Raydikalx | 1FCA8C
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  port: 51348
+  server: 194.38.23.137
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 00DC8D
-  network: ws
-  port: 8443
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 168CD7
-  network: ws
-  port: 8443
-  server: 188.114.96.3
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- cipher: aes-256-gcm
-  name: CA 🇨🇦 | @Raydikalx | 9D1584
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 101470
-  network: ws
-  port: 80
-  server: 188.114.97.6
-  servername: vmess.lbw666.dpdns.org
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws?ed
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 9C03C7
-  network: ws
-  port: 80
-  server: saas.sin.fan
-  servername: cf5.634193.xyz
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-  ws-opts:
-    headers:
-      Host: cf5.634193.xyz
-    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 78575D
-  network: ws
-  port: 80
-  server: 15.235.41.200
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
-  ws-opts:
-    path: /IOebhLMhl1CTbFHbL95myfRX2
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA-134.195.198.92-0755
+  name: CA 🇨🇦 | @Raydikalx | 46E1FB
   network: ws
   port: 443
-  server: 134.195.198.92
-  servername: ''
+  server: grab-assistance-crawford-capital.trycloudflare.com
+  servername: grab-assistance-crawford-capital.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: 134.195.198.92
-    path: linkvws
+      Host: grab-assistance-crawford-capital.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | A6C726
-  network: httpupgrade
-  port: 80
-  server: bmi2.kolman.com.de
-  servername: ''
-  tls: false
+  grpc-opts:
+    grpc-service-name: ''
+  name: CA 🇨🇦 | @Raydikalx | 7048CB
+  network: grpc
+  port: 2087
+  server: elma.ns.cloudflare.com
+  servername: 1fdSNA119228928OpS2smTaB228aAsDDsd1ea115513816523.005-germany.pro.
+  tls: true
   type: vmess
-  uuid: a564987a-380a-4c21-a462-a011863ca9be
+  uuid: 2a3263e2-891c-4446-b474-a8c63acb6e25
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 706AD6
+  name: '@SylphNet | 1405-09-25 #116'
+  network: tcp
+  port: 1270
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'CA 🇨🇦 | @Raydikalx | ED6F80 #1'
+  network: tcp
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | FCBA11
   network: ws
-  port: 2086
-  server: 172.64.175.88
-  tls: false
+  port: 443
+  server: 188.114.96.3
+  servername: vmess.lbw666.dpdns.org
+  tls: true
   type: vmess
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  ws-opts: {}
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    path: /ws
 - cipher: aes-256-gcm
-  name: 🇨🇦CA_30
+  name: '未命名 #68'
   password: Y6R9pAtvxxzmGC
   port: 5601
   server: 51.222.155.113
   type: ss
 - alterId: 0
   cipher: auto
-  name: '[198280] - 🇨🇦 Canada | @freene...'
-  network: ws
-  port: 80
-  server: 51.79.102.253
-  servername: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-  tls: false
+  name: 🇨🇦_加拿大 (20) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.141
+  tls: true
   type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
-  ws-opts:
-    headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-    path: /IOebhLMhl1CTbFHbL95myfRX2
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 加拿大
+  name: '[199258] - 🇨🇦 Canada | @freene...'
+  network: raw
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #1'
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (2)
+  port: 11371
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (3)
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (4)
+  port: 11371
+  server: 178.93.212.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (5)
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (6)
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (7)
+  port: 1270
+  server: 178.93.212.80
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (8)
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (9)
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (10)
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (11)
+  port: 11371
+  server: 178.93.212.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (12)
+  port: 1270
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (13)
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (14)
+  port: 1270
+  server: 178.93.212.170
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (15)
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (16)
+  port: 1270
+  server: 178.93.212.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (17)
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (18)
   port: 11371
   server: 178.93.212.231
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (19)
+  port: 1270
+  server: 178.93.212.233
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (20)
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (21)
+  port: 1270
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (22)
+  port: 11371
+  server: 178.93.212.105
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (23)
+  port: 1270
+  server: 178.93.212.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (24)
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (25)
+  port: 1270
+  server: 178.93.212.224
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (26)
+  port: 11371
+  server: 178.93.212.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (27)
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (28)
+  port: 11371
+  server: 178.93.212.24
   servername: xmfhlpy.com
   skip-cert-verify: false
   sni: xmfhlpy.com
@@ -2404,46 +2708,262 @@ proxies:
     path: /ed=mitivpn
 - alterId: 0
   cipher: auto
-  name: 加拿大 - 56ms
+  name: CA 🇨🇦 | @Raydikalx | 5CD3EB
+  network: ws
+  port: 8443
+  server: 162.159.140.245
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 - 21ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.51
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (2) - 22ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (3) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.152
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (4) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.69
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (5) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.71
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (6) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.78
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (7) - 23ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.80
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (8) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.195
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (9) - 21ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.96
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (10) - 21ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (11) - 21ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (12) - 21ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.125
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (13) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.168
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (14) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.170
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (15) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.159
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (16) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.161
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (17) - 21ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (18) - 22ms
   network: tcp
   port: 11371
   server: 178.93.212.231
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_33
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
-  type: ss
-- name: '🇨🇦 #4'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.219
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: /assignment
-- cipher: aes-256-gcm
-  name: 🇨🇦CA_29
-  password: cdBIDV42DCwnfIN
-  port: 8119
-  server: 51.79.64.198
-  type: ss
-- name: '🇨🇦 #6'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.152.208
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: /assignment
-- name: '🇨🇦 #7'
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (19) - 21ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.233
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (21) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.143
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (22) - 21ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.105
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (23) - 23ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.107
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (24) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.222
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (25) - 23ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.224
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (26) - 22ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.114
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (27) - 22ms
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦_加拿大 (28) - 23ms
+  network: tcp
+  port: 11371
+  server: 178.93.212.24
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇨🇦 #2'
   network: ws
   password: humanity
   port: 443
@@ -2453,11 +2973,37 @@ proxies:
   type: trojan
   ws-opts:
     path: /assignment
+- name: '🇨🇦 #3'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.208
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
 - cipher: rc4-md5
-  name: 🇨🇦CA_8
+  name: 🇨🇦CA_11
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 138.197.141.58
+  type: ss
+- name: '🇨🇦 #9'
+  network: ws
+  password: humanity
+  port: 443
+  server: 104.18.152.219
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  ws-opts:
+    path: /assignment
+- cipher: chacha20-ietf-poly1305
+  name: 🇨🇦CA_2
+  password: PmCqK98WqhSC
+  port: 443
+  server: 134.195.198.163
   type: ss
 - alterId: 0
   cipher: auto
