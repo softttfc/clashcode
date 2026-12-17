@@ -594,6 +594,19 @@ proxies:
   name: '韩国 017 #1'
   network: ws
   port: 80
+  server: 193.122.110.139
+  skip-cert-verify: true
+  type: vmess
+  uuid: 0f1f1cca-56dc-4feb-8b4b-50ab074f4467
+  ws-opts:
+    headers:
+      Host: w1.800876.xyz
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 018 #1'
+  network: ws
+  port: 80
   server: 92.223.61.25
   skip-cert-verify: true
   type: vmess
@@ -602,22 +615,43 @@ proxies:
     headers:
       Host: mizban888.servecounterstrike.com
     path: /
-- name: '🇰🇷[www.v2nodes.com] trojan-KR-... #2'
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
+- alterId: 1
+  cipher: auto
+  name: '韩国 019 #1'
+  network: ws
+  port: 8888
+  server: 54.180.96.67
   skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
+  type: vmess
+  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
+  ws-opts:
+    headers:
+      Host: 54.180.96.67
+    path: /
 - alterId: 0
   cipher: auto
-  name: '🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷 #6'
-  network: tcp
-  port: 1270
-  server: 141.164.34.105
+  name: '韩国 020 #1'
+  network: ws
+  port: 443
+  server: fullaccesstokoreannetsubnode1.azurewebsites.net
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
+  ws-opts:
+    headers:
+      Host: fullaccesstokoreannetsubnode1.azurewebsites.net
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: 'ConfigV2RayNG  #25'
+  network: tcp
+  port: 800
+  server: 129.154.61.196
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 - alterId: 0
   cipher: auto
   name: '[IR] Art.29 #3'
@@ -630,18 +664,81 @@ proxies:
   uuid: 27848739-7e62-4138-9fd3-938a63964b6b
   ws-opts:
     path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
+- alterId: 0
+  cipher: auto
+  name: 'ConfigV2RayNG 🇰🇷 #1'
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    path: ''
 - cipher: aes-256-gcm
   name: '>>@shadowproxy66::KR'
   password: Y6R9pAtvxxzmGC
   port: 9090
   server: 141.164.45.187
   type: ss
+- cipher: aes-256-gcm
+  name: 🇰🇷KR_3|205KB/s|A001-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  sub_tag: A001-260618
+  type: ss
+  udp: true
 - cipher: aes-256-cfb
-  name: 🇰🇷KR-13.125.124.161-4791
+  name: 🇰🇷KR_5|103KB/s|A004-260618
   password: amazonskr05
   port: 443
-  server: 13.125.124.161
+  server: 43.203.214.65
+  sub_tag: A004-260618
   type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | F92BBA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.233.85
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 168118
+  network: tcp
+  port: 80
+  server: 217.142.138.61
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 024A12
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.37.134
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 9616D8
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.34.105
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | ED5343
+  network: tcp
+  port: 8888
+  server: 146.56.112.110
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
 - alterId: 0
   cipher: auto
   name: KR 🇰🇷 | @Raydikalx | 30C2DD
@@ -665,85 +762,235 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | ED5343
-  network: tcp
-  port: 8888
-  server: 146.56.112.110
+  name: KR 🇰🇷 | @Raydikalx | A99D73
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: kr02.a0a.xyz
   tls: false
   type: vmess
   udp: true
-  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-104.37.215.83-1480
-  network: ws
-  port: 30000
-  server: 104.37.215.83
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
     headers:
-      Host: www.19289243.xyz
-    path: /path/191019072927
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 9F3BE6
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: 132.145.80.230
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 5C22AD
+  network: tcp
+  port: 11371
+  server: 141.164.54.56
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 99B2CD
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  servername: 161.118.136.62
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    headers:
+      Host: 161.118.136.62
+    path: /
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | C1BBF7
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | B757F6
+  network: tcp
+  port: 11371
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 76EBAB
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 77F675
+  network: tcp
+  port: 1270
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 232D4A
+  network: tcp
+  port: 1270
+  server: 158.247.225.206
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 26D86F
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 6EC259
+  network: ws
+  port: 443
+  server: JBQ4dPDPuJFzj4KV.v.3dns.vip
+  servername: JBQ4dPDPuJFzj4KV.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 1d84e480-8fd2-4fae-96de-e46fe36ffe86
+  ws-opts:
+    headers:
+      Host: JBQ4dPDPuJFzj4KV.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 'KR 🇰🇷 | @Raydikalx | 76EBAB #1'
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-132.145.80.230-1131
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
 - cipher: chacha20-ietf-poly1305
-  name: '@SylphNet | 1405-09-25 #404'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '12242'
   port: 10099
   server: 115.161.136.145
   type: ss
 - alterId: 0
   cipher: auto
-  name: South Korea_Seoul_vmess_11147
-  port: 1270
-  server: 141.164.34.105
+  name: 🇰🇷_韩国
+  port: 11371
+  server: 158.247.233.85
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  sni: xmfhlpy.com
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '@SylphNet | 1405-09-25 #186'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 141.164.34.105
-  type: ss
 - alterId: 0
   cipher: auto
-  name: '🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷 #3'
-  network: ws
-  port: 23620
-  server: 161.118.136.62
-  tls: false
+  name: 🇰🇷_韩国 (3)
+  port: 1270
+  server: 158.247.225.206
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    path: /
-- cipher: chacha20-ietf-poly1305
-  name: '🇰🇷 韩国 | KOR #1 #2'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 43.201.49.181
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷_韩国 (4)
+  port: 1270
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷_韩国 (5)
+  port: 11371
+  server: 141.164.54.56
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇰🇷_韩国 (2)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.37.134
+  skip-cert-verify: false
+  tls: false
   type: ss
   udp: true
-- name: 🇰🇷_韩国 (2)
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  port: 2050
-  server: 02a.seoulcitygovernment.com.ua
-  servername: 45.32.28.232
+- cipher: aes-256-gcm
+  name: 🇰🇷_韩国 (6)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.233.85
   skip-cert-verify: false
-  sni: 45.32.28.232
-  tls: true
-  type: trojan
-  udp: true
-- name: 🇰🇷_韩国 (3)
-  password: 6e1b9a65-884f-3aa9-9469-bf6ec0f08610
-  port: 2051
-  server: 01a.seoulcityhall.com.ua
-  servername: 45.32.28.232
-  skip-cert-verify: false
-  sni: 45.32.28.232
-  tls: true
-  type: trojan
+  tls: false
+  type: ss
   udp: true
