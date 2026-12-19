@@ -220,6 +220,17 @@ proxies:
   sub_tag: B007-260618
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_20|456KB/s|M003-260806 [d...
+  network: tcp
+  password: sshs8_6481354771
+  port: 2087
+  server: 86.38.247.109
+  skip-cert-verify: true
+  sni: ul-singapore1.09vpn.com
+  sub_tag: M003-260806
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG_14|145KB/s|A004-260618 [d...
@@ -263,6 +274,82 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- cipher: aes-256-gcm
+  name: SG新加坡(mibei77.com 米贝节点分享) (4)_...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: SG新加坡(mibei77.com 米贝节点分享) (5)_...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: SG新加坡(mibei77.com 米贝节点分享) (6)
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇸🇬SG_7|141KB/s|M003-260806 [20...
+  network: tcp
+  packet-encoding: xudp
+  port: 10086
+  server: 195.133.135.238
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_21|490KB/s|A004-260618 [7...
+  network: raw
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.87
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_20|193KB/s|A004-260618 [8...
+  network: tcp
+  packet-encoding: xudp
+  port: 11371
+  server: 178.83.114.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
   name: 🇸🇬SG_15|533KB/s|A001-260618 [0...
@@ -325,44 +412,47 @@ proxies:
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇸🇬SG_7|141KB/s|M003-260806 [20...
+  name: 🇸🇬SG_31|361KB/s|A004-260618 [6...
   network: tcp
   packet-encoding: xudp
-  port: 10086
-  server: 195.133.135.238
+  port: 1270
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_12|158KB/s|M003-260806 [c...
+  network: ws
+  packet-encoding: xudp
+  port: 54327
+  server: 8.222.172.146
+  servername: 8.222.172.146
   skip-cert-verify: false
   sub_tag: M003-260806
   tls: false
   type: vmess
   udp: true
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /pages
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG_21|490KB/s|A004-260618 [7...
-  network: raw
-  packet-encoding: xudp
-  port: 11371
-  server: 178.83.114.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_20|193KB/s|A004-260618 [8...
+  name: 🇸🇬SG_32|114KB/s|A004-260618 [d...
   network: tcp
   packet-encoding: xudp
   port: 11371
-  server: 178.83.114.51
+  server: 178.83.114.60
   servername: xmfhlpy.com
   skip-cert-verify: false
   sub_tag: A004-260618
@@ -371,28 +461,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡
-  port: 11371
-  server: 178.83.114.96
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 新加坡2
-  port: 1270
-  server: 178.83.114.62
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇸🇬 SG 1 → tg@nicevpn123
   password: ISpGyFeSDr06
   port: 17418
@@ -814,6 +882,15 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '新加坡 012 #1'
+  network: tcp
+  port: 47630
+  server: 43.228.126.187
+  skip-cert-verify: true
+  type: vmess
+  uuid: 9e5c6ebf-35f9-49a3-9f12-cba2b7cdbccb
+- alterId: 0
+  cipher: auto
+  name: '新加坡 013 #1'
   network: ws
   port: 16737
   server: 139.180.211.152
@@ -826,7 +903,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '新加坡 013 #1'
+  name: '新加坡 014 #1'
   network: ws
   port: 18063
   server: 139.180.211.152
@@ -839,7 +916,7 @@ proxies:
     path: /Dialog Zoom
 - alterId: 64
   cipher: auto
-  name: '新加坡 014 #1'
+  name: '新加坡 015 #1'
   network: ws
   port: 30010
   server: 103.254.152.82
@@ -851,49 +928,79 @@ proxies:
     headers:
       Host: www.47876202.xyz
     path: /path/191019072927
-- alterId: 0
+- alterId: 1
   cipher: auto
-  name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬
-  network: tcp
-  port: 18000
-  server: 149.88.23.207
-  servername: null
-  tls: false
+  name: '新加坡 016 #1'
+  network: ws
+  port: 21888
+  server: 104.248.148.147
+  skip-cert-verify: true
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
+  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
+  ws-opts:
+    headers:
+      Host: 104.248.148.147
+    path: /
 - alterId: 0
   cipher: auto
-  name: '🇸🇬SG_18_@Surfboardv2ray #2'
-  network: tcp
-  port: 1270
-  server: 178.83.114.62
-  servername: xmfhlpy.com
+  name: '新加坡 017 #1'
+  network: ws
+  port: 80
+  server: 139.99.61.154
+  skip-cert-verify: true
+  type: vmess
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
+  ws-opts:
+    headers:
+      Host: 139.99.61.154
+    path: /vmess
+- alterId: 4
+  cipher: auto
+  name: '新加坡 018 #1'
+  network: ws
+  port: 443
+  server: 103.253.26.134
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: eeh7iewe.com
+    path: /ws
+- alterId: 4
+  cipher: auto
+  name: '新加坡 019 #1'
+  network: ws
+  port: 443
+  server: 103.253.26.20
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: zecjk.com
+    path: /ws
 - cipher: aes-256-gcm
-  name: '@SylphNet | 1405-09-27 #444'
+  name: UN【高速节点：https://vip.a3f.xyz】45
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 节点日期：2026-12-19
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.9
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #8'
+  name: SG 🇸🇬 | @Raydikalx | 1B824A
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.47
-  type: ss
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | F4D3DB
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.215.9
+  server: 149.88.106.73
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -904,42 +1011,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: UN【高速节点：https://vip.a3f.xyz】61
+  name: SG 🇸🇬 | @Raydikalx | F4D3DB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.209
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: UN【高速节点：https://vip.a3f.xyz】62
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 8B6F73
-  network: tcp
-  port: 18000
-  server: 149.88.23.202
-  servername: 149.88.23.202
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | 1B824A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.73
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | E1886A
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
+  server: 155.117.215.9
   type: ss
   udp: true
 - alterId: 0
@@ -962,35 +1037,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 2dbf7b63-01d3-4e4c-b4e8-0aaf44d0afc4
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 805DB5
-  network: tcp
-  port: 11371
-  server: 155.117.215.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5B73A5
-  network: tcp
-  port: 1270
-  server: 155.117.215.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: SG 🇸🇬 | @Raydikalx | EA55E0
-  password: 3eOFeNssde7PYYMv
-  port: 80
-  server: 84.247.155.196
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: SG 🇸🇬 | @Raydikalx | 17E3DC
   password: 3eOFeNssde7PYYMv
@@ -998,18 +1044,14 @@ proxies:
   server: 84.247.155.196
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | AE843C
-  network: tcp
-  port: 1270
-  server: 178.83.114.26
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
+- cipher: aes-256-gcm
+  name: SG 🇸🇬 | @Raydikalx | EA55E0
+  password: 3eOFeNssde7PYYMv
+  port: 80
+  server: 84.247.155.196
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: SG 🇸🇬 | @Raydikalx | A9EA37
+- name: SG 🇸🇬 | @Raydikalx | 684BF5
   network: tcp
   password: UX82473651
   port: 443
@@ -1017,94 +1059,6 @@ proxies:
   sni: faithful-lemming.otter826.click
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | D9FF49
-  network: tcp
-  port: 1270
-  server: 178.83.114.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | A2A471
-  network: tcp
-  port: 1270
-  server: 178.83.114.98
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 4158D4
-  network: tcp
-  port: 11371
-  server: 178.83.114.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 3C2B20
-  network: tcp
-  port: 1270
-  server: 178.83.114.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | BC7886
-  network: tcp
-  port: 11371
-  server: 178.83.114.60
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 6316FD
-  network: tcp
-  port: 1270
-  server: 178.83.114.116
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | A36678
-  network: tcp
-  port: 11371
-  server: 178.83.114.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 3227A8
-  network: tcp
-  port: 11371
-  server: 178.83.114.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: SG 🇸🇬 | @Raydikalx | 110EC6
@@ -1118,109 +1072,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | B2185A
+  name: SG 🇸🇬 | @Raydikalx | A44C48
   network: tcp
   port: 1270
-  server: 178.83.114.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | E8BD1A
-  network: tcp
-  port: 11371
-  server: 178.83.114.42
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 02D4F4
-  network: tcp
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 1D71A5
-  network: tcp
-  port: 1270
-  server: 178.83.114.53
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 2140F3
-  network: tcp
-  port: 11371
-  server: 178.83.114.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | FABE94
-  network: tcp
-  port: 1270
-  server: 178.83.114.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 78268C
-  network: tcp
-  port: 1270
-  server: 178.83.114.89
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 13888E
-  network: tcp
-  port: 11371
-  server: 178.83.114.78
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 594520
-  network: tcp
-  port: 1270
-  server: 178.83.114.44
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F5E20A
-  network: tcp
-  port: 11371
-  server: 178.83.114.51
+  server: 178.83.114.116
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1239,6 +1094,249 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 5B73A5
+  network: tcp
+  port: 1270
+  server: 155.117.215.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 242388
+  network: tcp
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 3227A8
+  network: tcp
+  port: 11371
+  server: 178.83.114.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 78268C
+  network: tcp
+  port: 1270
+  server: 178.83.114.89
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | F79334
+  network: tcp
+  port: 1270
+  server: 178.83.114.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 4979E9
+  network: tcp
+  port: 1270
+  server: 178.83.114.80
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | D9FF49
+  network: tcp
+  port: 1270
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | B4896C
+  network: tcp
+  port: 11371
+  server: 178.83.114.69
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | DED162
+  network: tcp
+  port: 11371
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | C7EDDD
+  network: tcp
+  port: 11371
+  server: 178.83.114.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 13888E
+  network: tcp
+  port: 11371
+  server: 178.83.114.78
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | F82A33
+  network: tcp
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 1D71A5
+  network: tcp
+  port: 1270
+  server: 178.83.114.53
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | BFA8BF
+  network: tcp
+  port: 1270
+  server: 178.83.114.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | BC7886
+  network: tcp
+  port: 11371
+  server: 178.83.114.60
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E9837E
+  network: tcp
+  port: 11371
+  server: 178.83.114.42
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 415EF1
+  network: tcp
+  port: 11371
+  server: 178.83.114.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 9CF3AD
+  network: tcp
+  port: 1270
+  server: 178.83.114.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E9D343
+  network: tcp
+  port: 11371
+  server: 155.117.215.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | B146CF
+  network: tcp
+  port: 1270
+  server: 178.83.114.71
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: SG 🇸🇬 | @Raydikalx | EDA5F1
+  network: tcp
+  password: sshs8_6481354771
+  port: 2087
+  server: 86.38.247.109
+  sni: ul-singapore1.09vpn.com
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 3C463B
+  network: ws
+  port: 54327
+  server: 8.222.172.146
+  servername: 8.222.172.146
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
+  ws-opts:
+    headers:
+      Host: 8.222.172.146
+    path: /pages
+- alterId: 0
+  cipher: auto
   name: SG 🇸🇬 | @Raydikalx | F63413
   network: ws
   port: 54327
@@ -1249,47 +1347,21 @@ proxies:
   uuid: 8a3d03bc-9b35-43b4-d901-c8531f2bbc6d
   ws-opts:
     path: /pages
-- alterId: 0
+- alterId: 64
   cipher: auto
-  name: 🇸🇬SG-146.190.82.241-2809
+  name: 🇸🇬SG-202.79.172.53-2328
   network: ws
   port: 443
-  server: 146.190.82.241
+  server: 202.79.172.53
   servername: ''
   tls: true
   type: vmess
-  uuid: ee76cecf-1219-42be-ae3f-6b8077e4cacc
+  uuid: 30216206-14b7-40e7-995d-61c1219ba584
   ws-opts:
-    path: /
+    path: /path/220128071100
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-8.214.33.158-5507
-  network: ws
-  port: 80
-  server: 8.214.33.158
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: cb81e6ab-1d83-4ac1-f0ad-ae5c2a7c29ef
-  ws-opts:
-    path: /
-- name: '🇭🇰[www.v2nodes.com] trojan-HK-... #2'
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27120
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: '🇰🇷[www.v2nodes.com] trojan-KR-... #2'
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: '@SylphNet | 1405-09-27 #445'
+  name: '🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬 #2'
   network: tcp
   port: 1270
   server: 158.173.142.208
@@ -1299,49 +1371,65 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬_新加坡 (7)
+  name: 🇸🇬SG-138.2.83.217-1653
+  network: http
+  port: 43863
+  server: 138.2.83.217
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: ca984457-b017-46e5-d973-42a3c3fdc292
+- cipher: aes-256-gcm
+  name: 🇸🇬SG_4
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬SG_3
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.73
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬_新加坡 (6)
   port: 1270
   server: 158.173.142.208
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇸🇬_新加坡 (5)
+  name: 🇸🇬_新加坡 (7)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.9
-  skip-cert-verify: false
+  server: 158.173.142.209
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬_新加坡 (6)
+  name: 🇸🇬_新加坡 (8)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.209
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇸🇬_新加坡 (9)
-  password: 4b6bc6ca5a8dc860
-  port: 18888
-  server: 43.160.158.197
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇸🇬_新加坡 (10)
-  password: 4b6bc6ca5a8dc860
-  port: 18888
-  server: 43.160.157.206
-  skip-cert-verify: false
+  server: 158.173.142.9
+  skip-cert-verify: true
   tls: false
   type: ss
   udp: true
@@ -1373,13 +1461,15 @@ proxies:
     headers:
       Host: wjofHsQtEuEywxEq.v.3dns.vip
     path: /ws-vmess
-- cipher: rc4-md5
-  name: 🇸🇬SG_1
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.199.172.224
-  type: ss
-- name: SG【高速节点：https://vip.a3f.xyz】12
+- name: 🇸🇬SG_1
+  network: tcp
+  password: sshs8_6481354771
+  port: 2087
+  server: 86.38.247.109
+  skip-cert-verify: true
+  sni: ul-singapore1.09vpn.com
+  type: trojan
+- name: SG【高速节点：https://vip.a3f.xyz】14
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -1387,14 +1477,3 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  name: SG【高速节点：https://vip.a3f.xyz】43
-  port: 1270
-  server: 158.173.142.208
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
