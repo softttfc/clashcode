@@ -1,18 +1,28 @@
 proxies:
-- name: 🇫🇷FR_5|1.5MB/s
-  password: f426d3c9-fb43-43c0-868b-898dfa451a74
-  port: 8443
-  server: 185.239.48.154
-  sni: likejennie.pages.dev
-  type: trojan
-- alpn:
-  - h2
-  name: 🇫🇷FR_2|1.6MB/s
-  password: 5GLNLmNZFM
-  port: 8443
-  server: 159.194.246.98
-  sni: 159.194.246.98
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: FR法国(v2clash.blog 2026-12.18更新...
+  network: tcp
+  port: 11371
+  server: 178.93.91.6
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR法国(mibei77.com 米贝节点分享)
+  network: ws
+  port: 8880
+  server: 141.11.203.204
+  sni: TG.WangCai2.s4.db-link02.top
+  tls: false
+  type: vmess
+  uuid: 3e5b835a-2eff-3fbf-a098-80515a722e30
+  ws-opts:
+    headers:
+      Host: TG.WangCai2.s4.db-link02.top
+    path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
 - name: 🇫🇷FR法國丨yoyapai.com
   password: humanity
   port: 443
@@ -31,43 +41,59 @@ proxies:
   server: 104.18.152.152
   sni: www.ignitelimit.com
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: FR法国(mibei77.com 米贝节点分享)_1
-  network: ws
-  port: 8880
-  server: 141.11.203.204
-  sni: TG.WangCai2.s4.db-link02.top
-  tls: false
-  type: vmess
-  uuid: 3e5b835a-2eff-3fbf-a098-80515a722e30
-  ws-opts:
-    headers:
-      Host: TG.WangCai2.s4.db-link02.top
-    path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
 - cipher: aes-256-gcm
   name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.162
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.144
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.210
   type: ss
 - alpn:
   - http/1.1
@@ -77,6 +103,12 @@ proxies:
   server: 159.69.25.32
   skip-cert-verify: true
   sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+- name: 🇫🇷FR_5|1.5MB/s
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 8443
+  server: 185.239.48.154
+  sni: likejennie.pages.dev
   type: trojan
 - name: FR%E6%B3%95%E5%9B%BD%28mibei77...
   network: ws
@@ -116,11 +148,53 @@ proxies:
       Host: 94.140.0.110
     path: /
 - cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | E55047
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.18
+  type: ss
+- cipher: aes-256-gcm
   name: FR 🇫🇷 | @Raydikalx | A4263F
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.137.99.183
   type: ss
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 7AB58D
+  network: tcp
+  port: 11371
+  server: 178.92.58.24
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 0B96A4
+  network: tcp
+  port: 1270
+  server: 23.162.152.28
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | C271E8
+  network: tcp
+  port: 1270
+  server: 23.162.152.127
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | AA81F8
+  network: tcp
+  port: 1270
+  server: 167.17.64.54
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 779CB4
@@ -132,43 +206,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | CDD54E
-  network: tcp
-  port: 11371
-  server: 91.134.35.19
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 8C32A6
+  name: FR 🇫🇷 | @Raydikalx | 20BC71
   network: tcp
   port: 1270
-  server: 79.137.99.183
+  server: 172.99.189.60
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 41818C
-  network: tcp
-  port: 1270
-  server: 91.134.54.237
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 035FC4
-  network: tcp
-  port: 1270
-  server: 167.17.64.54
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 4C225F
+  name: FR 🇫🇷 | @Raydikalx | 0D0265
   network: tcp
   port: 1270
   server: 46.105.222.156
@@ -177,25 +224,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | A8B388
+  name: FR 🇫🇷 | @Raydikalx | 182D09
   network: tcp
   port: 1270
-  server: 46.105.222.157
+  server: 91.134.35.106
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 2A32AA
-  network: tcp
-  port: 1270
-  server: 46.105.222.153
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 246A8D
+  name: FR 🇫🇷 | @Raydikalx | 290EB8
   network: tcp
   port: 1270
   server: 91.134.35.72
@@ -213,16 +251,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 182D09
+  name: FR 🇫🇷 | @Raydikalx | CDD54E
   network: tcp
-  port: 1270
-  server: 91.134.35.106
+  port: 11371
+  server: 91.134.35.19
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 1C94AB
+  name: FR 🇫🇷 | @Raydikalx | 505953
   network: tcp
   port: 1270
   server: 46.105.222.155
@@ -244,80 +282,19 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | E109AA
+  name: FR 🇫🇷 | @Raydikalx | EA2344
   network: tcp
   port: 1270
-  server: 23.162.152.127
+  server: 79.137.99.183
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 20BC71
+  name: FR 🇫🇷 | @Raydikalx | 2A32AA
   network: tcp
   port: 1270
-  server: 172.99.189.60
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇫🇷 法国 | FRA #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.162
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.144
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.210
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | FRA 2
-  network: tcp
-  port: 1270
-  server: 91.134.82.254
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | FRA
-  network: tcp
-  port: 1270
-  server: 23.162.152.28
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR法国(mibei77.com 米贝节点分享)_2
-  network: tcp
-  port: 11371
-  server: 178.93.91.6
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: FR 🇫🇷 | @Raydikalx | E55047
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.18
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 7AB58D
-  network: tcp
-  port: 11371
-  server: 178.92.58.24
+  server: 46.105.222.153
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -327,6 +304,184 @@ proxies:
   network: tcp
   port: 11371
   server: 91.134.82.254
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 19E49D
+  network: tcp
+  port: 1270
+  server: 91.134.82.254
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 41818C
+  network: tcp
+  port: 1270
+  server: 91.134.54.237
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'Channel id: @ShadowProxy66 🇫🇷-...'
+  network: tcp
+  port: 1270
+  server: 46.105.222.157
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.87
+  type: ss
+- name: 🇫🇷 FR TROJAN-66 | free-nodes
+  password: humanity
+  port: 443
+  server: www.calmlunch.com
+  sni: www.calmlunch.com
+  type: trojan
+- name: FR_speednode_0051
+  password: Aimer
+  port: 443
+  server: 141.11.203.168
+  sni: epgc.aimercc.dpdns.org
+  type: trojan
+- name: 🇫🇷 FR TROJAN-26 | free-nodes
+  password: humanity
+  port: 443
+  server: chatgpt.com
+  sni: www.gossipglove.com
+  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇷 FR SS-104 | free-nodes
+  password: jP4Z9J3S6tAldCaSdCtaZR7gZtV7rQg0
+  port: 443
+  server: 64.31.63.92
+  type: ss
+- name: 🇫🇷 FR TROJAN-92 | free-nodes
+  password: humanity
+  port: 443
+  server: www.gossipglove.com
+  sni: www.gossipglove.com
+  type: trojan
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | 6DD939
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.45
+  type: ss
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | 6F48D4
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.9
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: FR 🇫🇷 | @Raydikalx | 5FA16F
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  type: ss
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | D5D168
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.91.9
+  type: ss
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | 99FE95
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.54
+  type: ss
+- cipher: aes-256-gcm
+  name: FR 🇫🇷 | @Raydikalx | 6CF492
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.134.35.7
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 6C9042
+  network: tcp
+  port: 1270
+  server: 178.92.58.44
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 838DCD
+  network: tcp
+  port: 1270
+  server: 167.17.64.39
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 62B085
+  network: tcp
+  port: 1270
+  server: 167.17.64.193
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | BD1E4C
+  network: tcp
+  port: 11371
+  server: 87.85.245.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | ACC6D2
+  network: tcp
+  port: 1270
+  server: 38.109.228.21
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 4E40FD
+  network: tcp
+  port: 1270
+  server: 38.109.228.180
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 50CFF0
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 180B9F
+  network: tcp
+  port: 1270
+  server: 38.109.228.232
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
