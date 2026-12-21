@@ -1,4 +1,50 @@
 proxies:
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇰🇷KR_1|1.7MB/s
+  network: ws
+  port: 443
+  server: 140.245.65.122
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+- name: 🇰🇷 韩国2
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: KR%E9%9F%A9%E5%9B%BD%28v2clash...
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 168.107.40.4
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- name: 'KR%E9%9F%A9%E5%9B%BD%28v2clash... #1'
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 123.111.169.70
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- encryption: none
+  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
 - encryption: none
   name: 🇰🇷KR韩國丨yoyapai.com
   network: ws
@@ -20,6 +66,12 @@ proxies:
     headers:
       Host: dp8yk.xiaoyan.io
     path: /
+- cipher: aes-256-cfb
+  name: 🇰🇷KR_31|518KB/s|B007-260618 [2...
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.134
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR_37|303KB/s|A004-260618 [2...
@@ -53,14 +105,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- encryption: none
-  name: 🇰🇷KR_34|379KB/s|A001-260618 [6...
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR_3|580KB/s|A004-260618 [b1...
@@ -70,6 +114,25 @@ proxies:
   tls: false
   type: vmess
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+- cipher: aes-256-cfb
+  name: 🇰🇷KR_30|551KB/s|B007-260618 [b...
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.133
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_43|347KB/s|M003-260806 [c...
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /
 - cipher: aes-256-gcm
   name: 🇰🇷KR_9|352KB/s|A001-260618 [d5...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -122,79 +185,6 @@ proxies:
   tls: false
   type: vmess
   uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇰🇷KR_1|1.7MB/s
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  tls: true
-  type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-- alterId: 0
-  cipher: auto
-  name: qilan.de | KR VMESS 4075821 | ...
-  network: tcp
-  port: 443
-  server: 140.238.2.250
-  tls: false
-  type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- name: 🇰🇷 韩国2
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇰🇷 韩国_3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: '!!str eae565feb749662c'
-  server: se1.kr.fastline0927.com
-  tls: true
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇰🇷 KR VLESS-73 | free-nodes
-  network: tcp
-  port: 443
-  server: s2599.ccgfw.online
-  tls: true
-  type: vless
-  uuid: 30e52776-55ac-3cb4-8d36-e2910f07e2c3
-- name: KR%E9%9F%A9%E5%9B%BD%28v2clash...
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 123.111.169.70
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: 'KR%E9%9F%A9%E5%9B%BD%28v2clash... #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 168.107.40.4
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
 - cipher: aes-256-cfb
   name: 🇰🇷 KR 31 → tg@nicevpn123
   password: amazonskr05
@@ -214,10 +204,23 @@ proxies:
     headers:
       Host: 52.78.50.117
     path: /
-- client-fingerprint: firefox
+- client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 5224D0
+  name: KR 🇰🇷 | @Raydikalx | D67358
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 141.164.34.105
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 08B5A6
   network: tcp
   port: 443
   reality-opts:
@@ -227,28 +230,3 @@ proxies:
   tls: true
   type: vless
   uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_31|518KB/s|B007-260618 [2...
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.134
-  type: ss
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_30|551KB/s|B007-260618 [b...
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.133
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR_43|347KB/s|M003-260806 [c...
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /
