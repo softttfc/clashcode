@@ -1,35 +1,33 @@
 proxies:
-- auth: vn6ur865fuguzrhm
-  name: 🇯🇵 机场推荐:dafei.de 日本 01
-  obfs: salamander
-  obfs-password: bstvav34c52yyiry
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
+- alpn:
+  - h2
+  - http/1.1
+  name: 🇯🇵JP_1|1.5MB/s
+  password: 1aec6745-e793-4326-9b0a-486175a8adb8
+  port: 51299
+  server: taiji.lol
   skip-cert-verify: true
-  type: hysteria2
+  sni: taiji.lol
+  type: anytls
   udp: true
-- name: 🇯🇵 机场推荐:dafei.de 日本 02
+- client-fingerprint: chrome
+  name: 🇯🇵_JP_日本_IPV4
+  network: ws
   port: 443
-  server: 14.137.237.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇳🇬 机场推荐:dafei.de 尼日利亚 01
-  network: tcp
-  packet-encoding: xudp
-  port: 11371
-  server: 31.57.98.6
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
+    short-id: 'b68f7194'
+  server: 45.63.127.213
+  servername: itunes.apple.com
   skip-cert-verify: false
+  sni: itunes.apple.com
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
+  type: vless
+  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇯🇵JP日本丨yoyapai.com
@@ -87,7 +85,7 @@ proxies:
       Host: cj1-e06.pages.dev
     path: /fp=chrome
 - client-fingerprint: chrome
-  name: 🇯🇵JP_47|723KB/s|B007-260618
+  name: 🇯🇵JP_43|709KB/s|B007-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -126,7 +124,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_54|675KB/s|M003-260806
+  name: 🇯🇵JP_79|723KB/s|M003-260806 [1...
   password: '123456'
   port: 5555
   server: 8.216.15.55
@@ -135,7 +133,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_41|653KB/s|A004-260618
+  name: 🇯🇵JP_38|644KB/s|A004-260618
   network: raw
   packet-encoding: xudp
   port: 11371
@@ -169,7 +167,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_5|754KB/s|A004-260618
+  name: 🇯🇵JP_6|618KB/s|A004-260618 [21...
   password: '123456'
   port: 5555
   server: 8.209.197.190
@@ -177,7 +175,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_51|741KB/s|F003-260618
+  name: 🇯🇵JP_47|731KB/s|F003-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
@@ -282,7 +280,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_73|552KB/s|A004-260618
+  name: 🇯🇵JP_66|758KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -296,7 +294,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_24|722KB/s|C001-260618
+  name: 🇯🇵JP_26|742KB/s|C001-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.9
@@ -304,7 +302,7 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_58|812KB/s|A004-260618
+  name: 🇯🇵JP_51|761KB/s|A004-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.18
@@ -313,7 +311,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_39|650KB/s|A004-260618
+  name: 🇯🇵JP_36|646KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -355,7 +353,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_31|720KB/s|A001-260618
+  name: 🇯🇵JP_28|635KB/s|A001-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -437,7 +435,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_74|643KB/s|A004-260618
+  name: 🇯🇵JP_67|742KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -469,7 +467,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_44|698KB/s|A004-260618
+  name: 🇯🇵JP_41|691KB/s|A004-260618
   network: ws
   packet-encoding: xudp
   port: 8880
@@ -496,7 +494,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_70|718KB/s|A004-260618
+  name: 🇯🇵JP_63|670KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -511,7 +509,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_42|638KB/s|A004-260618
+  name: 🇯🇵JP_39|652KB/s|A004-260618
   network: raw
   packet-encoding: xudp
   port: 11371
@@ -565,7 +563,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_68|726KB/s|P002-260618
+  name: 🇯🇵JP_61|639KB/s|P002-260618
   network: tcp
   port: 1270
   server: 163.8.44.17
@@ -578,7 +576,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_57|653KB/s|A004-260618
+  name: 🇯🇵JP_50|646KB/s|A004-260618
   network: raw
   packet-encoding: xudp
   port: 1270
@@ -594,7 +592,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 🇯🇵JP_48|627KB/s|C001-260618
+  name: 🇯🇵JP_44|647KB/s|C001-260618
   network: tcp
   port: 1270
   server: 136.176.200.8
@@ -633,7 +631,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_46|645KB/s|B007-260618
+  name: 🇯🇵JP_85|724KB/s|B007-260618
   password: '123456'
   port: 5555
   server: 8.211.132.94
@@ -669,7 +667,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_38|637KB/s|A004-260618
+  name: 🇯🇵JP_35|646KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -712,7 +710,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 🇯🇵JP_49|623KB/s|C001-260618
+  name: 🇯🇵JP_45|692KB/s|C001-260618
   network: tcp
   port: 1270
   server: 163.8.44.8
@@ -725,7 +723,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_50|667KB/s|C001-260618
+  name: 🇯🇵JP_46|683KB/s|C001-260618
   network: tcp
   port: 11371
   server: 82.47.148.24
@@ -738,7 +736,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_69|644KB/s|A004-260618
+  name: 🇯🇵JP_62|605KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -791,7 +789,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_84|602KB/s|M003-260806 [8...
+  name: 🇯🇵JP_92|583KB/s|M003-260806
   network: tcp
   password: F3NzMNuYnG7akU2mSlBY
   port: 8443
@@ -830,7 +828,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_71|676KB/s|A004-260618
+  name: 🇯🇵JP_64|711KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -864,7 +862,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_64|684KB/s|A004-260618
+  name: 🇯🇵JP_56|643KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -879,7 +877,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_21|692KB/s|A004-260618
+  name: 🇯🇵JP_24|696KB/s|A004-260618
   network: ws
   packet-encoding: xudp
   port: 8880
@@ -916,7 +914,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_65|663KB/s|A004-260618
+  name: 🇯🇵JP_57|600KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -958,7 +956,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_61|630KB/s|R001-260618
+  name: 🇯🇵JP_54|680KB/s|R001-260618
   network: tcp
   port: 11371
   server: 82.47.148.33
@@ -1008,7 +1006,7 @@ proxies:
     path: /@Marisa_kristifp=chrome
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_9|724KB/s|B007-260618
+  name: 🇯🇵JP_3|675KB/s|B007-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -1021,7 +1019,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: 🇯🇵JP_29|650KB/s|C001-260618
+  name: 🇯🇵JP_10|613KB/s|C001-260618
   network: tcp
   port: 11371
   server: 136.176.200.6
@@ -1088,7 +1086,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_72|694KB/s|A004-260618
+  name: 🇯🇵JP_65|676KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -1101,7 +1099,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🇯🇵JP_52|542KB/s|K001-260618
+- name: 🇯🇵JP_69|504KB/s|K001-260618 [d...
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.50
@@ -1112,7 +1110,7 @@ proxies:
   username: paZFN3JA
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_30|645KB/s|A001-260618
+  name: 🇯🇵JP_27|651KB/s|A001-260618
   network: tcp
   packet-encoding: xudp
   port: 1270
@@ -1155,7 +1153,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_53|616KB/s|A004-260618
+  name: 🇯🇵JP_78|676KB/s|A004-260618 [d...
   network: ws
   packet-encoding: xudp
   port: 80
@@ -1211,7 +1209,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_36|691KB/s|A004-260618
+  name: 🇯🇵JP_33|709KB/s|A004-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -1223,7 +1221,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP_32|645KB/s|A001-260618
+  name: 🇯🇵JP_29|656KB/s|A001-260618
   network: tcp
   packet-encoding: xudp
   port: 11371
@@ -1315,7 +1313,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_37|546KB/s|A004-260618
+  name: 🇯🇵JP_34|682KB/s|A004-260618
   network: tcp
   password: UX82473651
   port: 443
@@ -1326,7 +1324,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_27|788KB/s|A001-260618
+  name: 🇯🇵JP_8|701KB/s|A001-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.9
@@ -1374,7 +1372,7 @@ proxies:
     path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP_56|685KB/s|M003-260806
+  name: 🇯🇵JP_49|570KB/s|M003-260806
   network: tcp
   password: UX82473651
   port: 443
@@ -1528,19 +1526,7 @@ proxies:
     v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
-  client-fingerprint: chrome
   name: 🇯🇵 日本6
-  port: 1270
-  server: 163.8.44.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇯🇵 日本6|@ripaojiedian #1'
   port: 11371
   server: 82.47.148.33
   servername: xmfhlpy.com
@@ -1550,51 +1536,19 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_8|158KB/s|B007-260618 [18...
-  password: '123456'
-  port: 5555
-  server: 8.216.7.248
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_7|82KB/s|B007-260618 [2eb...
-  password: '123456'
-  port: 5555
-  server: 8.216.15.46
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_77|655KB/s|B007-260618
-  password: '123456'
-  port: 5555
-  server: 8.216.1.127
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_83|769KB/s|B007-260618
-  password: '123456'
-  port: 5555
-  server: 47.74.24.29
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_1|106KB/s|B007-260618 [e8...
-  password: '123456'
-  port: 5555
-  server: 8.211.131.30
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
   name: 🇯🇵JP_45|733KB/s|M003-260806 [0...
   password: '123456'
   port: 5555
   server: 8.216.9.41
   sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_27|102KB/s|B007-260618 [2...
+  password: '123456'
+  port: 5555
+  server: 8.216.15.46
+  sub_tag: B007-260618
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -1622,7 +1576,7 @@ proxies:
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_51|72KB/s|M003-260806 [4d...
+  name: 🇯🇵JP_79|699KB/s|M003-260806
   password: '123456'
   port: 5555
   server: 47.91.18.202
@@ -1656,7 +1610,7 @@ proxies:
     path: /tyxyws
   xudp: true
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_90|711KB/s|A001-260618
+  name: 🇯🇵JP_6|740KB/s|A001-260618 [65...
   password: '123456'
   port: 5555
   server: 47.74.18.249
@@ -1803,6 +1757,94 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.211.174.191
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_93|724KB/s|B006-260618
+  password: '123456'
+  port: 5555
+  server: 8.209.249.205
+  sub_tag: B006-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_88|756KB/s|M003-260806 [2...
+  password: '123456'
+  port: 5555
+  server: 47.74.9.21
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_96|732KB/s|A001-260618
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_79|673KB/s|A001-260618 [3...
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_93|670KB/s|A001-260618 [5...
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_94|759KB/s|B007-260618 [5...
+  password: '123456'
+  port: 5555
+  server: 8.211.128.146
+  sub_tag: B007-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_80|675KB/s|A004-260618
+  password: '123456'
+  port: 5555
+  server: 8.209.198.176
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_95|682KB/s|M003-260806 [b...
+  password: '123456'
+  port: 5555
+  server: 8.216.3.160
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_92|764KB/s|B006-260618 [b...
+  password: '123456'
+  port: 5555
+  server: 8.211.129.80
+  sub_tag: B006-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_69|715KB/s|M003-260806 [d...
+  password: '123456'
+  port: 5555
+  server: 47.74.27.11
+  sub_tag: M003-260806
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_68|713KB/s|B007-260618 [e...
+  password: '123456'
+  port: 5555
+  server: 8.211.131.30
   sub_tag: B007-260618
   type: ss
   udp: true
@@ -5385,6 +5427,16 @@ proxies:
   uuid: 7e544a9d-7667-413b-bbb0-b3bb1aac6d77
   ws-opts:
     path: /rsedgws
+- name: 分享日记_272_2
+  network: ws
+  port: 80
+  server: de.vpnbase.net
+  servername: de.vpnbase.net
+  tls: false
+  type: vless
+  uuid: dc8eccdb-ecfa-435f-9ac1-5dc4882e7b51
+  ws-opts:
+    path: /http
 - name: 分享日记_273_2
   network: ws
   port: 80
@@ -5536,6 +5588,20 @@ proxies:
   uuid: f798a2c4-c51b-409d-b349-ca8455b36796
   ws-opts:
     path: /download.php
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 分享日记_298_2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: IY7z4YneuuMK6nsOyqxHPC30hLR4CaxBVHD-SpRk2H0
+    short-id: '377209f7cecf2f7d'
+  server: 217.60.23.230
+  servername: site.rumedia-cdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7856eb14-06d6-423a-b4a6-353b3ce5c51a
 - name: 分享日记_301_2
   network: ws
   port: 443
@@ -5774,20 +5840,6 @@ proxies:
   type: vless
   udp: true
   uuid: 8bba3194-4856-46d1-8319-075817d87eb1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 分享日记_341_2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 4e4FI0siWxFtLCRCVDQurn1wLTuvKWhRY0zj1SaUcyw
-    short-id: '1559b440'
-  server: 89.23.113.159
-  servername: www.tradingview.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 218fd696-e3a2-4c33-b397-a5f13a82969e
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 分享日记_344_2
@@ -7893,17 +7945,6 @@ proxies:
   ws-opts:
     path: /rsedgws
 - client-fingerprint: chrome
-  name: 分享日记_321_3
-  network: ws
-  port: 443
-  server: 35.75.183.41
-  servername: t1s1.rittbo.kdns.fr
-  tls: true
-  type: vless
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 分享日记_325_3
   network: tcp
@@ -9567,113 +9608,7 @@ proxies:
   type: vmess
   udp: true
   uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
-- client-fingerprint: chrome
-  name: '日本 035 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 036 #1'
-  network: ws
-  port: 443
-  server: 172.105.197.24
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 037 #1'
-  network: ws
-  port: 443
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 038 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 039 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.209
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- client-fingerprint: chrome
-  name: '日本 040 #1'
-  network: ws
-  port: 443
-  server: 139.162.91.235
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /wsflow=
-- alterId: 0
-  cipher: auto
-  name: '日本 041 #1'
-  network: tcp
-  port: 1270
-  server: 158.247.225.206
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '日本 042 #1'
+- name: '日本 035 #1'
   network: tcp
   port: 10000
   server: 14.137.238.40
@@ -9683,7 +9618,7 @@ proxies:
   type: vless
   udp: true
   uuid: 431fe973-a43a-4fac-bf83-2a772e0d0625
-- name: '日本 043 #1'
+- name: '日本 036 #1'
   network: tcp
   port: 443
   server: 134.122.154.210
@@ -9693,7 +9628,7 @@ proxies:
   type: vless
   udp: true
   uuid: 7f549a50-4655-46b6-962d-183cfc532fc9
-- name: '日本 044 #1'
+- name: '日本 037 #1'
   network: tcp
   port: 443
   server: 137.220.221.179
@@ -9703,7 +9638,7 @@ proxies:
   type: vless
   udp: true
   uuid: a16a3336-c9ab-489f-9b85-c973f5e2cfa4
-- name: '日本 045 #1'
+- name: '日本 038 #1'
   network: ws
   port: 443
   server: 151.101.109.223
@@ -9720,7 +9655,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '日本 046 #1'
+  name: '日本 039 #1'
   network: ws
   port: 443
   server: fullaccesstojapannetsubnode1.azurewebsites.net
@@ -9734,7 +9669,7 @@ proxies:
     path: /ws
 - alterId: 0
   cipher: auto
-  name: '日本 047 #1'
+  name: '日本 040 #1'
   network: ws
   port: 80
   server: 103.35.188.226
@@ -9747,7 +9682,7 @@ proxies:
     path: /vmess
 - alterId: 64
   cipher: auto
-  name: '日本 048 #1'
+  name: '日本 041 #1'
   network: ws
   port: 46666
   server: 103.72.5.227
@@ -9761,7 +9696,7 @@ proxies:
     path: /path/191019072927
 - alterId: 64
   cipher: auto
-  name: '日本 049 #1'
+  name: '日本 042 #1'
   network: ws
   port: 48885
   server: 134.122.184.88
@@ -9775,7 +9710,7 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: '日本 050 #1'
+  name: '日本 043 #1'
   network: ws
   port: 443
   server: 146.56.162.25
@@ -9789,7 +9724,7 @@ proxies:
     path: /ray
 - alterId: 0
   cipher: auto
-  name: '日本 051 #1'
+  name: '日本 044 #1'
   network: ws
   port: 443
   server: 172.105.223.136
@@ -9803,7 +9738,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '日本 052 #1'
+  name: '日本 045 #1'
   network: ws
   port: 443
   server: 124.156.225.184
@@ -9817,7 +9752,7 @@ proxies:
     path: /
 - alterId: 4
   cipher: auto
-  name: '日本 053 #1'
+  name: '日本 046 #1'
   network: ws
   port: 443
   server: 202.61.141.130
@@ -9829,9 +9764,105 @@ proxies:
     headers:
       Host: 202.61.141.130
     path: /
+- client-fingerprint: chrome
+  name: '日本 047 #1'
+  network: ws
+  port: 443
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 048 #1'
+  network: ws
+  port: 443
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 049 #1'
+  network: ws
+  port: 443
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 050 #1'
+  network: ws
+  port: 443
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 051 #1'
+  network: ws
+  port: 443
+  server: 139.162.91.209
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
+- client-fingerprint: chrome
+  name: '日本 052 #1'
+  network: ws
+  port: 443
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /wsflow=
 - alterId: 0
   cipher: auto
-  name: '日本 054 #1'
+  name: '日本 053 #1'
   network: tcp
   port: 49499
   server: 139.162.125.97
@@ -9840,7 +9871,7 @@ proxies:
   uuid: 3ce1d2e3-0e1b-4b00-921b-fcc0f8abe1f6
 - alterId: 0
   cipher: auto
-  name: '日本 055 #1'
+  name: '日本 054 #1'
   network: tcp
   port: 14935
   server: 167.179.111.237
@@ -9848,13 +9879,13 @@ proxies:
   type: vmess
   uuid: e961894f-8e90-472f-98d3-09402e4be453
 - cipher: aes-256-gcm
-  name: 'برای اتصال دائمی جوین شو👑 Tele... #25'
+  name: 'برای اتصال دائمی جوین شو👑 Tele... #35'
   password: '123456'
   port: 5555
   server: 8.216.15.46
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3 #1'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #44'
   password: '123456'
   port: 5555
   server: 8.216.16.102
@@ -9919,20 +9950,7 @@ proxies:
   uuid: d64cd1db-0720-4139-b366-ad6803ae53e3
 - alterId: 0
   cipher: auto
-  name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵
-  network: ws
-  port: 80
-  server: saas.sin.fan
-  tls: false
-  type: vmess
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-  ws-opts:
-    headers:
-      Host: cf5.634193.xyz
-    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
-- alterId: 0
-  cipher: auto
-  name: '🇯🇵ConfigV2RayNG  #1'
+  name: '🇯🇵ConfigV2RayNG '
   network: ws
   port: 80
   server: 172.111.146.64
@@ -9944,166 +9962,37 @@ proxies:
     headers:
       Host: zoom.us
     path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵19 | ⚡Telegram = t.me/ex_pro...
-  network: tcp
-  port: 21014
-  server: dog-jp.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-163.8.44.9-0274
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.9
-  type: ss
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_1|650KB/s|M003-260806
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: '684c7531e599dec0'
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_2|840KB/s|M003-260806
+  name: 🇯🇵JP_1|821KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_3|645KB/s|A004-260618
-  network: raw
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: '684c7531e599dec0'
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-  xudp: true
-- disable-sni: true
-  down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_12|831KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 129.225.181.46
+  sni: off%25252cjp
   sub_tag: A004-260618
   type: hysteria2
   udp: true
   up: ''
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_6|707KB/s|A004-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  xudp: true
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_7|566KB/s|A004-260618
-  network: raw
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_8|808KB/s|A004-260618
+  name: 🇯🇵JP_2|783KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com,jp
+  sni: off%2525252cjp
   sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵JP_10|631KB/s|B007-260618
-  network: ws
-  packet-encoding: xudp
-  port: 8081
-  server: 168.110.63.247
-  skip-cert-verify: false
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /vless
-  xudp: true
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_11|835KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com%252cjp
-  sub_tag: M003-260806
   type: hysteria2
   udp: true
   up: ''
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_13|628KB/s|A004-260618
+  name: 🇯🇵JP_4|584KB/s|A004-260618
   network: raw
   packet-encoding: xudp
   port: 443
@@ -10120,7 +10009,21 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_14|847KB/s|A004-260618
+  name: 🇯🇵JP_5|857KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off,jp,jp
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_6|835KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10134,21 +10037,142 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_15|835KB/s|A004-260618
+  name: 🇯🇵JP_7|788KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%25252cjp
+  sni: off%252cjp
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_9|829KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com,jp,jp
   sub_tag: A004-260618
   type: hysteria2
   udp: true
   up: ''
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_16|582KB/s|M003-260806
+  name: 🇯🇵JP_11|710KB/s|M003-260806
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: '684c7531e599dec0'
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_12|846KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- disable-sni: true
+  down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_17|850KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 129.225.181.46
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_14|806KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com,jp
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP_15|606KB/s|B007-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8081
+  server: 168.110.63.247
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_16|847KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%252cjp
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_18|606KB/s|A004-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: '9b395e284c122848'
+  server: 116.206.93.33
+  servername: www.apple.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_19|677KB/s|M003-260806
   network: tcp
   packet-encoding: xudp
   port: 443
@@ -10165,7 +10189,7 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_17|837KB/s|M003-260806
+  name: 🇯🇵JP_20|842KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10179,7 +10203,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_18|752KB/s|A004-260618
+  name: 🇯🇵JP_21|706KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: 9df5fd4683520f3ca1b87bf140efd3e3
@@ -10193,7 +10217,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_19|826KB/s|A004-260618
+  name: 🇯🇵JP_22|816KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10207,7 +10231,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_22|845KB/s|M003-260806
+  name: 🇯🇵JP_25|807KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10221,63 +10245,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_23|847KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off%2525252cjp
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_25|817KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off,jp,jp
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_26|826KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off%252cjp
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_28|827KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com,jp,jp
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_33|846KB/s|A004-260618
+  name: 🇯🇵JP_30|851KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10291,7 +10259,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_34|828KB/s|A004-260618
+  name: 🇯🇵JP_31|810KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10305,7 +10273,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_35|827KB/s|A004-260618
+  name: 🇯🇵JP_32|838KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10319,7 +10287,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_40|833KB/s|A004-260618
+  name: 🇯🇵JP_37|856KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10333,7 +10301,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_43|846KB/s|A004-260618
+  name: 🇯🇵JP_40|843KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10347,7 +10315,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_45|792KB/s|A004-260618
+  name: 🇯🇵JP_42|820KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10361,7 +10329,7 @@ proxies:
   up: ''
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_55|687KB/s|A004-260618
+  name: 🇯🇵JP_48|739KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 52014
@@ -10378,7 +10346,7 @@ proxies:
   xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_59|834KB/s|A004-260618
+  name: 🇯🇵JP_52|829KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10392,7 +10360,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_60|842KB/s|A004-260618
+  name: 🇯🇵JP_53|826KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10404,27 +10372,10 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_62|701KB/s|A004-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.16
-  servername: cloudflare.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
 - disable-sni: true
   down: ''
   fingerprint: ''
-  name: 🇯🇵JP_85|723KB/s|A004-260618
+  name: 🇯🇵JP_78|743KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: 9df5fd4683520f3ca1b87bf140efd3e3
@@ -10438,7 +10389,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_66|835KB/s|A004-260618
+  name: 🇯🇵JP_58|785KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10453,42 +10404,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_67|611KB/s|F003-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.7
-  servername: cloudflare.com
-  sub_tag: F003-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  xudp: true
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_75|659KB/s|A004-260618
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
-    short-id: '9b395e284c122848'
-  server: 116.206.93.33
-  servername: www.apple.com
-  sub_tag: A004-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-  xudp: true
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_76|710KB/s|F003-260618
+  name: 🇯🇵JP_59|672KB/s|F003-260618
   network: tcp
   packet-encoding: xudp
   port: 52014
@@ -10503,17 +10419,41 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_79|747KB/s|B007-260618
-  password: '123456'
-  port: 5555
-  server: 8.211.128.146
-  sub_tag: B007-260618
-  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_60|594KB/s|F003-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.7
+  servername: cloudflare.com
+  sub_tag: F003-260618
+  tls: true
+  type: vless
   udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_80|811KB/s|A004-260618
+  name: 🇯🇵JP_68|770KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: 443
+  server: 185.184.223.135
+  skip-cert-verify: true
+  sni: 185.184.223.135
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_69|819KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10527,7 +10467,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_81|807KB/s|A004-260618
+  name: 🇯🇵JP_70|833KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10539,9 +10479,20 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
+- client-fingerprint: chrome
+  name: 🇯🇵JP_71|624KB/s|B006-260618
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  sub_tag: B006-260618
+  type: trojan
+  udp: true
 - disable-sni: true
   fingerprint: ''
-  name: 🇯🇵JP_82|715KB/s
+  name: 🇯🇵JP_72|699KB/s
   password: 66a215f0-173b-4d85-9951-fad8140f3c5c
   port: 443
   server: jpat.85s.me
@@ -10550,9 +10501,71 @@ proxies:
   type: anytls
   udp: true
   username: 66a215f0-173b-4d85-9951-fad8140f3c5c
+- disable-sni: true
+  fingerprint: ''
+  name: 🇯🇵JP_73|777KB/s
+  password: 66a215f0-173b-4d85-9951-fad8140f3c5c
+  port: 443
+  server: jpat2.85s.me
+  skip-cert-verify: false
+  sni: 127.0.0.1
+  type: anytls
+  udp: true
+  username: 66a215f0-173b-4d85-9951-fad8140f3c5c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_74|615KB/s|A004-260618
+  network: raw
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: '684c7531e599dec0'
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_75|663KB/s|A004-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.16
+  servername: cloudflare.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP_76|662KB/s|A004-260618
+  network: ws
+  packet-encoding: xudp
+  port: 8081
+  server: 168.110.63.247
+  servername: 168.110.63.247
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /vless
+  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_84|802KB/s|A004-260618
+  name: 🇯🇵JP_77|835KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10566,7 +10579,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_86|776KB/s|A004-260618
+  name: 🇯🇵JP_81|804KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10578,9 +10591,17 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_82|672KB/s|A001-260618
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  sub_tag: A001-260618
+  type: ss
+  udp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_87|768KB/s|A004-260618
+  name: 🇯🇵JP_83|821KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10594,7 +10615,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_88|832KB/s|A004-260618
+  name: 🇯🇵JP_84|822KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: oracle_hy2_pass_2026
@@ -10607,82 +10628,197 @@ proxies:
   udp: true
   up: ''
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_89|739KB/s|A001-260618
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_91|738KB/s|A001-260618
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  sub_tag: A001-260618
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_92|685KB/s|B007-260618
+  name: 🇯🇵JP_86|736KB/s|B007-260618
   password: '123456'
   port: 5555
   server: 8.216.4.146
   sub_tag: B007-260618
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP_87|632KB/s|A004-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_88|643KB/s|A001-260618
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_89|760KB/s|A004-260618
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.103.207
+  sub_tag: A004-260618
+  type: ss
+  udp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_90|849KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off,jp,jp,jp
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- name: 🇯🇵JP_91|514KB/s|B004-260618
+  password: ZWCdC3C1
+  port: 42000
+  server: 103.248.150.166
+  skip-cert-verify: true
+  sub_tag: B004-260618
+  type: socks5
+  udp: true
+  username: x0dM1dTw
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_94|657KB/s|A001-260618
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP_95|610KB/s|A004-260618
+  network: raw
+  packet-encoding: xudp
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_97|668KB/s|A001-260618
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  sub_tag: A001-260618
+  type: ss
+  udp: true
+- name: 🇯🇵JP_98|546KB/s|A001-260618
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  sub_tag: A001-260618
+  type: socks5
+  udp: true
+  username: tB4vN7qP
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_99|592KB/s|A004-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 136.176.200.7
+  servername: cloudflare.com
+  sub_tag: A004-260618
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_100|589KB/s|B006-260618
+  obfs: ''
+  obfs-password: ''
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
+  skip-cert-verify: true
+  sni: 8.209.253.145
+  sub_tag: B006-260618
+  type: hysteria2
+  udp: true
+  up: ''
 - disable-sni: true
   down: ''
   fingerprint: ''
-  name: 🇯🇵JP_93|688KB/s|M003-260806
+  name: 🇯🇵JP_101|571KB/s|M003-260806
   obfs: ''
   obfs-password: ''
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  port: 443
-  server: 8.209.247.109
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
   skip-cert-verify: true
-  sni: 8.209.247.109
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇯🇵JP_94|747KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: usqmqUKJFIlCmvkCNSY64L3k
-  port: 443
-  server: 8.209.247.109
-  skip-cert-verify: true
-  sni: 8.209.247.109
+  sni: 8.209.253.145
   sub_tag: M003-260806
   type: hysteria2
   udp: true
   up: ''
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_95|729KB/s|M003-260806
+  name: 🇯🇵JP_102|700KB/s|M003-260806
   password: '123456'
   port: 5555
-  server: 47.74.40.77
+  server: 47.91.2.13
   sub_tag: M003-260806
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_96|672KB/s|M003-260806
-  password: '123456'
-  port: 5555
-  server: 8.209.199.75
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_103|646KB/s|M003-260806
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  server: 23.27.11.86
+  servername: jp.burmy.xyz
   sub_tag: M003-260806
-  type: ss
+  tls: true
+  type: vless
   udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_97|734KB/s|M003-260806
-  password: '123456'
-  port: 5555
-  server: 8.216.17.19
-  sub_tag: M003-260806
-  type: ss
+  uuid: e8a346c2-e14c-4f82-876f-367dc19ee541
+  xudp: true
+- name: 🇯🇵JP_2|1.6MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
   udp: true
+  username: paZFN3JA
+- name: 🇯🇵JP_3|2.0MB/s
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  udp: true
+  username: paZFN3JA
+- name: 🇯🇵JP_4|4.2MB/s
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  udp: true
+  username: tB4vN7qP
 - name: 🇭🇰_HK_中国香港->🇯🇵_JP_日本
   password: ba07a8af-5544-48ac-ab62-3b6c00a44fa6
   port: 20004
@@ -10693,94 +10829,10 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1C3C00
-  password: '123456'
-  port: 5555
-  server: 8.216.1.127
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 6A3E30
-  password: '123456'
-  port: 5555
-  server: 8.216.8.0
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 5FE767
-  password: '123456'
-  port: 5555
-  server: 8.209.236.2
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41974C
-  password: '123456'
-  port: 5555
-  server: 47.74.27.11
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2E5748
-  password: '123456'
-  port: 5555
-  server: 8.209.197.190
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | CEDBEE
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2A8AB3
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E81DC0
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 87B79C
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 99E83C
-  password: '123456'
-  port: 5555
-  server: 47.74.9.21
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E6EE98
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3B0B05
-  password: '123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 4C16E1
-  password: '123456'
-  port: 6666
-  server: 8.216.17.86
+  name: JP 🇯🇵 | @Raydikalx | F54808
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.103.207
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -10791,17 +10843,31 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 528814
+  name: JP 🇯🇵 | @Raydikalx | 9FBC75
   password: '123456'
-  port: 5555
-  server: 8.216.9.154
+  port: 6666
+  server: 8.216.7.10
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
+  name: JP 🇯🇵 | @Raydikalx | 389011
   password: '123456'
   port: 5555
-  server: 8.216.9.15
+  server: 8.216.9.41
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 98A01D
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 4C16E1
+  password: '123456'
+  port: 6666
+  server: 8.216.17.86
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -10812,45 +10878,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F554AD
+  name: JP 🇯🇵 | @Raydikalx | 220E71
   password: '123456'
   port: 5555
-  server: 8.216.18.173
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 88BAA7
-  password: '123456'
-  port: 5555
-  server: 8.216.11.25
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 9FBC75
-  password: '123456'
-  port: 6666
-  server: 8.216.7.10
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2671D7
-  password: '123456'
-  port: 5555
-  server: 47.74.41.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 24274E
-  password: '123456'
-  port: 5555
-  server: 8.216.9.151
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E4117E
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 163.8.44.18
+  server: 8.209.196.11
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -10861,24 +10892,45 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 220E71
+  name: JP 🇯🇵 | @Raydikalx | 4A0C02
   password: '123456'
   port: 5555
-  server: 8.209.196.11
+  server: 8.216.3.160
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | AE8501
+  name: JP 🇯🇵 | @Raydikalx | EC5E49
   password: '123456'
   port: 5555
-  server: 47.74.24.29
+  server: 8.216.8.185
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 376B2F
+  name: JP 🇯🇵 | @Raydikalx | B3A7A1
   password: '123456'
   port: 5555
-  server: 47.245.32.129
+  server: 8.211.174.60
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | CEDBEE
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 3BCB69
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 0640DA
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -10886,6 +10938,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | E4117E
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.18
   type: ss
   udp: true
 - name: JP 🇯🇵 | @Raydikalx | 0DF4EE
@@ -10896,19 +10955,49 @@ proxies:
   sni: logical-kodiak.otter826.click
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: JP 🇯🇵 | @Raydikalx | 80A576
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | CE63C1
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  servername: 168.110.63.247
+  tls: false
+  type: vmess
+  udp: true
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers:
+      Host: 168.110.63.247
+    path: /vless
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 228DB8
   network: tcp
-  port: 20057
+  port: 443
   reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: '46e3b75cd192562a'
-  server: 82.41.50.104
-  servername: aws.amazon.com
+    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
+    short-id: 'cb8f5700dbc2f15f'
+  server: 88.216.193.204
+  servername: jp.bvps.cloud
   tls: true
   type: vless
   udp: true
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | AA31A8
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: '684c7531e599dec0'
+  server: 158.101.151.157
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: JP 🇯🇵 | @Raydikalx | FFAB94
@@ -10923,47 +11012,21 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 37E9D6
+- name: JP 🇯🇵 | @Raydikalx | C75C58
   network: tcp
+  password: UX82473651
   port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: '684c7531e599dec0'
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
+  server: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
+  type: trojan
   udp: true
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | CC8FC7
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: 161.33.20.255
-  tls: false
-  type: vmess
+- name: JP 🇯🇵 | @Raydikalx | 767B89
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  type: trojan
   udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    headers:
-      Host: 161.33.20.255
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | E4E31B
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
 - alterId: 0
   cipher: auto
   name: JP 🇯🇵 | @Raydikalx | 98A489
@@ -10991,63 +11054,101 @@ proxies:
     headers:
       Host: 161.33.20.255
     path: e0856508-d693-450a-a099-455091dc4f25-vm
-- name: JP 🇯🇵 | @Raydikalx | C75C58
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  sni: logical-kodiak.otter826.click
-  type: trojan
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 35CE17
+  network: ws
+  port: 56054
+  server: 141.147.159.64
+  tls: false
+  type: vmess
   udp: true
-- name: JP 🇯🇵 | @Raydikalx | 767B89
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
+  uuid: 4005e6ae-db92-4c2e-c809-31873cf34999
+  ws-opts:
+    path: /
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 614E8B
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 321EC0
+  name: JP 🇯🇵 | @Raydikalx | 40A9A4
   network: tcp
   port: 443
   reality-opts:
-    public-key: Nb6KtUoSPcJeZHjPLVto3FRbS3nhNrHRT_0_7H9h-QE
-    short-id: '9c29d5bf24cadfba'
-  server: 23.175.24.80
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: '9b395e284c122848'
+  server: 116.206.93.33
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 1666cdd5-b83f-4dfd-bc46-3af4325e5d87
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 71D9D7
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | A6BF46
+  password: '123456'
+  port: 5555
+  server: 8.209.198.176
+  type: ss
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 4AAAE2
+  password: '123456'
+  port: 5555
+  server: 8.209.249.205
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 045CE8
+  network: tcp
+  port: 1270
+  server: 82.47.148.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 97C064
+  network: tcp
+  port: 1270
+  server: 82.47.148.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 4EAC56
+  network: tcp
+  port: 1270
+  server: 82.47.148.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 1E9F52
+  network: tcp
+  port: 11371
+  server: 82.47.148.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 9B42D1
+  network: tcp
+  port: 11371
+  server: 82.47.148.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: JP 🇯🇵 | @Raydikalx | F56429
@@ -11059,12 +11160,80 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | ED7B82
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.34
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 7BEA1D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | CA5334
+  name: JP 🇯🇵 | @Raydikalx | 553B41
+  network: tcp
+  port: 11371
+  server: 82.47.148.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 735CD7
+  network: tcp
+  port: 11371
+  server: 82.47.148.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 355116
+  password: '123456'
+  port: 5555
+  server: 8.209.253.213
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 7B100E
   network: tcp
   port: 1270
-  server: 82.47.148.26
+  server: 163.8.44.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 44F403
+  network: tcp
+  port: 1270
+  server: 82.47.148.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -11084,122 +11253,20 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 44F403
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 614E8B
   network: tcp
-  port: 1270
-  server: 82.47.148.17
-  servername: xmfhlpy.com
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.25
+  servername: cloudflare.com
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 0697F4
-  network: tcp
-  port: 1270
-  server: 163.8.44.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 715FDC
-  password: '123456'
-  port: 5555
-  server: 8.216.5.230
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 553B41
-  network: tcp
-  port: 11371
-  server: 82.47.148.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | E6FE7D
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 2EC390
-  password: '123456'
-  port: 5555
-  server: 8.216.9.190
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 9B42D1
-  network: tcp
-  port: 11371
-  server: 82.47.148.33
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 97C064
-  network: tcp
-  port: 1270
-  server: 82.47.148.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 421A4C
-  network: tcp
-  port: 11371
-  server: 82.47.148.24
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 4F96DD
-  network: tcp
-  port: 11371
-  server: 82.47.148.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 4EAC56
-  network: tcp
-  port: 1270
-  server: 82.47.148.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 98A01D
-  password: '123456'
-  port: 5555
-  server: 8.216.17.189
-  type: ss
-  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: JP 🇯🇵 | @Raydikalx | C05631
@@ -11214,155 +11281,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3BBBF0
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 20A0BB
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | EC5E49
-  password: '123456'
-  port: 5555
-  server: 8.216.8.185
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 3BCB69
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: JP 🇯🇵 | @Raydikalx | 17E54F
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: '1ae3e2a180b2e0f8'
-  server: 46.250.250.149
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d332aa6e-b515-4fb0-bd4e-76c153e540b6
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D68081
-  password: '123456'
-  port: 5555
-  server: 47.91.2.13
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 51D70B
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 1CD8CC
-  password: '123456'
-  port: 5555
-  server: 8.209.245.25
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 41533A
-  password: '123456'
-  port: 5555
-  server: 47.74.0.207
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | F666C6
-  password: '123456'
-  port: 5555
-  server: 47.91.16.50
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 2F2D37
-  network: tcp
-  port: 32515
-  server: 141.11.139.102
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | A6BF46
-  password: '123456'
-  port: 5555
-  server: 8.209.198.176
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 80E313
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 0640DA
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | D025D6
-  password: '123456'
-  port: 5555
-  server: 47.245.54.15
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | BB4A82
-  password: '123456'
-  port: 5555
-  server: 8.216.18.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 556F55
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: JP 🇯🇵 | @Raydikalx | 8C2DB5
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: '9de0781494911ff3'
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - client-fingerprint: safari
   flow: xtls-rprx-vision
   name: JP 🇯🇵 | @Raydikalx | 6633AA
@@ -11377,62 +11295,124 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 8C2DB5
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: '9de0781494911ff3'
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | 358E73
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
+    short-id: '9de0781494911ff3'
+  server: 103.137.215.121
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | B58132
+  name: JP 🇯🇵 | @Raydikalx | 0A4EFE
   password: '123456'
   port: 5555
-  server: 8.216.8.176
+  server: 8.216.9.15
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: JP 🇯🇵 | @Raydikalx | 36F42C
+  name: JP 🇯🇵 | @Raydikalx | 5FE767
   password: '123456'
   port: 5555
-  server: 8.216.8.135
+  server: 8.209.236.2
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 9B5C33
-  network: ws
-  port: 8081
-  server: 168.110.63.247
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | D68081
+  password: '123456'
+  port: 5555
+  server: 47.91.2.13
+  type: ss
   udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /vless
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | A940D6
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  servername: 168.138.43.75
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 6A3E30
+  password: '123456'
+  port: 5555
+  server: 8.216.8.0
+  type: ss
   udp: true
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: 168.138.43.75
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 6E31DE
-  network: ws
-  port: 8081
-  server: 168.110.63.247
-  servername: 168.110.63.247
-  tls: false
-  type: vmess
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | B5851B
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
   udp: true
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    headers:
-      Host: 168.110.63.247
-    path: /vless
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 94E5C8
+  password: '123456'
+  port: 5555
+  server: 8.211.132.94
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | F666C6
+  password: '123456'
+  port: 5555
+  server: 47.91.16.50
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: JP 🇯🇵 | @Raydikalx | 80A576
+  network: tcp
+  port: 20057
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: '46e3b75cd192562a'
+  server: 82.41.50.104
+  servername: aws.amazon.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 3B0B05
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 409BAE
+  password: '123456'
+  port: 5555
+  server: 8.209.222.150
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2EC390
+  password: '123456'
+  port: 5555
+  server: 8.216.9.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 2671D7
+  password: '123456'
+  port: 5555
+  server: 47.74.41.139
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: JP 🇯🇵 | @Raydikalx | FA5B93
   password: '123456'
@@ -11440,73 +11420,99 @@ proxies:
   server: 8.216.4.158
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 'JP 🇯🇵 | @Raydikalx | 4EAC56 #1'
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 528814
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 43302E
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | EE41A8
+  password: '123456'
+  port: 5555
+  server: 8.211.154.126
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: JP 🇯🇵 | @Raydikalx | C203E5
   network: tcp
-  port: 1270
-  server: 82.47.148.8
-  servername: xmfhlpy.com
+  port: 46977
+  reality-opts:
+    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
+    short-id: ''
+  server: 177.3.88.104
+  servername: www.amazon.com
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  udp: true
+  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 3BBBF0
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 88BAA7
+  password: '123456'
+  port: 5555
+  server: 8.216.11.25
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: JP 🇯🇵 | @Raydikalx | 04EB8D
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
+  type: ss
+  udp: true
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | E9F6A3
+  name: JP 🇯🇵 | @Raydikalx | 5CAC0E
   network: tcp
-  port: 28787
-  server: 08ry1f2-g05.jp06-jz-vm0.entry.fr0528.art
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: fff692df-b5a6-360f-9f3b-fcc55c149405
-- alterId: 1
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | FC23CC
-  network: tcp
-  port: 446
-  server: vlqwhbh-g03.jp04-1d-vm0.entry.fr0528.art
+  port: 11775
+  server: 8wqz1eh-g03.jp02-e3-vm0.entry.fr0528.art
   servername: ''
   tls: false
   type: vmess
   uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 031A3A
-  network: tcp
-  port: 18112
-  server: oc.imfun.fun
-  servername: null
-  tls: false
-  type: vmess
-  uuid: ad45f8f6-0f0a-4cc4-b907-c4582407dc94
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | B951BD
+  name: JP 🇯🇵 | @Raydikalx | 078A2B
   network: tcp
   port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
+  server: 2igw74i-g05.jp03-j7-vm0.entry.fr0528.art
+  servername: ''
   tls: true
   type: vmess
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 0
+- alterId: 1
   cipher: auto
-  name: 'JP 🇯🇵 | @Raydikalx | 1E9F52 #1'
+  name: JP 🇯🇵 | @Raydikalx | B58673
   network: tcp
-  port: 11371
-  server: 82.47.148.24
-  servername: xmfhlpy.com
+  port: 28787
+  server: l3gzwx9-g05.jp06-jz-vm0.entry.fr0528.art
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #43'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #42'
   password: '123456'
   port: 5555
   server: 8.211.174.60
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #44'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #43'
   password: '123456'
   port: 5555
   server: 8.209.245.25
@@ -11578,12 +11584,6 @@ proxies:
   server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #58'
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-- cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #60'
   password: '123456'
   port: 6666
@@ -11602,35 +11602,73 @@ proxies:
   server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #63'
+  name: '🏳[www.v2nodes.com] ss- #3 #2'
   password: '123456'
   port: 5555
   server: 8.209.221.90
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #64'
+  name: 🇯🇵 JP | 8.216.17.189
   password: '123456'
   port: 5555
   server: 8.216.17.189
   type: ss
-- auth: vn6ur865fuguzrhm
-  name: 🇯🇵 日本 | JPN
-  obfs: salamander
-  obfs-password: bstvav34c52yyiry
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
-  skip-cert-verify: true
-  type: hysteria2
 - name: '🇯🇵 日本 | JPN #1'
-  obfs: salamander
-  obfs-password: salamander
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
+  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  port: 443
+  server: aws-jp02v4.52pokemon66.cc
   skip-cert-verify: true
-  tls: false
-  type: hysteria2
+  sni: www.bing.com
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇯🇵248921 | ⚡️Telegram = t.me/S... #1'
+  password: '123456'
+  port: 5555
+  server: 8.216.3.160
+  type: ss
+- alpn:
+  - h2
+  - http/1.1
+  name: '🇯🇵JP_1|1.5MB/s #2'
+  password: 1aec6745-e793-4326-9b0a-486175a8adb8
+  port: 51299
+  server: taiji.lol
+  skip-cert-verify: true
+  type: anytls
+  udp: true
+- name: '🇯🇵JP_2|1.6MB/s #2'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.50
+  type: socks5
+  username: paZFN3JA
+- name: '🇯🇵JP_3|2.0MB/s #2'
+  password: EGJDy5Kg
+  port: 42000
+  server: 103.248.150.66
+  type: socks5
+  username: paZFN3JA
+- name: '🇯🇵JP_4|4.2MB/s #2'
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- client-fingerprint: firefox
+  name: 🇯🇵 日本 | JPN
+  network: tcp
+  port: 60001
+  reality-opts:
+    public-key: XdnSk8OuHCooEGaL0hCBs6BF3g022t_WFNPGfYGXOmU
+    short-id: '6f18'
+  server: jpaws.5560721.xyz
+  servername: tv.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c3333bde-6e81-4326-ac69-88e465187590
 - client-fingerprint: chrome
   name: JP VLESS-27 | free-nodes
   network: ws
@@ -11644,21 +11682,15 @@ proxies:
     headers:
       Host: vless.kingdudu.top
     path: /vless-cf-ws
-- cipher: aes-256-gcm
-  name: 🇯🇵 JP | 8.211.128.146
-  password: '123456'
-  port: 5555
-  server: 8.211.128.146
-  type: ss
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: cas-it
+    grpc-service-name: cas-nl
   name: '[JP] Art.29'
   network: grpc
-  port: 2090
+  port: 2053
   reality-opts:
-    public-key: a67_P72XLMlby1-fwR0eMm0rfywoRqS03PlRjzwGwSI
-    short-id: '60b7414b'
+    public-key: g29-DSgzTe0f8qfOW7lD_ZD6l2eofb27PUmp_6eooQs
+    short-id: '1674f60a'
   server: 116.206.95.179
   servername: archive.copperfield-notes.uk
   tls: true
@@ -11666,13 +11698,13 @@ proxies:
   uuid: 611f7695-ade0-48e5-89ff-ba60e8c6f164
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: cas-nl
+    grpc-service-name: cas-it
   name: '[JP] Art.29 #1'
   network: grpc
-  port: 2053
+  port: 2090
   reality-opts:
-    public-key: g29-DSgzTe0f8qfOW7lD_ZD6l2eofb27PUmp_6eooQs
-    short-id: '1674f60a'
+    public-key: a67_P72XLMlby1-fwR0eMm0rfywoRqS03PlRjzwGwSI
+    short-id: '60b7414b'
   server: 116.206.95.179
   servername: archive.copperfield-notes.uk
   tls: true
@@ -11713,35 +11745,83 @@ proxies:
   server: 154.36.158.197
   type: ss
   udp: true
-- alpn:
-  - h2
-  - http/1.1
-  name: '🇯🇵 日本 | JPN #2'
-  password: 1aec6745-e793-4326-9b0a-486175a8adb8
-  port: 11987
-  server: taiji.lol
-  skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇯🇵 日本 | JPN 2
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27175
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
+- name: 🇯🇵JP_51
+  network: tcp
+  password: UX82473651
+  port: 443
+  server: logical-kodiak.otter826.click
+  sni: logical-kodiak.otter826.click
   type: trojan
-  udp: true
-- alpn:
-  - h2
-  - http/1.1
-  name: 🇯🇵 日本 | JPN 3
-  password: 06def026-5c0e-4161-b983-54c1d700964b
-  port: 51299
-  server: taiji.lol
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_57
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 82.47.148.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇯🇵JP_22
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
   skip-cert-verify: true
-  type: anytls
-  udp: true
-- name: 🇯🇵JP_26
+  sni: bing.com%2Cjp
+  tls: false
+  type: hysteria2
+- name: 日本
+  network: ws
+  port: 8443
+  server: 161.118.227.139
+  servername: senflarelink-node-m3bfbn.pages.dev
+  tls: true
+  type: vless
+  uuid: b69cf773-da16-486e-afce-a45b94f998b3
+  ws-opts:
+    headers:
+      Host: senflarelink-node-m3bfbn.pages.dev
+    path: /flow=
+- name: '🇯🇵_JP_日本_IPV4 #1'
+  network: ws
+  password: HutaoCloud
+  port: 11543
+  server: 185.220.238.77
+  skip-cert-verify: true
+  sni: 185.220.238.77
+  type: trojan
+  ws-opts:
+    path: /api
+- name: 🇯🇵
+  network: ws
+  port: 11424
+  server: 38.47.96.220
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_27
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: 'e60808a5876b245d'
+  server: 38.207.136.179
+  servername: www.apple.com
+  tls: true
+  type: vless
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+- name: 🇯🇵JP_29
   password: 9df5fd4683520f3ca1b87bf140efd3e3
   port: 443
   server: 185.184.223.135
@@ -11749,47 +11829,35 @@ proxies:
   sni: bing.com
   tls: false
   type: hysteria2
-- name: 日本
-  network: ws
-  port: 443
-  server: 13.196.179.169
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_73
-  network: tcp
-  port: 46935
-  reality-opts:
-    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
-    short-id: 'e582410c5e3ccd68'
-  server: 140.238.55.215
-  servername: yahoo.com
-  tls: true
-  type: vless
-  uuid: 7a87d516-058e-495a-bc09-e527178639b4
 - client-fingerprint: chrome
-  name: JP日本
+  name: 🇯🇵_JP_日本
   network: ws
   port: 443
-  server: 172.67.232.109
-  servername: cfapex-tvbs747.pages.dev
+  server: 35.72.179.15
+  servername: shuma.ccwu.cc
   tls: true
   type: vless
-  uuid: 50c8d28c-bf5b-4c25-ae75-27cd4b40a92c
+  uuid: c18b978e-1c4e-415c-8bea-07942b563a64
   ws-opts:
     headers:
-      Host: cfapex-tvbs747.pages.dev
-    path: /?ed=2048
+      Host: shuma.ccwu.cc
+    path: /
+- name: '🇯🇵 #1'
+  network: ws
+  port: 443
+  server: 89.125.244.28
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
 - client-fingerprint: safari
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_8
+  name: 🇯🇵JP_21
   network: raw
   port: 443
   reality-opts:
@@ -11812,33 +11880,7 @@ proxies:
     headers:
       Host: v1n3.11676767.xyz
     path: /go.php/products
-- client-fingerprint: firefox
-  name: 🇯🇵JP_74
-  network: ws
-  port: 443
-  server: 8.219.155.125
-  servername: vp10.pages.dev
-  tls: true
-  type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp10.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: 🇯🇵JP_36
-  network: ws
-  port: 4798
-  server: 107.191.53.86
-  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-  tls: true
-  type: vless
-  uuid: 16a5e4f6-246f-406d-9787-1b5686a97cbc
-  ws-opts:
-    headers:
-      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
-    path: /@Marisa_kristi
-- name: 🇯🇵
+- name: '🇯🇵 #2'
   network: ws
   port: 18122
   server: 155.248.168.35
@@ -11853,92 +11895,7 @@ proxies:
     path: Telegram-WangCai2🇨🇳
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_83
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.25
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇯🇵JP_32
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: 8.211.175.236
-  tls: false
-  type: hysteria2
-- client-fingerprint: firefox
-  name: 🇯🇵JP_92
-  network: ws
-  port: 443
-  server: 45.32.250.130
-  servername: vp4.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      Host: vp4.1145678.xyz
-    path: /wenku/comics
-- name: '🇯🇵 #1'
-  network: ws
-  port: 443
-  server: 154.197.88.253
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- name: '日本 #2'
-  network: ws
-  port: 8443
-  server: 161.118.227.139
-  servername: senflarelink-node-m3bfbn.pages.dev
-  tls: true
-  type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  ws-opts:
-    headers:
-      Host: senflarelink-node-m3bfbn.pages.dev
-    path: /flow=
-- name: '🇯🇵 #2'
-  network: ws
-  port: 11424
-  server: 38.47.96.220
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  name: 'JP日本 #1'
-  network: ws
-  port: 443
-  server: 104.26.14.111
-  servername: cj1-e06.pages.dev
-  tls: true
-  type: vless
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  ws-opts:
-    headers:
-      Host: cj1-e06.pages.dev
-    path: /fp=chrome
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_17
+  name: 🇯🇵JP_6
   network: raw
   port: 443
   reality-opts:
@@ -11949,18 +11906,6 @@ proxies:
   tls: true
   type: vless
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- client-fingerprint: chrome
-  name: 🇯🇵JP_119
-  network: tcp
-  port: 20057
-  reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-    short-id: '46e3b75cd192562a'
-  server: 82.41.50.104
-  servername: aws.amazon.com
-  tls: true
-  type: vless
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '🇯🇵 #3'
@@ -11974,153 +11919,17 @@ proxies:
   tls: true
   type: vless
   uuid: 94d2d711-76e5-4d82-a3c9-4f06fd5558c8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
-    short-id: '684c7531e599dec0'
-  server: 158.101.151.157
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: chrome
-  name: 🇯🇵JP_140
-  network: ws
-  port: 26418
-  server: 154.31.112.237
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  tls: true
-  type: vless
-  uuid: 3bc49f62-2cc0-4d2c-90ef-1460b7ca6a01
-  ws-opts:
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-    path: /@Marisa_kristi
-- client-fingerprint: firefox
-  name: 🇯🇵JP_75
-  network: ws
-  port: 443
-  server: proxyip.jp.cmliussss.net
-  servername: vp10.pages.dev
-  tls: true
-  type: vless
-  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-  ws-opts:
-    headers:
-      Host: vp10.pages.dev
-    path: /
-- name: 🇯🇵JP_64
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  sni: logical-kodiak.otter826.click
-  type: trojan
-- client-fingerprint: chrome
-  name: 🇯🇵JP_99
-  network: ws
-  port: 57554
-  server: 203.137.165.164
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  tls: true
-  type: vless
-  uuid: 9c7501fb-4e23-44d8-9a9e-973807ae4f35
-  ws-opts:
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-    path: /@Marisa_kristi
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_22
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
-    short-id: 'e60808a5876b245d'
-  server: 38.207.136.179
-  servername: www.apple.com
-  tls: true
-  type: vless
-  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-- name: 🇯🇵JP_86
-  network: tcp
-  password: UX82473651
-  port: 443
-  server: 94.177.131.173
-  sni: logical-kodiak.otter826.click
-  type: trojan
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_24
-  network: tcp
-  port: 23103
-  reality-opts:
-    public-key: 8DXCULqdASe-VnpQUvrlqiHUg6O272H0Xj3NUxmk1Qw
-    short-id: '68fe8b46be07cec2'
-  server: 216.144.233.50
-  servername: www.bing.com
-  tls: true
-  type: vless
-  uuid: 1b777abb-e104-408e-b2a0-db3a38f433e4
-- name: 🇯🇵JP_9
-  password: oracle_hy2_pass_2026
+- name: 🇯🇵JP_58
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
-  server: 129.225.181.46
+  server: 8.211.175.236
   skip-cert-verify: true
-  sni: bing.com%2Cjp
+  sni: off%2Cjp%2Cjp
   tls: false
   type: hysteria2
-- name: 🇯🇵_JP_日本_IPV4
-  network: ws
-  password: HutaoCloud
-  port: 11543
-  server: 185.220.238.77
-  skip-cert-verify: true
-  sni: 185.220.238.77
-  type: trojan
-  ws-opts:
-    path: /api
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP_127
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 82.47.148.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇯🇵JP_84
-  network: tcp
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
-  skip-cert-verify: true
-  sni: 193.123.160.109
-  type: trojan
-- name: '🇯🇵 #4'
-  network: ws
-  port: 443
-  server: 89.125.244.28
-  servername: notls.lukongtou.eu.org
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      Host: notls.lukongtou.eu.org
-    path: Telegram-WangCai2🇨🇳
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇯🇵JP_122
+  name: 🇯🇵JP_70
   network: tcp
   port: 52014
   reality-opts:
@@ -12131,14 +11940,40 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 节点日期：2026-12-21
-  port: 11371
-  server: 82.153.62.178
-  servername: xmfhlpy.com
-  skip-cert-verify: true
+- name: '日本 #2'
+  network: ws
+  port: 443
+  server: 13.196.179.169
+  servername: jp3.yohototo.top
   tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  ws-opts:
+    headers:
+      Host: jp3.yohototo.top
+    path: /tyxyws
+- client-fingerprint: chrome
+  name: 🇯🇵JP_66
+  network: tcp
+  port: 20057
+  reality-opts:
+    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
+    short-id: '46e3b75cd192562a'
+  server: 82.41.50.104
+  servername: aws.amazon.com
+  tls: true
+  type: vless
+  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
+- name: '🇯🇵 #4'
+  network: ws
+  port: 443
+  server: 154.197.88.253
+  servername: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  ws-opts:
+    headers:
+      Host: notls.lukongtou.eu.org
+    path: Telegram-WangCai2🇨🇳
