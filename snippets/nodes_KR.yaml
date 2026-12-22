@@ -9,8 +9,8 @@ proxies:
 - name: KR%E9%9F%A9%E5%9B%BD%28v2clash...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 168.107.40.4
+  port: 443
+  server: 123.111.169.70
   sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
   ws-opts:
@@ -20,8 +20,8 @@ proxies:
 - name: 'KR%E9%9F%A9%E5%9B%BD%28v2clash... #1'
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 123.111.169.70
+  port: 8443
+  server: 168.107.40.4
   sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
   ws-opts:
@@ -179,3 +179,32 @@ proxies:
     headers:
       Host: 52.78.50.117
     path: /
+- name: 🇰🇷 韩国
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 🇰🇷 韩国 | KOR
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_1|2.0MB/s
+  network: tcp
+  port: 9061
+  server: select-kr.ddnskunlun.com
+  tls: false
+  type: vmess
+  uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 05EF78
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.54.56
+  type: ss

@@ -1,59 +1,10 @@
 proxies:
-- alpn:
-  - h2
-  name: 🇪🇪EE_1|2.2MB/s
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  port: 443
-  server: 31.77.138.59
-  sni: fl.global-cdn.org
-  type: trojan
-- client-fingerprint: edge
-  encryption: none
-  name: 🇪🇪EE_1|1.4MB/s
-  network: grpc
-  port: 443
-  server: 201.10.76.172
-  tls: true
-  type: vless
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇪🇪EE_1|3.4MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: '!!str e8295d03424ff37a'
-  server: ee-tcp.h1.vpnprime.ru
-  tls: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-- client-fingerprint: firefox
-  encryption: none
-  name: 🇪🇪EE_2|1.4MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-    short-id: '!!str 8bb8b79f1b956c75'
-  server: 13.141.36.164
-  sni: ea3933t.fi1.h1clayd.click
-  tls: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 芬兰_2EEF27
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE
-    short-id: '!!str e5853a24e1dcb789'
-  server: 144.31.129.48
-  tls: true
-  type: vless
-  uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+- cipher: aes-256-gcm
+  name: qilan.de | EE 14125663 | 28.8M...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 5.253.176.70
+  type: ss
 - client-fingerprint: firefox
   encryption: none
   name: 🇪🇪EE_1|266KB/s|M003-260806 [84...
@@ -72,38 +23,10 @@ proxies:
   tls: true
   type: vless
   uuid: c325206e-0f0c-4472-9d76-43e9b9b2ef63
-- cipher: aes-256-gcm
-  name: CZ 🇨🇿 | @Raydikalx | 47EE93
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.146.124.9
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: CZ 🇨🇿 | @Raydikalx | 43EEC0
-  network: tcp
-  port: 1270
-  server: 91.146.124.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 0352AF
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: fY7pNGNNfUPvgSLPkwwUM5qsiIwOdHVV4FnaZvjyHwc
-    short-id: '!!str 8c2a1950542261ee'
-  server: 132.243.74.210
-  tls: true
-  type: vless
-  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇪🇪EE_1|1.5MB/s
+  name: 🇪🇪EE_1|2.2MB/s
   network: tcp
   port: 443
   reality-opts:
@@ -113,6 +36,27 @@ proxies:
   tls: true
   type: vless
   uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+- alpn:
+  - h2
+  name: 🇪🇪EE_1|2.2MB/s_1
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: 443
+  server: 31.77.138.59
+  sni: fl.global-cdn.org
+  type: trojan
+- client-fingerprint: firefox
+  encryption: none
+  name: 🇪🇪EE_2|1.4MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+    short-id: '!!str 8bb8b79f1b956c75'
+  server: 13.141.36.164
+  sni: ea3933t.fi1.h1clayd.click
+  tls: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - cipher: aes-256-gcm
   name: EE 🇪🇪 | @Raydikalx | 679269
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -125,15 +69,12 @@ proxies:
   port: 19999
   server: leviko-ee6815.shopingggg.ir
   type: ss
-- alterId: 0
-  cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | EE7FBC
-  network: tcp
-  port: 11371
-  server: 217.217.212.15
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: CZ 🇨🇿 | @Raydikalx | 47EE93
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.146.124.9
+  type: ss
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -147,6 +88,15 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: NL 🇳🇱 | @Raydikalx | EE7FBC
+  network: tcp
+  port: 11371
+  server: 217.217.212.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -160,19 +110,28 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: IT 🇮🇹 | @Raydikalx | EEE957
+  name: EE 🇪🇪 | @Raydikalx | 0352AF
   network: tcp
-  port: 52014
+  port: 443
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 185.164.175.134
+    public-key: fY7pNGNNfUPvgSLPkwwUM5qsiIwOdHVV4FnaZvjyHwc
+    short-id: '!!str 8c2a1950542261ee'
+  server: 132.243.74.210
   tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: f3fc37d0-262c-4545-bfb6-89905405ed14
+- alterId: 0
+  cipher: auto
+  name: CZ 🇨🇿 | @Raydikalx | 43EEC0
+  network: tcp
+  port: 1270
+  server: 91.146.124.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: SK 🇸🇰 | @Raydikalx | E5EEFF
@@ -182,3 +141,34 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇪🇪 爱沙尼亚 | EST #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.18
+  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: EE 🇪🇪 | @Raydikalx | 785C5B
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: '!!str e8295d03424ff37a'
+  server: 79.182.72.98
+  tls: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: EE 🇪🇪 | @Raydikalx | BA0A93
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA
+    short-id: '!!str 543d0cfabaa7'
+  server: 185.88.37.245
+  tls: true
+  type: vless
+  uuid: 3b86f75c-2624-48e9-b311-63c23712e012
