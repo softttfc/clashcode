@@ -28,7 +28,89 @@ proxies:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
 - client-fingerprint: chrome
+  flow: xtls-rprx-vision
   name: KR韩国(mibei77.com 米贝节点分享)
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 202.50.253.133
+  servername: cloudflare.com
+  skip-cert-verify: false
+  sni: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: KR韩国(mibei77.com 米贝节点分享) (2)
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.36
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- name: 🇰🇷KR_21|518KB/s|A001-260618 [6...
+  network: ws
+  packet-encoding: xudp
+  port: 25555
+  server: 152.69.226.63
+  sub_tag: A001-260618
+  type: vless
+  udp: true
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_20|577KB/s|A004-260618
+  network: raw
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_4|614KB/s|A004-260618
+  network: tcp
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: A004-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR_6|596KB/s|M003-260806 [cc...
+  network: tcp
+  packet-encoding: xudp
+  port: 800
+  server: 129.154.61.196
+  servername: 129.154.61.196
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
+  xudp: true
+- client-fingerprint: chrome
+  name: KR韩国(mibei77.com 米贝节点分享)_2
   network: ws
   port: 443
   server: 123.111.169.70
@@ -44,7 +126,7 @@ proxies:
       Host: cj1-e06.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: KR韩国(mibei77.com 米贝节点分享) (2)
+  name: KR韩国(mibei77.com 米贝节点分享) (2)_2
   network: ws
   port: 443
   server: 45.147.250.39
@@ -59,30 +141,6 @@ proxies:
     headers:
       Host: cj1-e06.pages.dev
     path: /?ed=2560fp=random
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: KR韩国(mibei77.com 米贝节点分享) (3)
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 202.50.253.133
-  servername: cloudflare.com
-  skip-cert-verify: false
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: KR韩国(mibei77.com 米贝节点分享) (4)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.36
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR_39|360KB/s|M003-260806 [1...
@@ -155,22 +213,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🇰🇷KR_23|385KB/s|A001-260618 [6...
-  network: ws
-  packet-encoding: xudp
-  port: 25555
-  server: 152.69.226.63
-  sub_tag: A001-260618
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /
-  xudp: true
-- name: 🇰🇷KR_18|374KB/s|A004-260618 [8...
+- name: 🇰🇷KR_21|519KB/s|A004-260618
   network: ws
   packet-encoding: xudp
   port: 25555
@@ -182,37 +225,9 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/49.0.2623.112 Safari/537.36
+      User-Agent: Mozilla/5.0 (X11; Linux i686) AppleWebKit/534.30 (KHTML, like Gecko)
+        Chrome/12.0.742.100 Safari/534.30
     path: /
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR_23|611KB/s|A004-260618
-  network: raw
-  packet-encoding: xudp
-  port: 800
-  server: 129.154.61.196
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR_7|642KB/s|A004-260618 [b4...
-  network: tcp
-  packet-encoding: xudp
-  port: 800
-  server: 129.154.61.196
-  skip-cert-verify: false
-  sub_tag: A004-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   xudp: true
 - alterId: 0
   cipher: auto
@@ -232,21 +247,6 @@ proxies:
     headers:
       Host: 'null'
     path: /cctv13.m3u8
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR_24|566KB/s|M003-260806
-  network: tcp
-  packet-encoding: xudp
-  port: 800
-  server: 129.154.61.196
-  servername: 129.154.61.196
-  skip-cert-verify: false
-  sub_tag: M003-260806
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   xudp: true
 - cipher: aes-256-gcm
   name: 🇰🇷KR_13|360KB/s|A001-260618 [d...
@@ -294,31 +294,6 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- name: 🇰🇷KR_29|314KB/s|B004-260618 [2...
-  password: ''
-  port: 1090
-  server: 121.169.46.116
-  skip-cert-verify: true
-  sub_tag: B004-260618
-  type: socks5
-  udp: true
-  username: T2clM0QlM0Q6
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_21|542KB/s|B007-260618
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.134
-  sub_tag: B007-260618
-  type: ss
-  udp: true
-- cipher: aes-256-cfb
-  name: 🇰🇷KR_30|551KB/s|B007-260618 [b...
-  password: 1234!@#$
-  port: 1774
-  server: 49.254.204.133
-  sub_tag: B007-260618
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇰🇷 KR 1 → tg@nicevpn123
@@ -886,120 +861,22 @@ proxies:
     headers:
       Host: mizban888.servecounterstrike.com
     path: /
-- alterId: 1
-  cipher: auto
+- flow: ''
   name: '韩国 018 #1'
   network: ws
-  port: 8888
-  server: 54.180.96.67
+  port: 11181
+  server: 125.187.120.122
+  servername: kejiland.freewarp.eu.org
   skip-cert-verify: true
-  type: vmess
-  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
-  ws-opts:
-    headers:
-      Host: 54.180.96.67
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '韩国 019 #1'
-  network: ws
-  port: 443
-  server: fullaccesstokoreannetsubnode1.azurewebsites.net
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 274f11c6-f69b-40b9-8966-f39e06e97be7
-  ws-opts:
-    headers:
-      Host: fullaccesstokoreannetsubnode1.azurewebsites.net
-    path: /ws
-- name: 🇰🇷KR_21
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇰🇷 17@exclavevpn #1'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 141.164.34.105
-  servername: adfstat.yandex.ru
+  tfo: false
   tls: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: 🇰🇷KR-🚀@VPNine1
-  network: tcp
-  port: 49995
-  reality-opts:
-    public-key: a7Z7318RKVM46dOiWHxQaApush1JGTcb1Rg5kiPDCi8
-    short-id: '91aa7d596301e7'
-  server: jpaws.5560721.xyz
-  servername: tv.apple.com
-  tls: true
-  type: vless
-  uuid: c3333bde-6e81-4326-ac69-88e465187590
+  udp: true
+  uuid: b65f4df7-f6af-42b2-877a-cef33f21675e
   ws-opts:
     headers:
-      Host: tv.apple.com
-    path: /
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇰🇷KR-🚀@VPNine1 #1'
-  network: tcp
-  port: 50000
-  reality-opts:
-    public-key: jLR7imFlsGZ-GFdF7hdULCCWOXfMWuTKtg2fxCXqd3E
-    short-id: 'ed60'
-  server: jpaws.5560721.xyz
-  servername: iosapps.itunes.apple.com
-  tls: true
-  type: vless
-  uuid: c3333bde-6e81-4326-ac69-88e465187590
-  ws-opts:
-    headers:
-      Host: iosapps.itunes.apple.com
-    path: /
-- client-fingerprint: chrome
-  name: '🇰🇷KR-🚀@VPNine1 #2'
-  network: tcp
-  port: 60001
-  reality-opts:
-    public-key: XdnSk8OuHCooEGaL0hCBs6BF3g022t_WFNPGfYGXOmU
-    short-id: '6f18'
-  server: jpaws.5560721.xyz
-  servername: tv.apple.com
-  tls: true
-  type: vless
-  uuid: c3333bde-6e81-4326-ac69-88e465187590
-  ws-opts:
-    headers:
-      Host: tv.apple.com
-    path: /
-- client-fingerprint: chrome
-  name: '🇰🇷KR-🚀@VPNine1 #3'
-  network: tcp
-  port: 60002
-  reality-opts:
-    public-key: v09-8_JhMPnwCQzECSJQwQTZMKRS2bCgXikN0oxAFmo
-    short-id: '08ca'
-  server: jpaws.5560721.xyz
-  servername: iosapps.itunes.apple.com
-  tls: true
-  type: vless
-  uuid: c3333bde-6e81-4326-ac69-88e465187590
-  ws-opts:
-    headers:
-      Host: iosapps.itunes.apple.com
-    path: /
+      Host: kejiland.freewarp.eu.org
+    path: /snippets/ip=proxyip.fxxk.dedyn.io:443?ed=2560
 - alterId: 0
   cipher: auto
   name: 'T.me/Vpn_Mafia 🇰🇷 #1'
@@ -1019,7 +896,7 @@ proxies:
 - disable-sni: true
   down: ''
   fingerprint: ''
-  name: 🇰🇷KR_3|589KB/s|A004-260618
+  name: 🇰🇷KR_2|658KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: 1671a252e2a97dc2bda4e515475931da
@@ -1031,23 +908,57 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers: {}
+    path:
+    - /
+  name: 🇰🇷KR_3|618KB/s|B007-260618
+  network: http
+  packet-encoding: xudp
+  port: 80
+  server: 217.142.138.61
+  skip-cert-verify: false
+  sub_tag: B007-260618
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_2|602KB/s|A004-260618
+  name: 🇰🇷KR_5|554KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
-  sni: 132.226.226.189
+  sni: www.bing.com
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_6|528KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: www.bing.com%2ckr
   sub_tag: A004-260618
   type: hysteria2
   udp: true
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_4|602KB/s|B004-260618
+  name: 🇰🇷KR_7|619KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1061,91 +972,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_5|664KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com,kr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_6|596KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189,kr
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_7|601KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189,kr,kr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_8|568KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com,kr,kr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_9|546KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189,kr,kr,kr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_10|670KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189%2ckr%2ckr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_11|636KB/s|B004-260618
+  name: 🇰🇷KR_8|668KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1159,7 +986,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_12|686KB/s|B004-260618
+  name: 🇰🇷KR_9|610KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1173,7 +1000,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_13|615KB/s|B004-260618
+  name: 🇰🇷KR_10|620KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1187,7 +1014,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_14|633KB/s|B004-260618
+  name: 🇰🇷KR_11|634KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1201,7 +1028,7 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_15|595KB/s|B004-260618
+  name: 🇰🇷KR_12|581KB/s|B004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1216,7 +1043,7 @@ proxies:
 - disable-sni: true
   down: ''
   fingerprint: ''
-  name: 🇰🇷KR_19|614KB/s|M003-260806
+  name: 🇰🇷KR_15|633KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1228,59 +1055,33 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers: {}
-    path:
-    - /
-  name: 🇰🇷KR_17|619KB/s|B007-260618
-  network: http
-  packet-encoding: xudp
-  port: 80
-  server: 217.142.138.61
-  skip-cert-verify: false
+- disable-sni: true
+  down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_14|582KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  sub_tag: M003-260806
+  type: hysteria2
+  udp: true
+  up: ''
+- cipher: aes-256-cfb
+  name: 🇰🇷KR_16|569KB/s|B007-260618
+  password: 1234!@#$
+  port: 1774
+  server: 49.254.204.133
   sub_tag: B007-260618
-  tls: false
-  type: vmess
+  type: ss
   udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-  xudp: true
 - disable-sni: true
   down: ''
   fingerprint: ''
-  name: 🇰🇷KR_18|600KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_20|525KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- disable-sni: true
-  down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_22|659KB/s|A004-260618
+  name: 🇰🇷KR_17|595KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1294,162 +1095,77 @@ proxies:
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_25|600KB/s|A004-260618
+  name: 🇰🇷KR_18|614KB/s|A004-260618
   obfs: ''
   obfs-password: ''
   password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
   server: 132.226.226.189
   skip-cert-verify: true
-  sni: www.bing.com%2ckr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- disable-sni: true
-  down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_26|568KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
+  sni: www.bing.com,kr
   sub_tag: A004-260618
   type: hysteria2
   udp: true
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_27|583KB/s|M003-260806
+  name: 🇰🇷KR_19|601KB/s|A004-260618
   obfs: ''
   obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
-  server: 152.67.200.82
+  server: 132.226.226.189
   skip-cert-verify: true
-  sni: whatsapp.com
+  sni: 132.226.226.189%2ckr
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_22|557KB/s|A004-260618
+  obfs: ''
+  obfs-password: ''
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189
+  sub_tag: A004-260618
+  type: hysteria2
+  udp: true
+  up: ''
+- down: ''
+  fingerprint: ''
+  name: 🇰🇷KR_23|570KB/s|M003-260806
+  obfs: ''
+  obfs-password: ''
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189,kr
   sub_tag: M003-260806
   type: hysteria2
   udp: true
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_28|666KB/s|A004-260618
+  name: 🇰🇷KR_24|550KB/s|A004-260618
   obfs: ''
   obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  password: 1671a252e2a97dc2bda4e515475931da
   port: 50160
-  server: 152.67.200.82
+  server: 132.226.226.189
   skip-cert-verify: true
-  sni: t.me
+  sni: 132.226.226.189,kr,kr,kr
   sub_tag: A004-260618
   type: hysteria2
   udp: true
   up: ''
 - down: ''
   fingerprint: ''
-  name: 🇰🇷KR_29|615KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152-67-200-82.liao.kdns.fr
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_30|624KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: speedtest.tinkoff.ru
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_31|613KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: vk.com
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_32|647KB/s|A004-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: google.com
-  sub_tag: A004-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_33|623KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_34|578KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: www.bing.com
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_35|589KB/s|B006-260618
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
-  sub_tag: B006-260618
-  type: hysteria2
-  udp: true
-  up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_36|596KB/s|M003-260806
+  name: 🇰🇷KR_25|618KB/s|M003-260806
   obfs: ''
   obfs-password: ''
   password: 1beb216e3f60aea9555dae60d219a5ca
@@ -1461,39 +1177,16 @@ proxies:
   type: hysteria2
   udp: true
   up: ''
-- disable-sni: true
-  down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_37|583KB/s|M003-260806
-  obfs: ''
-  obfs-password: ''
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: 152.67.200.82
-  sub_tag: M003-260806
-  type: hysteria2
-  udp: true
-  up: ''
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_38|555KB/s|B004-260618
-  network: ws
-  packet-encoding: xudp
-  port: 80
-  server: 132.145.80.230
-  skip-cert-verify: false
-  sub_tag: B004-260618
+  name: KR 🇰🇷 | @Raydikalx | 7E8798
+  network: tcp
+  port: 800
+  server: 129.154.61.196
   tls: false
   type: vmess
   udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /cctv13.m3u8
-  xudp: true
+  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 - cipher: aes-256-gcm
   name: KR 🇰🇷 | @Raydikalx | F92BBA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1508,84 +1201,52 @@ proxies:
   server: 141.164.54.56
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: KR 🇰🇷 | @Raydikalx | 9616D8
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 141.164.34.105
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 7E8798
+- client-fingerprint: chrome
+  name: KR 🇰🇷 | @Raydikalx | D51229
   network: tcp
-  port: 800
-  server: 129.154.61.196
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 30C2DD
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  servername: 129.154.61.196
-  tls: false
-  type: vmess
-  udp: true
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | D518F1
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: kr02.a0a.xyz
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 9F3BE6
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: 132.145.80.230
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: 132.145.80.230
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 77F675
-  network: tcp
-  port: 1270
-  server: 141.164.37.134
-  servername: xmfhlpy.com
+  port: 40701
+  reality-opts:
+    public-key: TWuVILeiSXfCSMZPsqNHtRquNALPRaW5Z51I63zdLEA
+    short-id: '7ef3a8ab2886'
+  server: 43.108.48.169
+  servername: amazon.com
   tls: true
+  type: vless
+  udp: true
+  uuid: cdb7d825-9892-4d6f-80b8-7add83159dac
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 168118
+  network: tcp
+  port: 80
+  server: 217.142.138.61
+  tls: false
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | A7BFCE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+    short-id: 'ad9e6079'
+  server: 8.220.198.29
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | B7179B
+  name: KR 🇰🇷 | @Raydikalx | B61608
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 141.164.54.56
+  server: 158.247.218.240
   servername: cloudflare.com
   tls: true
   type: vless
@@ -1593,21 +1254,10 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 76EBAB
+  name: KR 🇰🇷 | @Raydikalx | 232D4A
   network: tcp
   port: 1270
-  server: 141.164.34.105
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 5C22AD
-  network: tcp
-  port: 11371
-  server: 141.164.54.56
+  server: 158.247.225.206
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -1629,41 +1279,13 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 77F739
+  name: KR 🇰🇷 | @Raydikalx | D67358
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 64.176.226.66
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 3B631B
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 141.164.37.134
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 517099
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 158.247.233.85
+  server: 141.164.34.105
   servername: cloudflare.com
   tls: true
   type: vless
@@ -1683,31 +1305,31 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | A7BFCE
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
-    short-id: 'ad9e6079'
-  server: 8.220.198.29
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 232D4A
+  name: KR 🇰🇷 | @Raydikalx | 5C22AD
   network: tcp
-  port: 1270
-  server: 158.247.225.206
+  port: 11371
+  server: 141.164.54.56
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | B7179B
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 141.164.54.56
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: KR 🇰🇷 | @Raydikalx | B757F6
@@ -1719,102 +1341,50 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: KR 🇰🇷 | @Raydikalx | 6913F7
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  udp: true
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- client-fingerprint: chrome
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | BE3192
+  name: KR 🇰🇷 | @Raydikalx | 517099
   network: tcp
-  port: 8443
+  port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: 'd4b7e8c1a9f2b3e5'
-  server: 141.164.34.105
-  servername: adfstat.yandex.ru
+  server: 158.247.233.85
+  servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | D688D6
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: '48a23b8e56c6a285'
-  server: 203.227.191.97
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 5224D0
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
-    short-id: '48a23b8e56c6a285'
-  server: 203.227.191.97
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 1642FE
-  network: ws
-  port: 443
-  server: 152.67.218.38
-  tls: false
-  type: vmess
-  uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
-  ws-opts:
-    headers:
-      Host: 152.67.218.38
-    path: /
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #1 #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 43.201.24.251
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: edge
-  name: 🇰🇷 韩国 | KOR 2
+  name: KR 🇰🇷 | @Raydikalx | 6C9E0A
   network: tcp
-  port: 60002
-  reality-opts:
-    public-key: v09-8_JhMPnwCQzECSJQwQTZMKRS2bCgXikN0oxAFmo
-    short-id: '08ca'
-  server: jpaws.5560721.xyz
-  servername: iosapps.itunes.apple.com
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: c3333bde-6e81-4326-ac69-88e465187590
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
-- name: 🇰🇷 韩国|@ripaojiedian
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 77F675
+  network: tcp
+  port: 1270
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇰🇷249447 | ⚡️Telegram = t.me/S... #1'
+  port: 443
+  server: 55661dt.nl9.hopnode.icu
+  tls: false
+  type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+- name: 韩国|@ripaojiedian
+  network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27190
   server: f01.fzvip1.com
@@ -1822,6 +1392,22 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: 'bd4d01addd9e9d51'
+  server: 107.149.126.16
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 'KR韩国 #1'
@@ -1835,6 +1421,14 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇰🇷KR_6
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - name: 🇰🇷
   network: ws
   port: 8880
@@ -1846,7 +1440,7 @@ proxies:
     headers:
       Host: spring-sound-8d8e.36-9ff.workers.dev
     path: /pyip=ProxyIP.KR.CMLiussss.net
-- name: 🇰🇷KR_27
+- name: 🇰🇷KR_11
   password: 1beb216e3f60aea9555dae60d219a5ca
   port: 50160
   server: 152.69.231.175
@@ -1854,12 +1448,12 @@ proxies:
   sni: off%2Ckr
   tls: false
   type: hysteria2
-- name: 🇰🇷KR_9
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+- name: 🇰🇷KR_10
+  password: 1beb216e3f60aea9555dae60d219a5ca
   port: 50160
-  server: 152.67.200.82
+  server: 152-69-231-175.liao.kdns.fr
   skip-cert-verify: true
-  sni: 152-67-200-82.liao.kdns.fr
+  sni: 127.0.0.1
   tls: false
   type: hysteria2
 - client-fingerprint: chrome
@@ -1875,22 +1469,6 @@ proxies:
   tls: true
   type: vless
   uuid: 5822b465-036b-4a3b-89d0-b3e52ae20815
-- name: 🇰🇷KR_26
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  tls: false
-  type: hysteria2
-- name: 🇰🇷KR_10
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: www.bing.com%2Ckr
-  tls: false
-  type: hysteria2
 - client-fingerprint: chrome
   name: '🇰🇷 #2'
   network: ws
