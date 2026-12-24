@@ -8,14 +8,16 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '🇹🇼 台湾|@ripaojiedian #2'
+  name: 🇹🇼 机场推荐:dafei.de 台湾 02
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
+  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
+  x-toolall-mihomo: true
 - name: 🇹🇼 机场推荐:dafei.de 台湾 03
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
@@ -84,12 +86,21 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: '🇹🇼 台湾2|@ripaojiedian #2'
+  name: '🇹🇼 台湾2|@ripaojiedian #1'
   password: 0324fbc29561
   port: 443
   server: a54ge.df6h451rh.xin
   skip-cert-verify: true
   sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: '🇹🇼 台湾|@ripaojiedian #1'
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
   type: anytls
   udp: true
 - name: 🇹🇼 台湾1|@ripaojiedian
@@ -100,38 +111,6 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼TW_50|420KB/s|A004-260618 [a...
-  network: tcp
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  port: 2053
-  server: pqhinet.lajichang.xyz
-  skip-cert-verify: true
-  sni: bing.com
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼TW_47|431KB/s|A004-260618 [b...
-  network: tcp
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  port: 9444
-  server: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
-  sni: iikk.j7qe.47mb.a.rros.cc
-  sub_tag: A004-260618
-  type: trojan
-  udp: true
-- name: 🇹🇼TW_37|413KB/s|R002-260618 [b...
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: 🇨🇳 TW 1 → tg@nicevpn123
   password: 0cc6b4268dea0ba8
   port: 3389
@@ -406,17 +385,32 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
-  name: 🇹🇼TW-136.176.200.18-0311
+  name: 🇹🇼TW-136.176.200.18-0259
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 136.176.200.18
   type: ss
-- cipher: aes-256-gcm
-  name: 🇹🇼TW-136.176.200.9-0197
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss
+- fingerprint: ''
+  name: 🇹🇼TW_1|568KB/s|A001-260618
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  sub_tag: A001-260618
+  type: anytls
+  udp: true
+  username: 2902c46c8493
+- name: 🇹🇼TW_1|2.7MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - cipher: aes-256-gcm
   name: TW 🇹🇼 | @Raydikalx | D0DF0B
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -424,6 +418,35 @@ proxies:
   server: 136.176.200.18
   type: ss
   udp: true
+- cipher: aes-256-gcm
+  name: TW 🇹🇼 | @Raydikalx | 9B21B3
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 960995
+  network: tcp
+  port: 11371
+  server: 136.176.200.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 6CC85C
+  network: tcp
+  port: 1270
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: TW 🇹🇼 | @Raydikalx | 060651
@@ -446,33 +469,69 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: none
-  name: TW 🇹🇼 | @Raydikalx | 023DFA
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: TW 🇹🇼 | @Raydikalx | 771277
   network: tcp
-  port: 11371
-  server: 136.176.200.15
-  servername: xmfhlpy.com
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 136.176.200.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 53691C
+  network: ws
+  port: 55386
+  server: az-1.linkaa.xyz
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 6E571484-4166-4699-8F58-B34A1823691F
+  ws-opts:
+    headers:
+      Host: az-1.linkaa.xyz
+    path: /game/resources
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼TW-165.154.226.45-4983
+  network: ws
+  port: 80
+  server: 165.154.226.45
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | C3EB50
+  network: ws
+  port: 443
+  server: 9641684.sdf65h4.top
+  servername: 9641684.sdf65h4.top
   tls: true
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '台湾1|@ripaojiedian #2'
-  network: tcp
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-- name: 🇹🇼 🇨🇳 台湾 | TWN
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  skip-cert-verify: true
-  type: anytls
-  udp: true
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
+  ws-opts:
+    headers:
+      Host: 9641684.sdf65h4.top
+    path: /
+- name: '🇹🇼TW_1|2.7MB/s #2'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -482,13 +541,6 @@ proxies:
   type: trojan
   ws-opts:
     path: /images
-- name: 🇹🇼TW-61.224.108.22-04
-  password: 订阅内容解析错误订阅内容解析错误918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
 - allowInsecure: '1'
   name: 🇹🇼 006  | ⬇️ 41KB/s
   packet-encoding: ''
@@ -517,30 +569,36 @@ proxies:
   sub-tag: R002-260618
   type: anytls
   udp: true
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: 0324fbc29561
+  port: 443
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- name: '🇹🇼 🇨🇳 台湾 | TWN 2 #1'
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 - alterId: 0
   cipher: auto
   name: TW
   network: ws
-  port: 80
-  server: mdk.mdmekjll.best
+  port: 443
+  server: 9641684.sdf65h4.top
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 6E571484-4166-4699-8F58-B34A1823691F
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
   ws-opts:
     headers:
-      host: mdk.mdmekjll.best
-    path: /game/resources
-- alterId: 0
-  cipher: auto
-  name: TW2
-  network: tcp
-  port: 22222
-  server: 103.160.180.26
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: a5206a55-d5bd-41b9-92a5-bd27a90355ff
+      host: 9641684.sdf65h4.top
+    path: /
 - client-fingerprint: chrome
   name: 🇹🇼
   network: tcp
