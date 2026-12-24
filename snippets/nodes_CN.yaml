@@ -1,4 +1,26 @@
 proxies:
+- alterId: 64
+  cipher: auto
+  name: 🇨🇳_CN_中国
+  network: tcp
+  port: 50002
+  server: 112.132.215.108
+  tls: false
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳_CN_中国_IPV4 (2)
+  network: ws
+  port: 10086
+  server: 39.108.113.127
+  tls: false
+  type: vmess
+  uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
+  ws-opts:
+    headers:
+      Host: 39.108.113.127
+    path: /
 - alterId: 0
   cipher: auto
   name: qilan.de | CN VMESS 13894375 |...
@@ -12,28 +34,6 @@ proxies:
     headers:
       Host: 120.48.133.162
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇨🇳_CN_中国_IPV4
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  tls: false
-  type: vmess
-  uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
-  ws-opts:
-    headers:
-      Host: 39.108.113.127
-    path: /
-- alterId: 64
-  cipher: auto
-  name: 🇨🇳_CN_中国
-  network: tcp
-  port: 50002
-  server: 112.132.215.108
-  tls: false
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
 - cipher: aes-256-gcm
   name: 🇨🇳 CN 110 → tg@nicevpn123
   password: e6f8da28-345b-46aa-9ef8-edf27777a533
@@ -79,21 +79,11 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 中国 001 [6c6ab68254cd7fd1]
-  network: ws
-  port: 8080
-  server: yh1.dtku41.xyz
-  tls: false
+  name: 🇮🇹IT_4|1.4MB/s|GPT⁺|YT-CN|NF|3...
+  network: tcp
+  port: 11371
+  server: 202.50.253.96
+  sni: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
-  ws-opts:
-    headers:
-      Host: yh1.dtku41.xyz
-    path: /
-- name: 中国 006 [5677a5599dee4e70]
-  password: BxceQaOe
-  port: 443
-  server: 119.246.1.143
-  skip-cert-verify: true
-  sni: t.me/ripaojiedian
-  type: trojan
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
