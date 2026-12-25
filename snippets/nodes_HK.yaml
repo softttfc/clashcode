@@ -6,12 +6,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- cipher: aes-256-gcm
-  name: 🇭🇰 香港3_2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港3_1
@@ -28,6 +22,12 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港3_2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港1_1
@@ -91,19 +91,6 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
-  name: 香港_Kowloon_02
-  network: ws
-  port: 443
-  server: bywxdhirqkjj8xaz.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /
-- alterId: 0
-  cipher: auto
   name: 香港_Kowloon_01_2
   network: ws
   port: 443
@@ -115,37 +102,56 @@ proxies:
     headers:
       Host: 47.86.90.31
     path: /
-- name: 🇭🇰 HK 10 → tg@nicevpn123
-  password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
+- alterId: 0
+  cipher: auto
+  name: 香港_Kowloon_02
+  network: ws
   port: 443
-  server: chjs.lydurlclub.top
-  skip-cert-verify: true
-  type: trojan
+  server: bywxdhirqkjj8xaz.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /
 - name: 🇭🇰 HK 9 → tg@nicevpn123
   password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
   port: 443
   server: hkjs.lydurlclub.top
   skip-cert-verify: true
   type: trojan
+- name: 🇭🇰 HK 10 → tg@nicevpn123
+  password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
+  port: 443
+  server: chjs.lydurlclub.top
+  skip-cert-verify: true
+  type: trojan
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | 11F1FA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.171.18
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK_152|141KB/s|M003-260806 [...
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: 156.245.232.239
-    path: /
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 554545
+  name: HK 🇭🇰 | @Raydikalx | 155506
   network: tcp
-  port: 21035
-  server: dog-tw.kunlun01dns.com
+  port: 21022
+  server: dog-hk.kunlun01dns.com
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    headers:
+      Host: 38.55.96.246
+    path: /

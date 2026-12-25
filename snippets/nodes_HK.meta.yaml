@@ -2,6 +2,19 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
+  name: 🇭🇰 香港2
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: '!!str c6b71ca78e0b8edf'
+  server: 191.223.39.246
+  tls: true
+  type: vless
+  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
   name: 🇭🇰 香港2_1
   network: tcp
   port: 443
@@ -19,6 +32,28 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港2_2
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 151.247.44.16
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港3_1
+  network: tcp
+  port: 1270
+  server: 87.83.171.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -35,31 +70,16 @@ proxies:
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港2_2
+  name: 🇭🇰 香港2_3
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 151.247.44.16
+  server: 151.247.44.7
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- cipher: aes-256-gcm
-  name: 🇭🇰 香港3_2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港3_1
-  network: tcp
-  port: 1270
-  server: 87.83.171.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇭🇰 香港2_4
   password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   port: 27120
@@ -67,12 +87,40 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港3_2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港_1
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: '!!str c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  tls: true
+  type: vless
+  uuid: 57551bb5-f879-46aa-842a-f3601269b195
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港1_1
   network: tcp
   port: 1270
   server: 151.247.44.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港3_3
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -89,53 +137,6 @@ proxies:
   tls: true
   type: vless
   uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港_1
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.187
-  tls: true
-  type: vless
-  uuid: 57551bb5-f879-46aa-842a-f3601269b195
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港3_3
-  network: tcp
-  port: 11371
-  server: 151.247.44.6
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港_3
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.194
-  tls: true
-  type: vless
-  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇭🇰 香港1_2
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
-    short-id: '!!str 644b6810b537edec'
-  server: hk01.nube.mirrorspeed.com
-  tls: true
-  type: vless
-  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
 - name: 🇭🇰HK香港丨yoyapai.com (8)
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -230,6 +231,19 @@ proxies:
   type: ss
 - alterId: 0
   cipher: auto
+  name: 香港_Kowloon_01_2
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  tls: true
+  type: vmess
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: 47.86.90.31
+    path: /
+- alterId: 0
+  cipher: auto
   name: 香港_Kowloon_02
   network: ws
   port: 443
@@ -254,306 +268,69 @@ proxies:
   tls: true
   type: vless
   uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-- alterId: 0
-  cipher: auto
-  name: 香港_Kowloon_01_2
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  tls: true
-  type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: 47.86.90.31
-    path: /
-- name: 🇭🇰 HK 10 → tg@nicevpn123
-  password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
-  port: 443
-  server: chjs.lydurlclub.top
-  skip-cert-verify: true
-  type: trojan
 - name: 🇭🇰 HK 9 → tg@nicevpn123
   password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
   port: 443
   server: hkjs.lydurlclub.top
   skip-cert-verify: true
   type: trojan
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港2
-  network: tcp
+- name: 🇭🇰 HK 10 → tg@nicevpn123
+  password: 507ca9a0-2d8e-4b65-8763-82dfbdbd599f
   port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: '!!str c6b71ca78e0b8edf'
-  server: 191.223.39.246
-  tls: true
-  type: vless
-  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港2_3
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 151.247.44.7
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: chjs.lydurlclub.top
+  skip-cert-verify: true
+  type: trojan
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | 11F1FA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.171.18
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK_152|141KB/s|M003-260806 [...
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    headers:
-      Host: 156.245.232.239
-    path: /
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-147 | free-nodes
+  name: HK 🇭🇰 | @Raydikalx | 155506
   network: tcp
-  port: 443
-  server: s410.okgfw.top
-  tls: true
-  type: vless
-  uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-154 | free-nodes
-  network: tcp
-  port: 443
-  server: s458.okgg.top
-  tls: true
-  type: vless
-  uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-152 | free-nodes
-  network: tcp
-  port: 443
-  server: s457.okgg.top
-  tls: true
-  type: vless
-  uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-167 | free-nodes
-  network: tcp
-  port: 443
-  server: s456.okgg.top
-  tls: true
-  type: vless
-  uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-173 | free-nodes
-  network: tcp
-  port: 443
-  server: s409.okgfw.top
-  tls: true
-  type: vless
-  uuid: 7ea4c8e3-0f76-3231-b5c8-27fed8bbe326
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-146 | free-nodes
-  network: tcp
-  port: 443
-  server: ipv6s315.okgg.top
-  tls: true
-  type: vless
-  uuid: 872624ac-aa40-39b1-8232-f7270812c234
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-156 | free-nodes
-  network: tcp
-  port: 443
-  server: ipv6s316.okgg.top
-  tls: true
-  type: vless
-  uuid: 872624ac-aa40-39b1-8232-f7270812c234
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-162 | free-nodes
-  network: tcp
-  port: 443
-  server: s306.okgg.top
-  tls: true
-  type: vless
-  uuid: 872624ac-aa40-39b1-8232-f7270812c234
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-169 | free-nodes
-  network: tcp
-  port: 443
-  server: s298.okgg.top
-  tls: true
-  type: vless
-  uuid: 872624ac-aa40-39b1-8232-f7270812c234
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-155 | free-nodes
-  network: tcp
-  port: 443
-  server: s457.okgg.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-150 | free-nodes
-  network: tcp
-  port: 443
-  server: s410.okgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-157 | free-nodes
-  network: tcp
-  port: 443
-  server: s458.okgg.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-166 | free-nodes
-  network: tcp
-  port: 443
-  server: s456.okgg.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-172 | free-nodes
-  network: tcp
-  port: 443
-  server: s409.okgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-139 | free-nodes
-  network: tcp
-  port: 443
-  server: s467.ccgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-147 | free-nodes_1
-  network: tcp
-  port: 443
-  server: s487.ccgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-186 | free-nodes
-  network: tcp
-  port: 443
-  server: s486.ccgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-187 | free-nodes
-  network: tcp
-  port: 443
-  server: s465.ccgfw.top
-  tls: true
-  type: vless
-  uuid: e32f9c43-b141-3d58-b879-15c6a402e119
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-156 | free-nodes_1
-  network: tcp
-  port: 443
-  server: s410.okgfw.top
-  tls: true
-  type: vless
-  uuid: c2b6ef4f-58b5-34df-a9b2-b9423df641d9
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-163 | free-nodes
-  network: tcp
-  port: 443
-  server: s457.okgg.top
-  tls: true
-  type: vless
-  uuid: c2b6ef4f-58b5-34df-a9b2-b9423df641d9
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-170 | free-nodes
-  network: tcp
-  port: 443
-  server: s458.okgg.top
-  tls: true
-  type: vless
-  uuid: c2b6ef4f-58b5-34df-a9b2-b9423df641d9
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-184 | free-nodes
-  network: tcp
-  port: 443
-  server: s456.okgg.top
-  tls: true
-  type: vless
-  uuid: c2b6ef4f-58b5-34df-a9b2-b9423df641d9
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰 HK VLESS-190 | free-nodes
-  network: tcp
-  port: 443
-  server: s409.okgfw.top
-  tls: true
-  type: vless
-  uuid: c2b6ef4f-58b5-34df-a9b2-b9423df641d9
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 554545
-  network: tcp
-  port: 21035
-  server: dog-tw.kunlun01dns.com
+  port: 21022
+  server: dog-hk.kunlun01dns.com
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- client-fingerprint: ios
+  encryption: none
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 582485
+  network: tcp
+  port: 15670
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: '!!str d405e0cb146f67f2'
+  server: 187.54.52.254
+  tls: true
+  type: vless
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 7D3D20
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: DuKUpFN1nYgFK1e1jU2CjHI4eGN0g5ilLa8uWj5UzXQ
+    short-id: '!!str 7fe95e327ac40d9d'
+  server: 139.28.170.43
+  tls: true
+  type: vless
+  uuid: a82ec5f3-043b-4f0b-a12e-6c81414fd0bc
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    headers:
+      Host: 38.55.96.246
+    path: /
