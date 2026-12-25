@@ -854,15 +854,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: '俄罗斯 001 #1'
-  network: tcp
-  port: 11371
-  server: 185.164.175.114
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '俄罗斯 002 #1'
   network: ws
   port: 33026
   server: socks5tobefree.ydns.eu
@@ -877,7 +868,7 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: '俄罗斯 005 #1'
+  name: '俄罗斯 004 #1'
   network: tcp
   port: 22324
   server: 5.188.190.252
@@ -886,7 +877,17 @@ proxies:
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
-  name: '俄罗斯 008 #1'
+  name: '俄罗斯 009 #1'
+  network: tcp
+  port: 11371
+  server: 185.164.175.114
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 010 #1'
   network: tcp
   port: 11371
   server: 185.164.175.133
@@ -896,39 +897,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '俄罗斯 009 #1'
-  network: ws
-  port: 2053
-  server: ssl.zorfel.ir
-  skip-cert-verify: true
-  type: vmess
-  uuid: 2dcd1d10-30f0-48a0-b618-534ccfb7d3ed
-  ws-opts:
-    headers:
-      Host: ssh.com
-    path: /ssh
-- alterId: 0
-  cipher: auto
-  name: '俄罗斯 010 #1'
-  network: tcp
-  port: 1270
-  server: 185.164.175.144
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: '俄罗斯 011 #1'
-  network: tcp
-  port: 22324
-  server: 89.223.95.77
-  skip-cert-verify: true
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: '俄罗斯 012 #1'
   network: tcp
   port: 11371
   server: 185.164.175.69
@@ -936,6 +905,15 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 012 #1'
+  network: tcp
+  port: 22324
+  server: 89.223.95.77
+  skip-cert-verify: true
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
   name: '俄罗斯 013 #1'
@@ -946,9 +924,22 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '俄罗斯 034 #1'
+  network: ws
+  port: 2053
+  server: ssl.zorfel.ir
+  skip-cert-verify: true
+  type: vmess
+  uuid: 2dcd1d10-30f0-48a0-b618-534ccfb7d3ed
+  ws-opts:
+    headers:
+      Host: ssh.com
+    path: /ssh
 - alterId: 64
   cipher: auto
-  name: '俄罗斯 032 #1'
+  name: '俄罗斯 035 #1'
   network: ws
   port: 30002
   server: 185.173.94.1
@@ -962,7 +953,7 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: '俄罗斯 033 #1'
+  name: '俄罗斯 036 #1'
   network: ws
   port: 80
   server: 195.54.174.18
@@ -975,7 +966,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '俄罗斯 034 #1'
+  name: '俄罗斯 037 #1'
   network: http
   port: 26743
   server: 194.87.248.27
@@ -984,7 +975,7 @@ proxies:
   uuid: 59952a8e-b712-4190-d85e-f9aadd65faa0
 - alterId: 64
   cipher: auto
-  name: '俄罗斯 035 #1'
+  name: '俄罗斯 038 #1'
   network: http
   port: 37672
   server: 176.119.159.245
@@ -1003,27 +994,10 @@ proxies:
   port: 18443
   server: 91.206.92.158
   type: ss
-- name: '🇷🇺[www.v2nodes.com] trojan-RU-... #1'
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- alterId: 0
-  cipher: auto
-  name: RU 🇷🇺 | @Raydikalx | 945FCC
-  network: tcp
-  port: 24212
-  server: 158.160.180.165
-  servername: 158.160.180.165
-  tls: true
-  type: vmess
-  uuid: c58c1205-b308-416f-8503-c04557abf93d
-- cipher: aes-256-gcm
-  name: RU_speednode_0025
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-  port: 18443
-  server: 46.17.42.129
+- cipher: chacha20-ietf-poly1305
+  name: RU 🇷🇺 | @Raydikalx | E56D8E
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
   type: ss
   udp: true
