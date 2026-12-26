@@ -9,24 +9,24 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 02
-  port: 9443
-  server: 192.159.101.174
-  skip-cert-verify: true
-  sub_tag: R002-260618
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 02
+  network: xhttp
+  packet-encoding: xudp
+  port: 8443
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
   tls: true
-  type: http
+  type: vless
   udp: true
-- name: 🇪🇪 机场推荐:dafei.de 爱沙尼亚 03
-  password: None
-  port: 9443
-  server: 95.153.31.66
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  username: ''
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+  xudp: true
 - name: '@monix_shop8 🇪🇪 #1'
   network: tcp
   port: 11101
@@ -46,36 +46,65 @@ proxies:
   tls: true
   type: vless
   uuid: 4612258c-15e8-4459-a3b6-8b6571699c5f
-- client-fingerprint: chrome
-  name: '🇪🇪EE-🚀@VPNine1 #1'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs
-    short-id: 'ae8143e4b336a2cf'
-  server: 79.182.72.14
-  servername: db55a1t.ch3.dunmore.icu
-  tls: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  ws-opts:
-    headers:
-      Host: db55a1t.ch3.dunmore.icu
-    path: /
-- client-fingerprint: chrome
-  name: EE 🇪🇪 | @Raydikalx | 01BD44
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇪🇪EE-🚀@VPNine1 #2'
   network: xhttp
   port: 8443
   server: 132.243.65.220
   servername: ee3.relayhub.icu
   tls: true
   type: vless
-  udp: true
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    host: ee3.relayhub.icu
-    mode: packet-up
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇪🇪EE-🚀@VPNine1 #3'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇪🇪251204 | ⚡️Telegram = t.me/S... #1'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.76
+  servername: ee2.relaysurf.icu
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  ws-opts:
     path: /connect
+- cipher: aes-256-gcm
+  name: '🇪🇪[www.v2nodes.com] ss-EE-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.197.18
+  type: ss
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: EE 🇪🇪 | @Raydikalx | 458846
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: '4d74686c4207cc92'
+  server: 84.75.64.193
+  servername: 652d3et.ee5.h1clayd.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: EE 🇪🇪 | @Raydikalx | 64BE01
@@ -90,46 +119,11 @@ proxies:
   type: vless
   udp: true
   uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | 2A97EE
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  server: 51.158.206.34
-  servername: fuck.rkn
-  tls: true
-  type: vless
-  udp: true
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - cipher: aes-256-gcm
   name: EE 🇪🇪 | @Raydikalx | 9A9E76
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.197.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: EE 🇪🇪 | @Raydikalx | 679269
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.197.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: IT 🇮🇹 | @Raydikalx | C5ECEE
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: HR 🇭🇷 | @Raydikalx | FEE7AD
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.47.142.18
   type: ss
   udp: true
 - client-fingerprint: chrome
@@ -146,53 +140,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: EE 🇪🇪 | @Raydikalx | 1F3954
-  network: tcp
-  port: 11371
-  server: 158.173.197.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | B86CF0
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: 'd4b7e8c1a9f2b3e5'
-  server: 158.173.197.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: EE 🇪🇪 | @Raydikalx | E43A95
-  network: tcp
-  port: 1270
-  server: 158.173.197.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: EE 🇪🇪 | @Raydikalx | 0617FC
-  network: tcp
-  port: 1270
-  server: 158.173.197.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: EE 🇪🇪 | @Raydikalx | A678BF
@@ -209,15 +156,29 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: EE 🇪🇪 | @Raydikalx | 4C612A
+  name: EE 🇪🇪 | @Raydikalx | 1F3954
   network: tcp
   port: 11371
-  server: 158.173.197.6
+  server: 158.173.197.15
   servername: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: EE 🇪🇪 | @Raydikalx | B86CF0
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 158.173.197.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: NL 🇳🇱 | @Raydikalx | EECC74
@@ -234,10 +195,21 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | EE7FBC
+  name: EE 🇪🇪 | @Raydikalx | 0617FC
   network: tcp
-  port: 11371
-  server: 217.217.212.15
+  port: 1270
+  server: 158.173.197.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: EE 🇪🇪 | @Raydikalx | E43A95
+  network: tcp
+  port: 1270
+  server: 158.173.197.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -249,6 +221,17 @@ proxies:
   network: tcp
   port: 1270
   server: 91.146.124.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: EE 🇪🇪 | @Raydikalx | 4C612A
+  network: tcp
+  port: 11371
+  server: 158.173.197.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -268,34 +251,28 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  name: EE 🇪🇪 | @Raydikalx | 11A3DC
-  network: xhttp
-  port: 8443
-  server: 132.243.65.36
-  servername: ee1.relayhub.icu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  xhttp-opts:
-    host: ee1.relayhub.icu
-    mode: packet-up
-    path: /connect
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 52CF28
+- alterId: 0
+  cipher: auto
+  name: BR 🇧🇷 | @Raydikalx | BAEEE8
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: E7-12G4vLAzENlMKjTRWbp4wtVJkEHonOx2uNUI87Rk
-    short-id: '4bb7d24e7ac4002a'
-  server: 95.85.242.236
-  servername: ee2247.maxleshax.icu
+  port: 1270
+  server: 151.244.213.35
+  servername: xmfhlpy.com
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: a82ec5f3-043b-4f0b-a12e-6c81414fd0bc
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: BR 🇧🇷 | @Raydikalx | EE063A
+  network: tcp
+  port: 1270
+  server: 151.244.213.62
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: EE 🇪🇪 | @Raydikalx | C01D41
@@ -311,60 +288,33 @@ proxies:
   udp: true
   uuid: cb78e163-72ac-40ef-91a7-f75490b60484
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 704ECC
-  network: tcp
-  port: 35443
-  reality-opts:
-    public-key: -QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q
-    short-id: '9fc3bd7cfb5bf8ff'
-  server: 179.254.115.246
-  servername: esta2.skiki.pro
+  name: EE 🇪🇪 | @Raydikalx | 01BD44
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
   tls: true
   type: vless
   udp: true
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 23D3C2
-  network: tcp
-  port: 2443
-  reality-opts:
-    public-key: -QFFqNkdyiWdz8ipofRkrzYGDMubiu8jFt0U22eee2Q
-    short-id: '9fc3bd7cfb5bf8ff'
-  server: 201.8.64.237
-  servername: esta2.skiki.pro
-  tls: true
-  type: vless
-  udp: true
-  uuid: c08b5740-a41e-443e-b01e-03546fa3778e
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    host: ee3.relayhub.icu
+    mode: packet-up
+    path: /connect
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 2D7BFF
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: O56yIoApcXd9LP_J-pdpCB4wjA-Bs72lCdo-3IciGG8
-    short-id: '020709fcf2a06031'
-  server: 187.52.41.236
+  name: EE 🇪🇪 | @Raydikalx | 11A3DC
+  network: xhttp
+  port: 8443
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
   tls: true
   type: vless
   udp: true
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | BA0A93
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA
-    short-id: '543d0cfabaa7'
-  server: 185.88.37.245
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3b86f75c-2624-48e9-b311-63c23712e012
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    host: ee1.relayhub.icu
+    mode: packet-up
+    path: /connect
 - client-fingerprint: chrome
   name: EE 🇪🇪 | @Raydikalx | EA6944
   network: xhttp
@@ -379,20 +329,20 @@ proxies:
     host: ee2.relaysurf.icu
     mode: packet-up
     path: /connect
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: EE 🇪🇪 | @Raydikalx | 458846
+  name: EE 🇪🇪 | @Raydikalx | BA0A93
   network: tcp
   port: 443
   reality-opts:
-    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
-    short-id: '4d74686c4207cc92'
-  server: 84.75.64.193
-  servername: 652d3et.ee5.h1clayd.shop
+    public-key: JiX1_vNPXBc5Vq7_njHQ_CndmBz0QGdEkNHjozDaJwA
+    short-id: '543d0cfabaa7'
+  server: 185.88.37.245
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  uuid: 3b86f75c-2624-48e9-b311-63c23712e012
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: EE 🇪🇪 | @Raydikalx | 99C9F8
@@ -407,40 +357,6 @@ proxies:
   type: vless
   udp: true
   uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-- client-fingerprint: chrome
-  name: EE 🇪🇪 | @Raydikalx | A2892F
-  network: xhttp
-  port: 8446
-  reality-opts:
-    public-key: O56yIoApcXd9LP_J-pdpCB4wjA-Bs72lCdo-3IciGG8
-    short-id: '020709fcf2a06031'
-  server: 187.52.41.236
-  servername: 187.52.41.236
-  tls: true
-  type: vless
-  udp: true
-  uuid: c7e6ab00-89dd-48b5-acf0-759eb3ade519
-  xhttp-opts:
-    host: 187.52.41.236
-    mode: auto
-    path: /vectra-xhttp-test
-- client-fingerprint: chrome
-  name: FI 🇫🇮 | @Raydikalx | EE8B57
-  network: xhttp
-  port: 24445
-  reality-opts:
-    public-key: RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA
-    short-id: '5643afdd2793a08c'
-  server: 31.76.19.245
-  servername: www.microsoft.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64f59576-d568-4ef5-a041-83aad7f48f99
-  xhttp-opts:
-    host: www.microsoft.com
-    mode: auto
-    path: /20bc1d07aa38
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: VN 🇻🇳 | @Raydikalx | 1F7EE8
@@ -455,6 +371,51 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇪🇪 爱沙尼亚 | EST
+  network: xhttp
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- client-fingerprint: firefox
+  name: '🇪🇪 爱沙尼亚 | EST 2 #1'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.76
+  servername: ee2.relaysurf.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇪🇪 爱沙尼亚 | EST #3'
+  network: xhttp
+  port: 8443
+  server: 132.243.65.36
+  servername: ee1.relayhub.icu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇪🇪 EE | 77.83.198.104
@@ -496,6 +457,35 @@ proxies:
   tls: true
   type: vless
   uuid: 04b54c19-2288-4ad7-bc94-a1c3add80ee9
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '🇪🇪 EE | VLESS | @orange_vpns #...'
+  network: tcp
+  port: 25323
+  reality-opts:
+    public-key: MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4
+    short-id: '9b4f3c3936a17085'
+  server: cdn-usa.peregrine-sub.net
+  servername: cdn-usa.peregrine-sub.net
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+- client-fingerprint: firefox
+  name: 🇪🇪 EE | VLESS | @outlinereleas...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: 'e8295d03424ff37a'
+  server: 79.182.72.98
+  servername: 4d4f0et.ee5.tidalnest.shop
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 63752397-93b6-4508-960e-d02af372e220
 - client-fingerprint: chrome
   encryption: none
   name: 🇪🇪 003  | ⬇️ 36KB/s
@@ -513,23 +503,6 @@ proxies:
     host: ee-2e06d85dc0.shamanapp.online
     mode: stream-up
     path: /ShamanXHTTP2026
-- client-fingerprint: firefox
-  name: 🇪🇪 爱沙尼亚 | EST
-  network: xhttp
-  port: 443
-  reality-opts:
-    public-key: PVspFW4SjaB0dM4-hsPD3BIJ6_TZwQvfwnqvHGFRKhk
-    short-id: 'd7b51d7faadd562d'
-  server: eaf8a1x.es18.fenwould.pics
-  servername: eaf8a1x.es18.fenwould.pics
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1b60a0a8-1e24-491e-9445-038a790721af
-  xhttp-opts:
-    host: eaf8a1x.es18.fenwould.pics
-    mode: auto
-    path: /ff0b947f0b7a
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: 🇪🇪
