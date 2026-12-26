@@ -1,4 +1,31 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 俄罗斯 016 [a5f91dca6a09c329]
+  network: tcp
+  port: 11371
+  server: 185.164.175.51
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 俄罗斯 019 [6b739ef7ac9b049f]
+  network: tcp
+  port: 1270
+  server: 185.164.175.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 俄罗斯 018 [d86e2f860797f4c1]
+  network: tcp
+  port: 11371
+  server: 185.164.175.69
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h2
   name: RU%E4%BF%84%E7%BD%97%E6%96%AF%...
@@ -7,6 +34,12 @@ proxies:
   server: 159.194.246.98
   sni: 159.194.246.98
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇷🇺RU_1|1.4MB/s
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇷🇺 RU 22 → tg@nicevpn123
@@ -22,19 +55,6 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇷🇺 RU 31 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: is3-vmess.sshmax.xyz
-  tls: false
-  type: vmess
-  uuid: a8d33442-de64-4980-a779-540c1eedbc25
-  ws-opts:
-    headers:
-      Host: is3-vmess.sshmax.xyz
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇷🇺 RU 32 → tg@nicevpn123
   network: ws
   port: 80
@@ -46,15 +66,16 @@ proxies:
     headers:
       Host: de1-vmess.greenssh.xyz
     path: /
-- cipher: aes-256-cfb
-  name: 🇷🇺 RU 43 → tg@nicevpn123
-  password: TN2YqghxeFDKZfLU
-  port: 9037
-  server: 5.188.181.201
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: RU 🇷🇺 | @Raydikalx | E56D8E
-  password: wVLeGJNfDXwqQflLCSryq2
-  port: 41697
-  server: 31.77.143.194
-  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 RU 31 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: is3-vmess.sshmax.xyz
+  tls: false
+  type: vmess
+  uuid: a8d33442-de64-4980-a779-540c1eedbc25
+  ws-opts:
+    headers:
+      Host: is3-vmess.sshmax.xyz
+    path: /
