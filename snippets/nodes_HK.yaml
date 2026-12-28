@@ -1,10 +1,4 @@
 proxies:
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_2|4.4MB/s
-  password: aqfNMqGyxRTHwXOy
-  port: 26899
-  server: e.node001.download
-  type: ss
 - name: 🇭🇰 香港1
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
@@ -12,12 +6,6 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- cipher: aes-256-gcm
-  name: 🇭🇰 香港3_2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港3_1
@@ -27,6 +15,12 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇭🇰 香港3_2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇭🇰 香港3_3
@@ -52,12 +46,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
 - name: 🇭🇰HK香港丨yoyapai.com (8)
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -102,9 +90,21 @@ proxies:
     headers:
       Host: 156.245.232.239
     path: /
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_1|2.0MB/s
+  password: aqfNMqGyxRTHwXOy
+  port: 33878
+  server: e.node001.download
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_2|4.4MB/s
+  password: aqfNMqGyxRTHwXOy
+  port: 26899
+  server: e.node001.download
+  type: ss
 - alterId: 0
   cipher: auto
-  name: 香港_Kowloon_01_3
+  name: 香港_Kowloon_01_2
   network: ws
   port: 443
   server: 47.86.90.31
@@ -140,22 +140,35 @@ proxies:
   server: hkjs.lydurlclub.top
   skip-cert-verify: true
   type: trojan
-- cipher: chacha20-ietf-poly1305
-  name: 🇭🇰HK_1|2.0MB/s
-  password: aqfNMqGyxRTHwXOy
-  port: 33878
-  server: e.node001.download
-  type: ss
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | B6FF65
+  name: HK 🇭🇰 | @Raydikalx | BA6EDF
   network: ws
   port: 443
-  server: enjoyed-send-mins-than.trycloudflare.com
+  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
   tls: true
   type: vmess
   uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: enjoyed-send-mins-than.trycloudflare.com
+      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
+    path: /
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | 11F1FA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.171.18
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    headers:
+      Host: 38.55.96.246
     path: /
