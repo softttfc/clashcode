@@ -9,10 +9,21 @@ proxies:
   tls: true
   type: vless
   uuid: 10a6b923-e349-4594-92bb-d81a6245aaec
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 俄罗斯_罗斯托夫州_01
+  network: ws
+  port: 443
+  server: sowt-analitics.me
+  tls: true
+  type: vless
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
 - client-fingerprint: qq
   encryption: none
   flow: xtls-rprx-vision
-  name: 俄罗斯联邦_Moscow_03
+  name: 俄罗斯联邦_Moscow_01
   network: tcp
   port: 2053
   reality-opts:
@@ -38,7 +49,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 俄罗斯联邦_Moscow_04
+  name: 俄罗斯联邦_Moscow_02
   network: tcp
   port: 25566
   reality-opts:
@@ -63,19 +74,6 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇷🇺 RU 32 → tg@nicevpn123
-  network: ws
-  port: 80
-  server: de1-vmess.greenssh.xyz
-  tls: false
-  type: vmess
-  uuid: 12612b4e-e426-4b7c-84bd-4a02850abb1e
-  ws-opts:
-    headers:
-      Host: de1-vmess.greenssh.xyz
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇷🇺 RU 31 → tg@nicevpn123
   network: ws
   port: 80
@@ -86,6 +84,19 @@ proxies:
   ws-opts:
     headers:
       Host: is3-vmess.sshmax.xyz
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 RU 32 → tg@nicevpn123
+  network: ws
+  port: 80
+  server: de1-vmess.greenssh.xyz
+  tls: false
+  type: vmess
+  uuid: 12612b4e-e426-4b7c-84bd-4a02850abb1e
+  ws-opts:
+    headers:
+      Host: de1-vmess.greenssh.xyz
     path: /
 - cipher: aes-256-cfb
   name: 🇷🇺 RU 43 → tg@nicevpn123
@@ -108,180 +119,18 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
   server: 136.176.124.7
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: NG 🇳🇬 | @Raydikalx | RU➜NG 196...
+  name: 🇷🇺 俄罗斯
   network: tcp
-  port: 443
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: '!!str 495b02e4ce9bacd3'
-  server: 83.171.241.164
+  port: 34038
+  server: prem-n1.go-cdn.dev
   tls: true
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- encryption: none
-  name: NL 🇳🇱 | @Raydikalx | RU➜NL 803...
-  network: ws
-  port: 17443
-  server: 83.141.92.243
-  tls: true
-  type: vless
-  uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI 08A...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g
-    short-id: '!!str 157d7339554b3988'
-  server: 45.91.52.139
-  tls: true
-  type: vless
-  uuid: b6728c51-d783-4d25-9590-435bd6c50e1d
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI 330...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: WffXZ6ChfnJCCb3oL-dR8cZumdU8fl9MHBD5jspK00g
-    short-id: '!!str 157d7339554b3988'
-  server: 193.233.249.155
-  tls: true
-  type: vless
-  uuid: b6728c51-d783-4d25-9590-435bd6c50e1d
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | RU➜NL 37A...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: g4CnlDDpfVQF1n-cjBDLnufHCdZtYKQxWve4hXoqx38
-    short-id: '!!str 19bfe0e9bd4b8a01'
-  server: 194.58.102.160
-  tls: true
-  type: vless
-  uuid: 3f967547-0f50-427f-8721-6c84e1428398
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: ES 🇪🇸 | @Raydikalx | RU➜ES 993...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: _ileup_YdEL-hwQfw0y53sk19WagtvhBqqzlI6zlZFY
-    short-id: '!!str 11f454655be5a94a'
-  server: 171.22.130.152
-  tls: true
-  type: vless
-  uuid: 91a840e8-f33e-42f4-8d82-1612ec893581
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: PL 🇵🇱 | @Raydikalx | RU➜PL 06F...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: gOt8zu8oLVqcCPqTMm8iXpJW3sYAZi2PIWWffoWTrho
-    short-id: '!!str 1433fb27c80e792b'
-  server: 129.101.105.235
-  tls: true
-  type: vless
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
-- alterId: 0
-  cipher: auto
-  name: RU 🇷🇺 | @Raydikalx | 09D1FF
-  network: tcp
-  port: 1270
-  server: 136.176.124.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI 6B9...
-  network: tcp
-  port: 25570
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: '!!str 43dcff53849b81e6'
-  server: 191.44.44.15
-  tls: true
-  type: vless
-  uuid: f132b3dd-6d6b-4871-9e94-5541eabad929
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI DCF...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: mf0uVvFbkW7z6CZ9x84TrSSHsg9cdgo2vHTuwf4_ano
-    short-id: '!!str 4d903446bd28ebda'
-  server: 201.34.135.226
-  tls: true
-  type: vless
-  uuid: 09f73cae-b3e5-9dd1-8c18-e97e12de5ef0
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: NL 🇳🇱 | @Raydikalx | RU➜NL D9B...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: eL9defEy7VWkb1HQCauRuRXqlqWe_7EbNOcWLslZdAE
-    short-id: '!!str d8c1be9ca81152cf'
-  server: 193.111.204.137
-  tls: true
-  type: vless
-  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI 0C0...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: I-efinBHmk5AyJLgU7fGiKsbjwscQsOS_Hv2e00FLUg
-    short-id: '!!str 38484bcc978bb06d'
-  server: 147.45.184.206
-  tls: true
-  type: vless
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FI 🇫🇮 | @Raydikalx | RU➜FI B02...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pQDi8pMi78AYrjRrtZSZQFN6s9iuH4ss843cAASJhk8
-    short-id: '!!str b5905bed61b339d0'
-  server: 147.45.146.71
-  tls: true
-  type: vless
-  uuid: 187a5654-dea9-4637-b072-eb0580387ea6
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: RU 🇷🇺 | @Raydikalx | ACDF1C
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
-    short-id: '!!str ce4cd8d433634055'
-  server: 213.171.26.222
-  tls: true
-  type: vless
-  uuid: 09f73cae-b3e5-17f3-8c18-e97e12de5ef0
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223

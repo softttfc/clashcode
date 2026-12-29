@@ -1,26 +1,4 @@
 proxies:
-- name: 🇰🇷 韩国_1
-  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 🇰🇷 韩国2
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- encryption: none
-  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
 - encryption: none
   name: 🇰🇷KR韩國丨yoyapai.com
   network: ws
@@ -81,6 +59,14 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- encryption: none
+  name: 🇰🇷KR_34|379KB/s|A001-260618 [6...
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR_3|580KB/s|A004-260618 [b1...
@@ -161,19 +147,20 @@ proxies:
   tls: false
   type: vmess
   uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇰🇷KR_2|1.0MB/s
-  network: tcp
-  port: 15774
-  reality-opts:
-    public-key: Mp9JHwGWY_pc1NZFVBjheFRvObh55VDh5Lv-vIEAPSs
-    short-id: '!!str ff9fae48e4ad279c'
-  server: lb7.yqlink.top
-  tls: true
-  type: vless
-  uuid: 8485a09c-9f3b-4aa7-b006-59c555f44ba5
+- name: 🇰🇷 韩国2_1
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: 🇰🇷 韩国_2
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: SouthKorea_Incheon_01
   password: 31591f6d-a620-4d78-80c1-a2c1625f8192
   port: 443
@@ -218,19 +205,6 @@ proxies:
     headers:
       Host: 140.238.2.81
     path: /
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: KR 🇰🇷 | @Raydikalx | 824A04
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 158.247.197.93
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -240,6 +214,7 @@ proxies:
   reality-opts:
     public-key: LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE
     short-id: '!!str f0b83ca39040cf62'
+    support-x25519mlkem768: true
   server: 89.19.49.175
   tls: true
   type: vless
@@ -253,27 +228,198 @@ proxies:
   reality-opts:
     public-key: Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w
     short-id: '!!str 48a23b8e56c6a285'
+    support-x25519mlkem768: true
   server: 203.227.191.97
   tls: true
   type: vless
   uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
-- name: 🇰🇷 韩国 | KOR
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 3.38.185.207
-  skip-cert-verify: true
-  sni: 3.38.185.207
-  type: trojan
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 韩国_釜山广域市_01
+  name: 🇰🇷 韩国
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  tls: true
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇰🇷 韩国2
   network: tcp
   port: 443
   reality-opts:
-    public-key: 7hfcirs6-nnlG8lUlMjxMjAkDYYqcTQ68QtZXFy6SWI
-    short-id: '!!str 8a554f2a5bffb13f'
-  server: 11a3aet.al1.safetunn.shop
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: '!!str bd4d01addd9e9d51'
+  server: 107.149.126.51
   tls: true
   type: vless
-  uuid: 3bdb9b1b-7d0f-4ec0-a9b5-e141ea66ce2d
+  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR_1|1017KB/s
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+  port: 2056
+  server: 177.2.185.199
+  type: ss
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | AE27EC
+  password: pYZ0ZzFviAsg4Yq2aRuN
+  port: 50066
+  server: 158.247.216.148
+  type: ss
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 6FE00B
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.239.153
+  type: ss
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 05EF78
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.54.56
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 93C4EA
+  network: tcp
+  port: 1270
+  server: 141.164.54.56
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | B61608
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 158.247.218.240
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | F247B4
+  network: tcp
+  port: 1270
+  server: 158.247.218.240
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 95FAC7
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 158.247.239.153
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 15FBC3
+  network: tcp
+  port: 1270
+  server: 158.247.239.153
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 3B631B
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 141.164.37.134
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | B7179B
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 141.164.54.56
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 77F739
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 64.176.226.66
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 517099
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 158.247.233.85
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 386335
+  network: tcp
+  port: 1270
+  server: 158.247.233.85
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 4F4E2B
+  network: tcp
+  port: 1270
+  server: 64.176.226.66
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: KR 🇰🇷 | @Raydikalx | 824A04
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 158.247.197.93
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
