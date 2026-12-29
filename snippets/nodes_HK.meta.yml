@@ -1,4 +1,14 @@
 proxies:
+- fingerprint: ''
+  name: 🇭🇰 机场推荐:dafei.de 香港 01
+  password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+  port: 443
+  server: tw.85s.me
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: anytls
+  udp: true
+  username: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
 - name: 🇭🇰HK香港丨yoyapai.com (7)
   password: d9064589-74af-432a-9390-5d8a9da281bf
   port: 20103
@@ -10,7 +20,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 🇭🇰HK_1|514KB/s|A001-260618
+  name: 🇭🇰HK_1|568KB/s|A001-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
@@ -18,42 +28,27 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇭🇰HK_2|532KB/s|A004-260618
+  name: 🇭🇰HK_2|531KB/s|A004-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.18
   sub_tag: A004-260618
   type: ss
   udp: true
-- name: HK香港(mibei77.com 米贝节点分享)
-  network: ws
-  port: 443
-  server: cf.3666888.xyz
-  servername: cf-1rm.pages.dev
-  skip-cert-verify: false
-  sni: cf-1rm.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  ws-opts:
-    path: /
-- name: HK香港(mibei77.com 米贝节点分享) (2)
-  port: 443
-  server: 216.167.115.108
-  servername: tt.hysenvedio.top
-  skip-cert-verify: false
-  sni: tt.hysenvedio.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - cipher: aes-256-gcm
-  name: 🇭🇰HK_3|542KB/s|A004-260618
+  name: 🇭🇰HK_3|560KB/s|A004-260618
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 87.83.171.18
   sub_tag: A004-260618
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇭🇰HK_5|543KB/s|M003-260806
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.62.226
+  sub_tag: M003-260806
   type: ss
   udp: true
 - client-fingerprint: chrome
@@ -82,7 +77,7 @@ proxies:
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港_2
+  name: 🇭🇰 香港
   network: tcp
   port: 443
   reality-opts:
@@ -96,6 +91,29 @@ proxies:
   type: vless
   udp: true
   uuid: a406f62a-d043-4660-8ea2-4501462e8032
+- name: HK香港(mibei77.com 米贝节点分享)
+  network: ws
+  port: 443
+  server: cf.3666888.xyz
+  servername: cf-1rm.pages.dev
+  skip-cert-verify: false
+  sni: cf-1rm.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  ws-opts:
+    path: /
+- name: HK香港(mibei77.com 米贝节点分享) (2)
+  port: 443
+  server: 216.167.115.108
+  servername: tt.hysenvedio.top
+  skip-cert-verify: false
+  sni: tt.hysenvedio.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - cipher: aes-128-gcm
   name: 🇭🇰 HK 1 → tg@nicevpn123
   password: a-wym4ovY4Yw
@@ -258,7 +276,20 @@ proxies:
   uuid: 906814df-0fa2-4c20-b061-d5c1a2131bdb
 - alterId: 0
   cipher: auto
-  name: 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰
+  name: '🇭🇰HK-🚀@VPNine1 #3'
+  network: ws
+  port: 80
+  server: 47.86.198.75
+  tls: false
+  type: vmess
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #4'
   network: tcp
   port: 1270
   server: 87.83.171.8
@@ -268,16 +299,32 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'نتورلد تو تلگرام جستجو کنید
-
-    حت... #1'
-  network: tcp
-  port: 1270
-  server: 157.254.25.8
-  servername: xmfhlpy.com
+  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #6'
+  network: ws
+  port: 443
+  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
+  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: '[218624] - 🇭🇰 Hong Kong | @fre... #1'
+  network: ws
+  port: 443
+  server: 194.99.79.26
+  servername: null
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: aksai.org
+    path: /linkvws
 - alterId: 0
   cipher: auto
   name: 'T.me/Vpn_Mafia 🇭🇰 #1'
@@ -305,18 +352,6 @@ proxies:
     headers:
       Host: mao.kipfel.kdns.fr
     path: /glasspanel/guest000_0_5de14443985f/
-- alterId: 0
-  cipher: auto
-  name: '>>@FreakConfig::HK::HK::HK::HK...'
-  network: ws
-  port: 35043
-  server: 156.245.232.239
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  ws-opts:
-    path: /
 - name: '>>@oneclickvpnkeys::HK'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -325,15 +360,10 @@ proxies:
   sni: 202.146.222.29
   tls: false
   type: hysteria2
-- cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
-- down: ''
+- disable-sni: true
+  down: ''
   fingerprint: ''
-  name: 🇭🇰HK_4|531KB/s|B004-260618
+  name: 🇭🇰HK_4|532KB/s|M003-260806
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -341,52 +371,29 @@ proxies:
   server: 152.32.254.68
   skip-cert-verify: true
   sni: 152.32.254.68
-  sub_tag: B004-260618
+  sub_tag: M003-260806
   type: hysteria2
   udp: true
   up: ''
 - disable-sni: true
   fingerprint: ''
-  name: 🇭🇰HK_6|574KB/s
-  password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
-  port: 443
-  server: hkat2.85s.me
-  skip-cert-verify: true
-  sni: 127.0.0.1
-  type: anytls
-  udp: true
-  username: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
-- disable-sni: true
-  fingerprint: ''
-  name: 🇭🇰HK_7|532KB/s
-  password: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
+  name: 🇭🇰HK_6|529KB/s
+  password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
   port: 443
   server: hkat.85s.me
   skip-cert-verify: false
   sni: 127.0.0.1
   type: anytls
   udp: true
-  username: f5be2bba-8cf5-4214-8735-0ea27b86a6d4
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇭🇰HK_1|2.1MB/s
-  network: ws
-  packet-encoding: xudp
-  port: 443
-  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
+  username: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_7|541KB/s|M003-260806
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  sub_tag: M003-260806
+  type: ss
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-  xudp: true
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 41F631
@@ -402,6 +409,21 @@ proxies:
     headers:
       Host: www.bing.com
     path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | A6A37E
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: '3f5079f57e81ab41'
+    support-x25519mlkem768: true
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | DFDBBC
@@ -416,138 +438,68 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | BA6EDF
+  name: HK 🇭🇰 | @Raydikalx | F12AF0
   network: ws
-  port: 443
-  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  tls: true
+  port: 80
+  server: 47.86.198.75
+  servername: realname.chinatelecomhk.com
+  tls: false
   type: vmess
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   ws-opts:
     headers:
-      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- client-fingerprint: firefox
-  name: HK 🇭🇰 | @Raydikalx | FD7575
-  network: tcp
-  port: 21003
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 'eb9539689690d35c'
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
+- name: HK 🇭🇰 | @Raydikalx | 9A5B31
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.89
+  skip-cert-verify: true
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: HK 🇭🇰 | @Raydikalx | E95D58
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
   udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: HK 🇭🇰 | @Raydikalx | 7DFF64
-  network: tcp
-  port: 21004
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: '2f34703f16523c80'
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: HK 🇭🇰 | @Raydikalx | 942175
-  network: tcp
-  port: 21002
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 'f0e6a8bb98db3efd'
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: HK 🇭🇰 | @Raydikalx | 8E9B38
-  network: tcp
-  port: 21001
-  reality-opts:
-    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-    short-id: 'b6dfd5c750351c57'
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 52B86F
-  network: tcp
-  port: 1270
-  server: 87.83.171.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: HK 🇭🇰 | @Raydikalx | 4F7BFE
+  name: HK 🇭🇰 | @Raydikalx | 9739CE
   network: tcp
   port: 443
   reality-opts:
-    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
-    short-id: 'fac2b6838ebd77f9'
-  server: 181.215.18.22
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: HK 🇭🇰 | @Raydikalx | 682C34
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI
-    short-id: '2fa9b0474b689aff'
-  server: 204.115.18.156
-  servername: hk01.static-s3.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8045f409-8bee-4719-9ca0-724d851628a3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: HK 🇭🇰 | @Raydikalx | 2A6D06
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
-    short-id: '131762b75bb6de0e'
-  server: 85.155.149.171
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇭🇰 香港 | HKG 3
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: '0bf55f64'
-  server: 8.217.1.203
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: 'e60808a5876b245d'
+    support-x25519mlkem768: true
+  server: 38.207.136.179
   servername: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | A1A1F0
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | 11F1FA
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 87.83.171.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: HK 🇭🇰 | @Raydikalx | FE9446
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 442A15
@@ -563,13 +515,47 @@ proxies:
     headers:
       Host: hk2.kkgezi.cloudns.be
     path: /adfavvawd
-- cipher: aes-256-gcm
-  name: HK 🇭🇰 | @Raydikalx | FE9446
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
-  type: ss
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 5531A3
+  network: tcp
+  port: 15670
+  reality-opts:
+    public-key: V-qxCxy3KTQMAPQiZm638mbZXVpxVw1VOCUDcvLdY3Q
+    short-id: 'd405e0cb146f67f2'
+    support-x25519mlkem768: true
+  server: 187.54.52.254
+  servername: www.lovelive-anime.jp
+  tls: true
+  type: vless
   udp: true
+  uuid: 601cb3b6-a056-40cb-a8fe-90832111fca2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | B834B4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 151.247.44.7
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 8AE0BC
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | C9AB39
@@ -581,71 +567,239 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 6A4859
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 151.247.44.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  name: HK 🇭🇰 | @Raydikalx | EF49D0
+  network: tcp
+  port: 1270
+  server: 151.247.44.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 52B86F
+  network: tcp
+  port: 1270
+  server: 87.83.171.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: HK 🇭🇰 | @Raydikalx | 321D74
+  network: tcp
+  port: 21002
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 'f0e6a8bb98db3efd'
+    support-x25519mlkem768: true
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
+  name: HK 🇭🇰 | @Raydikalx | FD7575
+  network: tcp
+  port: 21003
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 'eb9539689690d35c'
+    support-x25519mlkem768: true
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
+  name: HK 🇭🇰 | @Raydikalx | 18BBEB
+  network: tcp
+  port: 21001
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: 'b6dfd5c750351c57'
+    support-x25519mlkem768: true
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
+  name: HK 🇭🇰 | @Raydikalx | 7DFF64
+  network: tcp
+  port: 21004
+  reality-opts:
+    public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
+    short-id: '2f34703f16523c80'
+    support-x25519mlkem768: true
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 2A6D06
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0
+    short-id: '131762b75bb6de0e'
+    support-x25519mlkem768: true
+  server: 85.155.149.171
+  servername: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9285b55d-ad50-4908-a1ad-9be28427c462
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 570F14
   network: ws
-  port: 2082
-  server: 38.55.96.246
+  port: 35043
+  server: 156.245.232.239
+  servername: www.pubgmobile.com
   tls: false
   type: vmess
   udp: true
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
-  ws-opts:
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: '[217437] - 🇭🇰 Hong Kong | @fre...'
-  network: ws
-  port: 8300
-  server: hk3.grpc.stream
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 6031b5c3-d8ba-5756-b708-f61084a2b678
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   ws-opts:
     headers:
-      Host: hk3.grpc.stream
-    path: /event
+      Host: www.pubgmobile.com
+    path: /
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 4F7BFE
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE
+    short-id: 'fac2b6838ebd77f9'
+    support-x25519mlkem768: true
+  server: 181.215.18.22
+  servername: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | E36F47
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: 'c6b71ca78e0b8edf'
+    support-x25519mlkem768: true
+  server: 191.223.39.187
+  servername: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: HK 🇭🇰 | @Raydikalx | 791AA7
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: '0bf55f64'
+    support-x25519mlkem768: true
+  server: 8.217.1.203
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 049278
-  network: tcp
-  port: 21018
-  server: dog-hk.kunlun01dns.com
+  name: 🇭🇰HK-8.210.206.163-2337
+  network: http
+  port: 45719
+  server: 8.210.206.163
   servername: ''
   tls: false
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: a220dad2-a34e-4460-b0f7-eaba9c46e639
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰 #3'
+  name: 🇭🇰HK-185.14.47.240-2999
   network: ws
-  port: 2082
-  server: 38.55.96.246
+  port: 2086
+  server: 185.14.47.240
+  servername: ''
   tls: false
   type: vmess
-  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  uuid: 7a8a19ec-94f5-4262-edbe-a308e1d0c66d
   ws-opts:
-    path: /vmess
-- client-fingerprint: chrome
-  name: 🇭🇰 香港3|@ripaojiedian
-  password: 2902c46c8493
+    path: /aries
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | A8587E
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇭🇰 香港 | HKG
+  network: ws
   port: 443
-  server: ibsdsf.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
+  server: tool.toolfable.com
+  servername: tool.toolfable.com
+  tls: true
+  type: vless
   udp: true
-- client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
-  password: f3153267-c42e-44fc-ae94-b625701af006
-  port: 35754
-  server: 177.2.20.245
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  ws-opts:
+    headers:
+      Host: tool.toolfable.com
+    path: /70079ed6b1a3
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 2
+  network: ws
+  port: 80
+  server: 47.86.198.75
   skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
+  tls: false
+  type: vmess
   udp: true
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+  ws-opts:
+    headers:
+      Host: realname.chinatelecomhk.com
+    path: /spn.html
 - name: HK HY2-28 | free-nodes
   password: 2c366360-0333-4738-9423-6d5b378e3594
   port: 52891
@@ -804,109 +958,125 @@ proxies:
     headers:
       Host: EX1oGt73NzPQKAc2.v.3dns.vip
     path: /ws-vmess
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: '🇭🇰HK_1|2.1MB/s #1'
-  network: ws
-  port: 443
-  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-  xudp: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港 | HKG
-  network: ws
-  port: 48826
-  server: 202.85.53.7
-  servername: 202.85.53.7
-  tls: false
-  type: vless
-  udp: true
-  uuid: c190fa36-269d-4de8-9a34-79125242f061
-  ws-opts:
-    headers:
-      Host: 202.85.53.7
-    path: /?ed=2560
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG 2 #1'
-  port: 11371
-  server: 157.254.25.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG 4 #1'
-  port: 1270
-  server: 157.254.25.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
-  network: tcp
-  port: 11371
-  server: 157.254.25.15
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #4'
-  network: tcp
-  port: 1270
-  server: 157.254.25.17
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
-  name: 🇭🇰 香港|@ripaojiedian
+  name: 🇭🇰HK_1|2.6MB/s
   network: tcp
-  port: 24131
-  reality-opts:
-    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-    short-id: '88112784'
-  server: hk-2.fzvip1.com
-  servername: www.lamer.com.hk
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-- alterId: 0
-  cipher: auto
-  name: HK
-  network: ws
-  port: 443
-  server: songs-assume-slide-explain.trycloudflare.com
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+- name: 🇭🇰HK_2|2.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
   skip-cert-verify: true
+  type: socks5
+  username: socks
+- name: '🇭🇰 香港 | HKG #2'
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51305
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 3
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51310
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 4
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51306
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 5
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51308
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 6
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51307
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港2|@ripaojiedian
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
   tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      host: songs-assume-slide-explain.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港|@ripaojiedian
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰 香港3|@ripaojiedian
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: 'c6b71ca78e0b8edf'
+  server: 191.223.39.187
+  servername: www.17173.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
+- name: '🇭🇰 香港 | HKG #3'
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8445
+  server: hk2.ztjcloud.org
+  skip-cert-verify: true
+  sni: hk2.ztjcloud.org
+  type: anytls
+  udp: true
+- name: '🇭🇰 香港 | HKG 2 #1'
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8444
+  server: hk4.ztjcloud.org
+  skip-cert-verify: true
+  sni: hk4.ztjcloud.org
+  type: anytls
+  udp: true
 - alterId: 0
   cipher: auto
   name: HK2
@@ -923,6 +1093,28 @@ proxies:
   cipher: auto
   name: HK3
   network: ws
+  port: 54809
+  server: 8.210.140.23
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
+  ws-opts:
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: HK4
+  network: tcp
+  port: 22324
+  server: 89.223.95.77
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- alterId: 0
+  cipher: auto
+  name: HK5
+  network: ws
   port: 443
   server: qtkdr8jxe3wefxjm.v.3dns.vip
   skip-cert-verify: true
@@ -933,32 +1125,6 @@ proxies:
     headers:
       host: qTKDR8jXE3wEFxJM.v.3dns.vip
     path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK4
-  network: ws
-  port: 443
-  server: nycqg19zkwacpm1b.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
-  ws-opts:
-    headers:
-      host: NYcQg19zkwaCPM1B.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK5
-  network: ws
-  port: 54809
-  server: 8.210.140.23
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
-  ws-opts:
-    path: /arki?ed=2048
 - alterId: 0
   cipher: auto
   name: HK6
@@ -975,26 +1141,52 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: HK8
-  network: tcp
-  port: 22324
-  server: 89.223.95.77
+  name: HK7
+  network: ws
+  port: 443
+  server: nycqg19zkwacpm1b.v.3dns.vip
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-  name: 香港
-  network: grpc
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    headers:
+      host: NYcQg19zkwaCPM1B.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK8
+  network: ws
   port: 443
-  server: 222.167.237.236
+  server: songs-assume-slide-explain.trycloudflare.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      host: songs-assume-slide-explain.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- name: 🇭🇰
+  network: ws
+  port: 443
+  server: 91.193.58.141
+  servername: jamph131-1228.pages.dev
+  skip-cert-verify: false
   tls: true
   type: vless
-  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
   ws-opts:
-    path: /
-- name: 🇭🇰
+    headers:
+      Host: jamph131-1228.pages.dev
+    path: Telegram-WangCai2🇨🇳
+- name: 香港
+  port: 443
+  server: 216.167.115.108
+  tls: false
+  type: vless
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+- name: '🇭🇰 #1'
   network: ws
   port: 443
   server: 91.193.58.195
@@ -1007,7 +1199,39 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
     path: Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #1'
+- name: 'HK香港 #2'
+  network: ws
+  port: 443
+  server: cf.3666888.xyz
+  servername: cf-1rm.pages.dev
+  tls: true
+  type: vless
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  ws-opts:
+    path: /
+- name: '🇭🇰 #2'
+  network: ws
+  port: 80
+  server: 91.193.58.93
+  tls: false
+  type: vless
+  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
+  ws-opts:
+    headers:
+      Host: plain-darkness-90ea.259.workers.dev
+    path: /pyip=Telegram🇨🇳+@WangCai2
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '🇭🇰 #3'
+  network: tcp
+  port: 14343
+  server: 27.44.143.169
+  servername: thuk.huaweiyouxuan.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 1b60cff4-49ce-4bf3-9027-e4f9c47d6158
+- name: '🇭🇰 #4'
   network: ws
   port: 443
   server: 91.193.58.117
@@ -1020,10 +1244,100 @@ proxies:
     headers:
       Host: jamph131-1228.pages.dev
     path: Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #2'
+- name: 香港_葵青区_01
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560fp=chrome
+- name: '🇭🇰 #5'
   network: ws
   port: 80
-  server: 91.193.58.246
+  server: 91.193.58.209
+  tls: false
+  type: vless
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  ws-opts:
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+    path: /pyip=Telegram-WangCai2🇨🇳
+- name: '🇭🇰 #6'
+  network: ws
+  port: 443
+  server: 91.193.58.93
+  servername: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  ws-opts:
+    headers:
+      Host: jamph131-1228.pages.dev
+    path: Telegram-WangCai2🇨🇳
+- name: '🇭🇰 #7'
+  network: ws
+  port: 2200
+  server: 104.171.136.112
+  tls: false
+  type: vless
+  uuid: bee21918-0933-430c-904b-c941b92256ba
+  ws-opts:
+    path: /v1
+- name: '🇭🇰 #8'
+  network: ws
+  port: 80
+  server: 91.193.58.179
+  tls: false
+  type: vless
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  ws-opts:
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+    path: /pyip=Telegram-WangCai2🇨🇳
+- name: '🇭🇰 #9'
+  network: tcp
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  port: 20103
+  server: sclass-00.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+- name: '🇭🇰 #10'
+  network: tcp
+  port: 43630
+  server: 47.82.120.47
+  tls: false
+  type: vless
+  uuid: 01a95af3-a2f6-453e-9f88-b2fc011627cc
+- name: '🇭🇰 #11'
+  network: ws
+  port: 80
+  server: 91.193.58.243
+  tls: false
+  type: vless
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  ws-opts:
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+    path: /pyip=Telegram-WangCai2🇨🇳
+- name: 'HK香港 #3'
+  network: tcp
+  port: 443
+  server: 216.167.115.108
+  servername: tt.hysenvedio.top
+  tls: true
+  type: vless
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+- name: '🇭🇰 #12'
+  network: ws
+  port: 80
+  server: 91.193.58.197
   tls: false
   type: vless
   uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
@@ -1038,116 +1352,10 @@ proxies:
   port: 5010
   server: 152.32.254.68
   skip-cert-verify: true
-  sni: 127.0.0.1
+  sni: 152.32.254.68
   tls: false
   type: hysteria2
-- name: '🇭🇰 #3'
-  network: ws
-  port: 80
-  server: 91.193.58.209
-  tls: false
-  type: vless
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  ws-opts:
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-    path: /pyip=Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #4'
-  network: ws
-  port: 2200
-  server: 104.171.136.112
-  tls: false
-  type: vless
-  uuid: bee21918-0933-430c-904b-c941b92256ba
-  ws-opts:
-    path: /v1
-- name: '香港 #1'
-  network: ws
-  port: 443
-  server: 103.219.195.65
-  servername: jp3.yohototo.top
-  tls: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  ws-opts:
-    headers:
-      Host: jp3.yohototo.top
-    path: /tyxyws
-- name: '🇭🇰 #5'
-  network: ws
-  port: 80
-  server: 91.193.58.243
-  tls: false
-  type: vless
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  ws-opts:
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-    path: /pyip=Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  name: 'HK香港 #1'
-  network: xhttp
-  port: 443
-  server: es1.efv.me
-  servername: es1.efv.me
-  tls: true
-  type: vless
-  uuid: a44e64bc-72fb-41e6-97ac-54ab1b97d7b9
-  ws-opts:
-    headers:
-      Host: es1.efv.me
-    path: /api/v2/upload/3fbb8f8682ada65ff65a0ae3
-- name: '🇭🇰 #6'
-  network: tcp
-  password: d9064589-74af-432a-9390-5d8a9da281bf
-  port: 20103
-  server: sclass-00.catcat321.com
-  skip-cert-verify: false
-  sni: hk.catxstar.com
-  type: trojan
-- name: '🇭🇰 #7'
-  network: ws
-  port: 80
-  server: 91.193.58.197
-  tls: false
-  type: vless
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  ws-opts:
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-    path: /pyip=Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #8'
-  network: tcp
-  port: 43630
-  server: 47.82.120.47
-  tls: false
-  type: vless
-  uuid: 01a95af3-a2f6-453e-9f88-b2fc011627cc
-- name: '🇭🇰 #9'
-  network: ws
-  port: 443
-  server: 91.193.58.141
-  servername: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  ws-opts:
-    headers:
-      Host: jamph131-1228.pages.dev
-    path: Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #10'
-  network: ws
-  port: 80
-  server: 91.193.58.179
-  tls: false
-  type: vless
-  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
-  ws-opts:
-    headers:
-      Host: twilight-poetry-2bfe.218-699.workers.dev
-    path: /pyip=Telegram-WangCai2🇨🇳
-- name: '🇭🇰 #11'
+- name: '🇭🇰 #13'
   network: ws
   port: 80
   server: 91.193.58.92
@@ -1158,38 +1366,14 @@ proxies:
     headers:
       Host: plain-darkness-90ea.259.workers.dev
     path: /pyip=Telegram🇨🇳+@WangCai2
-- name: '🇭🇰 #12'
-  network: ws
-  port: 443
-  server: 91.193.58.93
-  servername: jamph131-1228.pages.dev
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
-  ws-opts:
-    headers:
-      Host: jamph131-1228.pages.dev
-    path: Telegram-WangCai2🇨🇳
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '🇭🇰 #13'
-  network: tcp
-  port: 14343
-  server: 27.44.143.169
-  servername: thuk.huaweiyouxuan.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  uuid: 1b60cff4-49ce-4bf3-9027-e4f9c47d6158
 - name: '🇭🇰 #14'
   network: ws
   port: 80
-  server: 91.193.58.93
+  server: 91.193.58.246
   tls: false
   type: vless
-  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
   ws-opts:
     headers:
-      Host: plain-darkness-90ea.259.workers.dev
-    path: /pyip=Telegram🇨🇳+@WangCai2
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+    path: /pyip=Telegram-WangCai2🇨🇳

@@ -33,7 +33,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_9|589KB/s|A004-260618
+  name: 🇰🇷KR_13|627KB/s|A004-260618
   network: raw
   packet-encoding: xudp
   port: 800
@@ -47,7 +47,7 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_14|581KB/s|A004-260618 [b...
+  name: 🇰🇷KR_12|550KB/s|A004-260618
   network: tcp
   packet-encoding: xudp
   port: 800
@@ -60,7 +60,7 @@ proxies:
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   xudp: true
 - cipher: aes-256-cfb
-  name: ❓Other_5|538KB/s|B007-260618
+  name: 🇰🇷KR_19|543KB/s|B007-260618 [b...
   password: 1234!@#$
   port: 1774
   server: 49.254.204.133
@@ -69,7 +69,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_6|596KB/s|M003-260806 [cc...
+  name: 🇰🇷KR_16|598KB/s|M003-260806
   network: tcp
   packet-encoding: xudp
   port: 800
@@ -82,6 +82,33 @@ proxies:
   udp: true
   uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
   xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇰🇷KR_14|579KB/s|M003-260806 [f...
+  network: ws
+  packet-encoding: xudp
+  port: 39892
+  server: 140.238.2.81
+  skip-cert-verify: false
+  sub_tag: M003-260806
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
+  ws-opts:
+    headers:
+      Host: www.bing.com
+    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+  xudp: true
+- name: SouthKorea_Incheon_01
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  port: 443
+  server: 43.200.1.210
+  servername: 43.200.1.210
+  skip-cert-verify: true
+  tls: true
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR_12|541KB/s|M003-260806 [1...
@@ -101,15 +128,6 @@ proxies:
       Host: 132.145.80.230
     path: /cctv13.m3u8
   xudp: true
-- name: SouthKorea_Incheon_01
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 43.200.1.210
-  servername: 43.200.1.210
-  skip-cert-verify: true
-  tls: true
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇰🇷 KR 1 → tg@nicevpn123
@@ -456,9 +474,23 @@ proxies:
   server: 13.125.19.50
   type: ss
   udp: true
-- alterId: 0
+- alterId: 1
   cipher: auto
   name: '韩国 001 #1'
+  network: ws
+  port: 8888
+  server: 54.180.96.67
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
+  ws-opts:
+    headers:
+      Host: 54.180.96.67
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '韩国 002 #1'
   network: ws
   port: 80
   server: 92.223.61.25
@@ -471,7 +503,28 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: '@monix_shop8 🇰🇷 #1'
+  name: '韩国 003 #1'
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  skip-cert-verify: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+- name: '🇰🇷 t.me/V2rayngVPN #1'
+  network: tcp
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  port: 443
+  server: 43.200.1.210
+  skip-cert-verify: false
+  sni: 43.200.1.210
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '@monix_shop8 🇰🇷 #3'
   network: ws
   port: 80
   server: 132.145.80.230
@@ -483,15 +536,6 @@ proxies:
     headers:
       Host: 132.145.80.230
     path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷 #3'
-  network: tcp
-  port: 800
-  server: 129.154.61.196
-  tls: false
-  type: vmess
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
 - alterId: 0
   cipher: auto
   name: 'T.me/Vpn_Mafia 🇰🇷 #1'
@@ -516,7 +560,7 @@ proxies:
     headers: {}
     path:
     - /
-  name: 🇰🇷KR_7|603KB/s|B007-260618
+  name: 🇰🇷KR_7|632KB/s|B007-260618
   network: http
   packet-encoding: xudp
   port: 80
@@ -529,6 +573,56 @@ proxies:
   uuid: ac1b933d-afff-4487-93ef-f57130a55dff
   xudp: true
 - cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | AE27EC
+  password: pYZ0ZzFviAsg4Yq2aRuN
+  port: 50066
+  server: 158.247.216.148
+  type: ss
+  udp: true
+- name: KR 🇰🇷 | @Raydikalx | A26DD0
+  network: tcp
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  port: 443
+  server: 43.200.1.210
+  sni: 43.200.1.210
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /
+  name: KR 🇰🇷 | @Raydikalx | 168118
+  network: http
+  port: 80
+  server: 217.142.138.61
+  tls: false
+  type: vmess
+  udp: true
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 05EF78
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.54.56
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 024A12
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 141.164.37.134
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: KR 🇰🇷 | @Raydikalx | 6FE00B
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.247.239.153
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
   name: KR 🇰🇷 | @Raydikalx | 68A7BA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -537,10 +631,21 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 232D4A
+  name: KR 🇰🇷 | @Raydikalx | 77F675
   network: tcp
   port: 1270
-  server: 158.247.225.206
+  server: 141.164.37.134
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 6C9E0A
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -560,6 +665,72 @@ proxies:
     path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
 - alterId: 0
   cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 5C22AD
+  network: tcp
+  port: 11371
+  server: 141.164.54.56
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 93C4EA
+  network: tcp
+  port: 1270
+  server: 141.164.54.56
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 386335
+  network: tcp
+  port: 1270
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | F247B4
+  network: tcp
+  port: 1270
+  server: 158.247.218.240
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | B757F6
+  network: tcp
+  port: 11371
+  server: 158.247.233.85
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 232D4A
+  network: tcp
+  port: 1270
+  server: 158.247.225.206
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: KR 🇰🇷 | @Raydikalx | 15FBC3
   network: tcp
   port: 1270
@@ -571,42 +742,38 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: KR 🇰🇷 | @Raydikalx | 168118
-  network: http
-  port: 80
-  server: 217.142.138.61
-  tls: false
+  name: KR 🇰🇷 | @Raydikalx | 4F4E2B
+  network: tcp
+  port: 1270
+  server: 64.176.226.66
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
   udp: true
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 8D5E00
+  name: '[219175] - 🇰🇷 South Korea | @f...'
   network: ws
   port: 39892
   server: 140.238.2.81
+  servername: ''
   tls: false
   type: vmess
   uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
   ws-opts:
-    headers:
-      Host: www.bing.com
     path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-- name: 🇰🇷252497 | ⚡️Telegram = t.me/S...
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 43.200.1.210
-  sni: 43.200.1.210
-  type: trojan
-- name: 🇰🇷 韩国 | KOR
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 3.38.185.207
-  skip-cert-verify: true
-  sni: 3.38.185.207
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR_1|1017KB/s
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+  port: 2056
+  server: 177.2.185.199
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷 韩国 | KOR
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 3.38.97.5
+  type: ss
   udp: true
