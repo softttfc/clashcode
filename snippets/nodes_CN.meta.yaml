@@ -1,7 +1,16 @@
 proxies:
+- alterId: 64
+  cipher: auto
+  name: 🇨🇳_CN_中国
+  network: tcp
+  port: 50002
+  server: 112.132.215.108
+  tls: false
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
 - alterId: 0
   cipher: auto
-  name: 🇨🇳_CN_中国_IPV4
+  name: 🇨🇳_CN_中国_IPV4 (2)
   network: ws
   port: 10086
   server: 39.108.113.127
@@ -12,15 +21,6 @@ proxies:
     headers:
       Host: 39.108.113.127
     path: /
-- alterId: 64
-  cipher: auto
-  name: 🇨🇳_CN_中国
-  network: tcp
-  port: 50002
-  server: 112.132.215.108
-  tls: false
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
 - alterId: 0
   cipher: auto
   name: qilan.de | CN 𔒰 ＳＥＧＡＲＯ-355 | 2...
@@ -89,16 +89,19 @@ proxies:
   port: 48009
   server: k9.b99.buzz
   type: ss
-- alterId: 0
-  cipher: auto
-  name: '[218889] - 🇨🇳 China | @freenet...'
+- encryption: none
+  name: CN 🇨🇳 | @Raydikalx | D95B28
   network: ws
-  port: 10086
-  server: 120.48.133.162
-  tls: false
-  type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  ws-opts:
-    headers:
-      Host: 120.48.133.162
-    path: /
+  port: 8443
+  server: 190.93.244.215
+  tls: true
+  type: vless
+  uuid: 9983627b-bb13-483d-b789-05024496a239
+- encryption: none
+  name: CN 🇨🇳 | @Raydikalx | 080A7F
+  network: ws
+  port: 8443
+  server: 104.17.208.207
+  tls: true
+  type: vless
+  uuid: 9983627b-bb13-483d-b789-05024496a239
