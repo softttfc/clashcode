@@ -1,4 +1,39 @@
 proxies:
+- name: 🇹🇼 机场推荐:dafei.de 台湾 01
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 台湾_彰化县_01
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  servername: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  tls: true
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
+- client-fingerprint: chrome
+  idle-session-check-interval: 30
+  idle-session-timeout: 30
+  min-idle-session: 1
+  name: 中華民國_臺灣省or台灣省_01
+  password: ab31aac0-2b6a-449b-bc7c-a243ae4dbde1
+  port: 443
+  server: tw.85s.me
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: anytls
+  udp: true
 - name: 🇹🇼 台湾1
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -7,6 +42,32 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇹🇼 台湾_3
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
+- name: 🇹🇼 台湾2|@ripaojiedian
+  network: ws
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zhilegelian444.bpca2026.top
+    path: /images
 - name: 🇨🇳 TW 1 → tg@nicevpn123
   password: 0cc6b4268dea0ba8
   port: 3389
@@ -254,6 +315,16 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
+- flow: xtls-rprx-vision
+  name: '🇹🇼 29@exclavevpn #1'
+  network: tcp
+  port: 8443
+  server: 151.242.189.2
+  servername: vps.gwaa.cc
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: e99235e6-0ee7-4594-a773-f81babf69c23
 - name: '>>@oneclickvpnkeys::TW'
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -270,33 +341,13 @@ proxies:
   sni: 127.0.0.1
   tls: false
   type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇹🇼TW-136.176.200.9-0197
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇹🇼TW-136.176.200.18-0196
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: TW 🇹🇼 | @Raydikalx | 8D9A17
-  network: tcp
+- name: TW 🇹🇼 | @Raydikalx | CCEAE8
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: '5d8f27f6f68c50ed'
-    support-x25519mlkem768: true
-  server: 130.94.36.68
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: t.me
+  type: hysteria2
 - cipher: aes-256-gcm
   name: TW 🇹🇼 | @Raydikalx | 9B21B3
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -313,28 +364,6 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 6CC85C
-  network: tcp
-  port: 1270
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 960995
-  network: tcp
-  port: 11371
-  server: 136.176.200.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: TW 🇹🇼 | @Raydikalx | 060651
   network: tcp
   port: 11371
@@ -346,10 +375,32 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 6CC85C
+  network: tcp
+  port: 1270
+  server: 136.176.200.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: TW 🇹🇼 | @Raydikalx | 595414
   network: tcp
   port: 1270
   server: 136.176.200.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | 960995
+  network: tcp
+  port: 11371
+  server: 136.176.200.6
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -370,21 +421,52 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼TW-211.72.35.110-4512
-  network: ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: TW 🇹🇼 | @Raydikalx | C888CA
+  network: tcp
   port: 443
-  server: 211.72.35.110
-  servername: haxeu7.jsworld.eu.org
+  reality-opts:
+    public-key: uIIATCsIbBkFm2RPUL6ZS4dGnebgpuZT__F-ZFY2j3U
+    short-id: 'af7c64'
+    support-x25519mlkem768: true
+  server: 35.236.181.93
+  servername: www.apple.com
   tls: true
-  type: vmess
-  uuid: dfd1d80f-caf0-4b11-e0bb-733a2710a07a
-  ws-opts:
-    headers:
-      Host: haxeu7.jsworld.eu.org
-    path: /nishikata3
-- name: 🇹🇼 🇨🇳 台湾 | TWN 3
+  type: vless
+  udp: true
+  uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: TW 🇹🇼 | @Raydikalx | 8D9A17
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
+    short-id: '5d8f27f6f68c50ed'
+    support-x25519mlkem768: true
+  server: 130.94.36.68
+  servername: www.ubuntu.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: TW 🇹🇼 | @Raydikalx | FDC946
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: x0wk_mbiSjWea0E9WVxjIsr7N6EJeC08GQx7mL29JEE
+    short-id: '4f7bc5f8990f34c1'
+    support-x25519mlkem768: true
+  server: 35.229.169.241
+  servername: www.intel.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
+- name: '台湾_彰化县_01 #1'
   network: ws
   password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
   port: 443
@@ -392,23 +474,10 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
   ws-opts:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: /images
-- name: '台湾2|@ripaojiedian #1'
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: '%2Fimages'
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -446,41 +515,22 @@ proxies:
   sub-tag: R002-260618
   type: anytls
   udp: true
-- name: 🇹🇼TW_1|2.7MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51341
-  server: tw.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇹🇼 台湾|@ripaojiedian
   network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: '664f6c2dcbea3b3d'
+  server: 104.192.82.52
+  servername: www.apple.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
-- name: 🇹🇼TW_1
-  password: b652305a-0c63-4527-8cb3-0ea582076124
-  port: 2443
-  server: 151.242.189.247
-  sni: tw2.freeguard.org
-  tls: false
-  type: hysteria2
+  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
 - client-fingerprint: chrome
   name: 🇹🇼
   network: tcp
@@ -493,3 +543,10 @@ proxies:
   tls: true
   type: vless
   uuid: 31a40f42-4ad6-4a32-a760-71102b459584
+- name: 🇹🇼TW_1
+  password: b652305a-0c63-4527-8cb3-0ea582076124
+  port: 2443
+  server: 151.242.189.247
+  sni: tw2.freeguard.org
+  tls: false
+  type: hysteria2
