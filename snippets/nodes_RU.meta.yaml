@@ -1,14 +1,54 @@
 proxies:
 - client-fingerprint: chrome
   encryption: none
-  flow: xtls-rprx-vision
-  name: 🇷🇺 俄罗斯
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
+  name: 俄罗斯联邦_Moscow_02
+  network: ws
+  port: 7443
+  server: 201.24.113.15
   tls: true
   type: vless
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 俄罗斯联邦_Moscow_01
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM
+    short-id: '!!str 5483a67ef2a63f1a'
+  server: starling.antiviruses.cc
+  tls: true
+  type: vless
+  uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 俄罗斯_罗斯托夫州_01
+  network: ws
+  port: 443
+  server: cdn.playremote.stream
+  tls: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 俄罗斯_罗斯托夫州_01_1
+  network: ws
+  port: 443
+  server: sowt-analitics.me
+  tls: true
+  type: vless
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+- cipher: chacha20-ietf-poly1305
+  name: 俄罗斯_Moscow_01_2
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
+  type: ss
 - client-fingerprint: chrome
   encryption: none
   name: 🇷🇺俄羅斯丨yoyapai.com
@@ -19,75 +59,10 @@ proxies:
   tls: true
   type: vless
   uuid: 10a6b923-e349-4594-92bb-d81a6245aaec
-- alterId: 0
-  cipher: auto
-  name: 俄罗斯 001 [70d11c385df06dbf]
-  network: tcp
-  port: 11371
-  server: 185.164.175.33
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 俄罗斯 009 [abab9d0a32422480]
-  network: tcp
-  port: 1270
-  server: 185.164.175.80
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 俄罗斯 010 [480843e615c0ff86]
-  network: tcp
-  port: 1270
-  server: 185.164.175.144
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 012 [a0b40481f28904a9]
-  network: ws
-  port: 443
-  server: cdn.dobrotogether.fun
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 034
-  network: ws
-  port: 2083
-  server: 194.156.26.13
-  tls: true
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 033
-  network: ws
-  port: 2083
-  server: 192.144.19.51
-  tls: true
-  type: vless
-  uuid: 88888888-8888-8888-8888-888888888888
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯_罗斯托夫州_01
-  network: ws
-  port: 443
-  server: sowt-analitics.me
-  tls: true
-  type: vless
-  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
 - client-fingerprint: firefox
   encryption: none
   flow: xtls-rprx-vision
-  name: 俄罗斯_Moscow_01
+  name: 俄罗斯_Moscow_01_3
   network: tcp
   port: 443
   reality-opts:
@@ -97,10 +72,22 @@ proxies:
   tls: true
   type: vless
   uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+- cipher: chacha20-ietf-poly1305
+  name: 俄罗斯_Moscow_01_4
+  password: YxcLKKJQXxQYojaF
+  port: 22
+  server: 185.184.128.1
+  type: ss
 - cipher: aes-256-cfb
   name: 🇷🇺 RU 16 → tg@nicevpn123
   password: BwcAUZk8hUFAkDGN
   port: 9031
+  server: 5.188.181.201
+  type: ss
+- cipher: aes-256-cfb
+  name: 🇷🇺 RU 13 → tg@nicevpn123
+  password: U6qnYRhfyDmn8sgn
+  port: 9041
   server: 5.188.181.201
   type: ss
 - alterId: 0
@@ -145,20 +132,6 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: NG 🇳🇬 | @Raydikalx | RU➜NG 196...
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: '!!str 495b02e4ce9bacd3'
-    support-x25519mlkem768: true
-  server: 83.171.241.164
-  tls: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
   name: RU 🇷🇺 | @Raydikalx | E2EF90
   network: tcp
   port: 52014
@@ -170,107 +143,94 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: qq
+- alterId: 0
+  cipher: auto
+  name: RU 🇷🇺 | @Raydikalx | 09D1FF
+  network: tcp
+  port: 1270
+  server: 136.176.124.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: RU俄罗斯(mibei77.com 米贝节点分享) (2)
+  name: 俄罗斯联邦_Moscow_01_1
   network: tcp
-  port: 2053
+  port: 443
   reality-opts:
-    public-key: e-PWE_TTSNjorZpA48yifjGLdzNnlo04IVDOzVHKNnQ
-    short-id: '!!str be6f7f3b9e3a816c'
-  server: 178.20.46.61
-  sni: spbu.ru
-  tls: true
-  type: vless
-  uuid: ec25f1e3-9a28-4222-ab0e-1f2d8ac8d426
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 011 [8725a4b653e53c74]
-  network: tcp
-  port: 443
-  server: 81.163.22.114
-  tls: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-- encryption: none
-  name: 俄罗斯 021 [ba3edb1b08bd8fc8]
-  network: tcp
-  port: 443
-  server: 89.208.113.16
-  tls: true
-  type: vless
-  uuid: adce7c2a-3191-49ae-b61c-9b8258ea1b0e
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 024 [f93fd9fa80c9031a]
-  network: grpc
-  port: 455
-  server: 91.220.109.3
-  tls: true
-  type: vless
-  uuid: ba034b42-0ccb-4bbe-a89d-52c9e1460675
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 029 [6b61a9925bfe059c]
-  network: ws
-  port: 2096
-  server: 185.125.50.21
-  tls: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 016 [e8508c620377fa48]
-  network: grpc
-  port: 443
-  server: nd2.efv.me
-  tls: true
-  type: vless
-  uuid: 6b6611f8-dab3-4c06-957e-3a40527ae3e3
-- encryption: none
-  name: 俄罗斯 017 [d7e5499a46b37796]
-  network: tcp
-  port: 37291
-  server: Fast.jexmuk.ir
-  tls: true
-  type: vless
-  uuid: 6ba9547a-855b-4f37-932a-91b965ddb224
-- encryption: none
-  name: 俄罗斯 035 [aa3669d3b8245c96]
-  network: ws
-  port: 443
-  server: hub.victoriamet.net
-  tls: true
-  type: vless
-  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
-- client-fingerprint: chrome
-  encryption: none
-  name: 俄罗斯 032
-  network: ws
-  port: 2087
-  server: 194.76.18.126
+    public-key: lkZzqxPF5q1EkMvxjoBIMwBDqtaz3Adsv18--DH-JUY
+    short-id: '!!str '
+  server: 138.16.160.132
   tls: true
   type: vless
   uuid: 88888888-8888-8888-8888-888888888888
 - client-fingerprint: chrome
   encryption: none
-  name: RU 🇷🇺 | @Raydikalx | 90FF99
-  network: grpc
+  flow: xtls-rprx-vision
+  name: 俄罗斯联邦_Moscow_01_2
+  network: tcp
   port: 443
   reality-opts:
-    public-key: 4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0
-    short-id: '!!str 36042356472229fd'
+    public-key: 879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI
+    short-id: '!!str '
+  server: 138.16.185.27
+  tls: true
+  type: vless
+  uuid: 88888888-8888-8888-8888-888888888888
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: RU 🇷🇺 | @Raydikalx | C0924C
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: uXCJpaM8kiQqEk2iUmkjUX7zr9MH6LfZbhIIm4r-MEQ
+    short-id: '!!str b356976679db14e3'
     support-x25519mlkem768: true
-  server: 92.243.66.100
+  server: 193.111.204.15
   tls: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-- encryption: none
-  name: NL 🇳🇱 | @Raydikalx | RU➜NL 803...
-  network: ws
-  port: 17443
-  server: 83.141.92.243
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: RU 🇷🇺 | @Raydikalx | 6B5CC7
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mb0tqhaP_7faGs4-HuGve9OSN8GJoMyeIIKKo2VNAWg
+    short-id: '!!str 0b51ddf12911312d'
+    support-x25519mlkem768: true
+  server: 193.233.89.39
   tls: true
   type: vless
-  uuid: 44a20acd-da91-45ae-9074-9a3886a61a17
+  uuid: 31cd4fca-b4bd-4434-871d-7832dc7f5482
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: NL 🇳🇱 | @Raydikalx | RU➜NL B8C...
+  network: tcp
+  port: 9443
+  reality-opts:
+    public-key: LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4
+    short-id: '!!str e927cb88fe53a2a9'
+    support-x25519mlkem768: true
+  server: 141.133.200.109
+  tls: true
+  type: vless
+  uuid: 35b50be6-5a34-4128-88b5-bea0382f9a8e
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FI 🇫🇮 | @Raydikalx | RU➜FI 65C...
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: _p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4
+    short-id: '!!str abcd1234'
+    support-x25519mlkem768: true
+  server: 85.192.34.9
+  tls: true
+  type: vless
+  uuid: 1a1d0c59-47d3-45d8-8a25-f1d5db926019

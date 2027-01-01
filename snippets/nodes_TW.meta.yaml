@@ -1,21 +1,27 @@
 proxies:
+- name: 台湾_彰化县_01
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  type: trojan
+- name: 🇹🇼 台湾2
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇹🇼 台湾_1
+  name: 🇹🇼 台湾_2
   network: tcp
   port: 34038
   server: prem-n1.go-cdn.dev
   tls: true
   type: vless
   uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
-- name: 🇹🇼 台湾2_1
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
 - name: 🇹🇼 台湾1
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -23,19 +29,10 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼 台湾4
-  network: tcp
-  port: 1270
-  server: 136.176.200.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: TW 🇹🇼 | @Raydikalx | D7D642
+  name: TW 🇹🇼 | @Raydikalx | C888CA
   network: tcp
   port: 443
   reality-opts:
@@ -46,13 +43,6 @@ proxies:
   tls: true
   type: vless
   uuid: e3c64d9b-ae65-4c95-b262-0821b77d0b69
-- name: 🇹🇼 台湾2
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -67,3 +57,30 @@ proxies:
   tls: true
   type: vless
   uuid: 027a77be-3507-48c5-bf61-ff4c38cdb5e0
+- client-fingerprint: edge
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇹🇼TW_1|2.9MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk
+    short-id: '!!str afefc2e3'
+  server: b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top
+  tls: true
+  type: vless
+  uuid: 7dc278be-437f-4688-8a7b-09a487f13a54
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: TW 🇹🇼 | @Raydikalx | CFF247
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+    short-id: '!!str 67e88077ab331caa'
+    support-x25519mlkem768: true
+  server: 154.9.247.40
+  tls: true
+  type: vless
+  uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
