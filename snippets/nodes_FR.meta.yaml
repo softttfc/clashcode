@@ -1,14 +1,32 @@
 proxies:
-- client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: 法国_Île-de-France_01
+  network: tcp
+  port: 1270
+  server: 38.109.228.106
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 法国_Île-de-France_02
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.106
+  type: ss
+- client-fingerprint: random
   encryption: none
-  name: FR法國丨yoyapai.com (2)
-  network: ws
-  port: 443
-  server: 162.159.49.145
-  sni: ld.223350.xyz
+  flow: xtls-rprx-vision
+  name: 法国_Île-de-France_01_1
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 38.109.228.149
   tls: true
   type: vless
-  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   name: FR法國丨yoyapai.com
@@ -19,10 +37,32 @@ proxies:
   tls: true
   type: vless
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+- name: 🇫🇷FR法國丨yoyapai.com (2)
+  password: humanity
+  port: 443
+  server: 104.18.152.77
+  sni: www.ignitelimit.com
+  type: trojan
+- client-fingerprint: chrome
+  encryption: none
+  name: FR法國丨yoyapai.com (2)
+  network: ws
+  port: 443
+  server: 162.159.49.145
+  sni: ld.223350.xyz
+  tls: true
+  type: vless
+  uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
 - name: 🇫🇷FR法国丨yoyapai.com
   password: humanity
   port: 443
   server: 104.18.152.152
+  sni: www.ignitelimit.com
+  type: trojan
+- name: 🇫🇷FR法國丨yoyapai.com
+  password: humanity
+  port: 443
+  server: 104.18.152.50
   sni: www.ignitelimit.com
   type: trojan
 - client-fingerprint: chrome
@@ -35,28 +75,6 @@ proxies:
   tls: true
   type: vless
   uuid: 407ecce0-dc85-465f-89f5-e520e9378baf
-- name: 🇫🇷FR法國丨yoyapai.com (2)
-  password: humanity
-  port: 443
-  server: 104.18.152.77
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法國丨yoyapai.com
-  password: humanity
-  port: 443
-  server: 104.18.152.50
-  sni: www.ignitelimit.com
-  type: trojan
-- client-fingerprint: chrome
-  encryption: none
-  name: FR法國丨yoyapai.com (4)
-  network: ws
-  port: 443
-  server: cf.130519.xyz
-  sni: t1s1.rittbo.kdns.fr
-  tls: true
-  type: vless
-  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
 - client-fingerprint: chrome
   encryption: none
   name: FR法國丨yoyapai.com (5)
@@ -69,10 +87,10 @@ proxies:
   uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
 - client-fingerprint: chrome
   encryption: none
-  name: FR法國丨yoyapai.com (6)
+  name: FR法國丨yoyapai.com (4)
   network: ws
   port: 443
-  server: cf.877774.xyz
+  server: cf.130519.xyz
   sni: t1s1.rittbo.kdns.fr
   tls: true
   type: vless
@@ -83,6 +101,16 @@ proxies:
   network: ws
   port: 443
   server: store.ubi.com
+  sni: t1s1.rittbo.kdns.fr
+  tls: true
+  type: vless
+  uuid: eeb6823c-b926-4ea2-866a-5542edd26e59
+- client-fingerprint: chrome
+  encryption: none
+  name: FR法國丨yoyapai.com (6)
+  network: ws
+  port: 443
+  server: cf.877774.xyz
   sni: t1s1.rittbo.kdns.fr
   tls: true
   type: vless
@@ -106,15 +134,6 @@ proxies:
   sni: www.ignitelimit.com
   type: trojan
 - encryption: none
-  name: FR法国(mibei77.com 米贝节点分享) (2)
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  sni: quiz.int.vidio.com.ex33r.eu.cc
-  tls: true
-  type: vless
-  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
-- encryption: none
   name: FR法国(mibei77.com 米贝节点分享)
   network: ws
   port: 443
@@ -123,255 +142,276 @@ proxies:
   tls: true
   type: vless
   uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+- encryption: none
+  name: FR法国(mibei77.com 米贝节点分享) (5)
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  sni: quiz.int.vidio.com.ex33r.eu.cc
+  tls: true
+  type: vless
+  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_123|563KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.38
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_3|574KB/s|M003-260806 [01...
+  name: 🇫🇷FR_3|569KB/s|M003-260806 [01...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_139|575KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.76
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_22|577KB/s|M003-260806 [0...
+  name: 🇫🇷FR_54|540KB/s|M003-260806 [0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.13
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_53|567KB/s|M003-260806 [0...
+  name: 🇫🇷FR_47|567KB/s|M003-260806 [0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.128
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_118|595KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.21
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_134|575KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.65
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_133|576KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.28
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_47|562KB/s|A004-260618 [0...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.182
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_132|577KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.26
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_7|574KB/s|F003-260618 [0e...
+  name: 🇫🇷FR_13|581KB/s|F003-260618 [0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.121
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_32|569KB/s|F003-260618 [0...
+  name: 🇫🇷FR_48|545KB/s|F003-260618 [0...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.65
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_95|583KB/s|M003-260806 [1...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.149
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_137|538KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_131|584KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.214
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_36|567KB/s|F003-260618 [1...
+  name: 🇫🇷FR_26|577KB/s|F003-260618 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.142
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_84|567KB/s|A004-260618 [1...
+  name: 🇫🇷FR_49|568KB/s|A004-260618 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.191
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_129|584KB/s|M003-260806 [...
+  name: 🇫🇷FR_18|569KB/s|A004-260618 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.126
+  server: 79.127.134.247
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_17|565KB/s|P002-260618 [1...
+  name: 🇫🇷FR_30|613KB/s|P002-260618 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.87
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_141|579KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.128.117.185
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_38|566KB/s|M003-260806 [1...
+  name: 🇫🇷FR_68|584KB/s|M003-260806 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.21
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_15|571KB/s|C001-260618 [1...
+  name: 🇫🇷FR_25|579KB/s|C001-260618 [1...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.49
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_71|616KB/s|M003-260806 [1...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.32
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_111|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.176
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_145|573KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.71
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_140|576KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.89
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_138|563KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.37
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_150|567KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.99
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_40|566KB/s|F003-260618 [2...
+  name: 🇫🇷FR_14|558KB/s|F003-260618 [2...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.46
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_147|560KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.106
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_88|556KB/s|M003-260806 [2...
+  name: 🇫🇷FR_69|580KB/s|M003-260806 [2...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.67
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_167|559KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.184
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_49|562KB/s|A001-260618 [3...
+  name: 🇫🇷FR_16|571KB/s|A001-260618 [3...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_86|587KB/s|M003-260806 [3...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.89
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_6|586KB/s|B007-260618 [33...
+  name: 🇫🇷FR_9|595KB/s|B007-260618 [33...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 79.137.99.183
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_31|582KB/s|A001-260618 [3...
+  name: 🇫🇷FR_1|579KB/s|A001-260618 [34...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_9|571KB/s|F003-260618 [36...
+  name: 🇫🇷FR_15|565KB/s|F003-260618 [3...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.250
   type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_76|522KB/s|M003-260806 [3...
+  network: tcp
+  port: 1270
+  server: 167.17.64.238
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_99|583KB/s|M003-260806 [3...
+  name: 🇫🇷FR_20|571KB/s|B007-260618 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.228
+  server: 38.109.228.162
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_87|579KB/s|M003-260806 [3...
+  name: 🇫🇷FR_72|574KB/s|B007-260618 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.64
+  server: 79.127.169.139
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_64|586KB/s|M003-260806 [3...
+  name: 🇫🇷FR_35|576KB/s|M003-260806 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 46.105.222.157
+  server: 172.99.189.248
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_104|573KB/s|M003-260806 [...
+  name: 🇫🇷FR_22|553KB/s|A004-260618 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.54
+  server: 178.92.58.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_19|575KB/s|B007-260618 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.146
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_57|565KB/s|M003-260806 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.8
   type: ss
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR_55|521KB/s|C001-260618 [4...
+  name: 🇫🇷FR_50|512KB/s|B007-260618 [5...
+  network: tcp
+  port: 11371
+  server: 178.92.58.24
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_4|580KB/s|M003-260806 [5a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_55|570KB/s|M003-260806 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.223
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_24|606KB/s|C001-260618 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_58|572KB/s|M003-260806 [6...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_23|603KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.60
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_27|531KB/s|M003-260806 [7...
+  network: tcp
+  port: 1270
+  server: 38.109.228.43
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_42|585KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.43
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_74|563KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.149
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_17|559KB/s|A001-260618 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.144
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_44|513KB/s|B007-260618 [7...
+  network: tcp
+  port: 1270
+  server: 167.17.64.87
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_40|572KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.202
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_46|581KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.91.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_32|591KB/s|B007-260618 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.91.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_28|581KB/s|A004-260618 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.54
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_2|581KB/s|M003-260806 [84...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_8|575KB/s|M003-260806 [8c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_11|513KB/s|A001-260618 [9...
   network: tcp
   port: 1270
   server: 172.99.189.60
@@ -379,16 +419,840 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_90|591KB/s|M003-260806 [4...
+  name: 🇫🇷FR_43|573KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_39|579KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.180
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_78|518KB/s|B004-260618 [a...
+  network: tcp
+  port: 1270
+  server: 46.105.222.153
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_34|603KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.45
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_61|561KB/s|F003-260618 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.201
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_80|518KB/s|C001-260618 [b...
+  network: tcp
+  port: 1270
+  server: 178.93.91.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_37|568KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.79
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_63|565KB/s|F003-260618 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.55
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇷FR_5|572KB/s|S004-260618 [c6...
+  password: ySGkGhr2sKHV
+  port: 443
+  server: 23.162.152.245
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_52|561KB/s|F003-260618 [d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.61
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_31|576KB/s|B007-260618 [d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_75|517KB/s|M003-260806 [d...
+  network: tcp
+  port: 1270
+  server: 87.85.245.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_6|574KB/s|A001-260618 [e1...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_33|526KB/s|B007-260618 [e...
+  network: tcp
+  port: 1270
+  server: 167.17.64.193
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_12|620KB/s|A004-260618 [e...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.128
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_21|525KB/s|M003-260806 [e...
+  network: tcp
+  port: 1270
+  server: 167.17.64.39
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_36|573KB/s|M003-260806 [e...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.35
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_67|531KB/s|P002-260618 [e...
+  network: tcp
+  port: 1270
+  server: 23.162.152.28
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_53|518KB/s|B007-260618 [f...
+  network: tcp
+  port: 1270
+  server: 178.92.58.44
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_51|559KB/s|C001-260618 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.143
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_97|584KB/s|M003-260806 [0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.38
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_112|584KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.76
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_147|587KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.65
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_107|552KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.28
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_92|570KB/s|M003-260806 [0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.21
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_24|587KB/s|A004-260618 [0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.182
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_106|586KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.26
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_71|591KB/s|M003-260806 [1...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.149
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_105|585KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.214
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_110|581KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_103|581KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.126
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_45|608KB/s|M003-260806 [1...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.32
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_113|591KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 57.128.117.185
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_172|512KB/s|P002-260618 [...
+  network: tcp
+  port: 1270
+  server: 178.93.91.17
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_122|582KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.71
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_86|574KB/s|M003-260806 [2...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.176
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_111|589KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.37
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_128|576KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_145|557KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.89
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_138|565KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.184
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_75|576KB/s|M003-260806 [3...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.228
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_60|581KB/s|M003-260806 [3...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.64
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_40|588KB/s|M003-260806 [3...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 46.105.222.157
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_79|579KB/s|M003-260806 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.54
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_149|516KB/s|B007-260618 [...
+  network: tcp
+  port: 11371
+  server: 87.85.245.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_66|579KB/s|M003-260806 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 141.94.154.95
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_124|592KB/s|M003-260806 [...
+  name: 🇫🇷FR_98|584KB/s|M003-260806 [4...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.50
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_99|577KB/s|M003-260806 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_21|598KB/s|M003-260806 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_120|585KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.81
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_137|580KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.16
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_56|601KB/s|M003-260806 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.188
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_158|564KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.39
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇫🇷FR_163|570KB/s|A001-260618 [...
+  password: rvwD6ST56X0IqCVxinkkz7
+  port: 22
+  server: 54.36.209.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_85|582KB/s|M003-260806 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.172
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_67|591KB/s|M003-260806 [5...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.113
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_131|518KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.169.129
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_169|557KB/s|B007-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.177
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_170|566KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.130
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_44|556KB/s|M003-260806 [6...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_88|571KB/s|M003-260806 [6...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.181
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_168|594KB/s|B006-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.134.54.237
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_23|578KB/s|F003-260618 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.19.28.118
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_58|565KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.245
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_102|570KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.123
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_136|562KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.34
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_95|572KB/s|M003-260806 [7...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.26
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_35|571KB/s|M003-260806 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.101
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_123|565KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.100
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_93|580KB/s|M003-260806 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.226
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_77|582KB/s|M003-260806 [8...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.239
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_90|588KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.199
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_127|565KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.88
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_42|582KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.134.35.19
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_167|582KB/s|B004-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.134.35.7
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_146|559KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.2
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_81|578KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.78
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_166|514KB/s|B004-260618 [...
+  network: raw
+  port: 1270
+  server: 46.105.222.155
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_55|592KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 46.105.222.153
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_87|581KB/s|M003-260806 [9...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.179
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_91|581KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.214
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_161|591KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.212
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_70|574KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.132
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_117|553KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.238
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_80|576KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_74|593KB/s|M003-260806 [a...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_38|600KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 46.105.222.155
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_101|595KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.98
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_36|575KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.19.82.57
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_39|567KB/s|M003-260806 [b...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 46.105.222.156
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_109|580KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.10
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_100|576KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.7
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_49|571KB/s|A004-260618 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.227
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_121|569KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.37
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_57|568KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.195
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_69|577KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.129
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_37|596KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 46.105.222.154
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_68|578KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.122
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_84|583KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.167
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_153|579KB/s|B006-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.134.35.106
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_96|580KB/s|M003-260806 [c...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.30
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_83|579KB/s|M003-260806 [d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.113
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_41|592KB/s|M003-260806 [d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 57.128.126.34
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_125|557KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.232
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_94|568KB/s|M003-260806 [d...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.251
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_89|584KB/s|M003-260806 [e...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_151|571KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.137
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_159|610KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.3
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_162|516KB/s|B007-260618 [...
+  network: tcp
+  port: 11371
+  server: 178.92.58.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_192|513KB/s|M003-260806 [...
+  network: tcp
+  port: 1270
+  server: 23.162.152.214
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_104|540KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_43|620KB/s|M003-260806 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.104
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_78|571KB/s|M003-260806 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.253
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_82|581KB/s|M003-260806 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.110
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_108|582KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.6
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_76|587KB/s|M003-260806 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.234
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_72|576KB/s|M003-260806 [f...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.14
+  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇫🇷FR_4|1.8MB/s [0a252aaf382849...
+  network: ws
+  port: 443
+  server: 18.154.64.128
+  tls: true
+  type: vless
+  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
+- alpn:
+  - http/1.1
+  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 2053
+  server: 159.69.25.32
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2 [905c2729026c02...'
+  network: tcp
+  port: 1270
+  server: 79.127.134.243
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #3 [5b19226419f8ee...'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.134.243
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 法国 003
+  network: tcp
+  port: 1270
+  server: 91.134.54.237
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 法国 004
+  network: tcp
+  port: 1270
+  server: 91.134.35.106
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 法国_法兰西岛_01
+  network: tcp
+  port: 5510
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: '!!str 8c01e365'
+  server: 51.158.54.192
+  tls: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇫🇷FR_3|3.0MB/s
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
+    short-id: '!!str 66b0cc1f14a27ff9'
+  server: 45.8.147.155
+  tls: true
+  type: vless
+  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇫🇷FR_4|1.7MB/s
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+  server: 38.109.228.106
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_140|576KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.89
   type: ss
 - cipher: aes-256-gcm
   name: 🇫🇷FR_151|512KB/s|M003-260806 [...
@@ -396,92 +1260,11 @@ proxies:
   port: 19999
   server: 91.134.35.11
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_37|525KB/s|B007-260618 [4...
-  network: tcp
-  port: 1270
-  server: 167.17.64.245
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_11|573KB/s|B007-260618 [4...
+  name: 🇫🇷FR_78|556KB/s|M003-260806 [5...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.162
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_39|562KB/s|B007-260618 [4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.169.139
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_125|573KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.63
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_143|590KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.81
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_34|596KB/s|M003-260806 [4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.27
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_166|572KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.16
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_23|567KB/s|M003-260806 [4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.248
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_12|588KB/s|A004-260618 [4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_33|567KB/s|B007-260618 [4...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.146
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_75|613KB/s|M003-260806 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.188
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_72|572KB/s|M003-260806 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.39
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇷FR_171|582KB/s|A001-260618 [...
-  password: rvwD6ST56X0IqCVxinkkz7
-  port: 22
-  server: 54.36.209.221
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_110|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.172
+  server: 167.17.64.244
   type: ss
 - alterId: 0
   cipher: auto
@@ -492,63 +1275,15 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_91|594KB/s|M003-260806 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.113
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_5|581KB/s|M003-260806 [5a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_158|567KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.169.129
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_78|556KB/s|M003-260806 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.244
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_42|570KB/s|M003-260806 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.223
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_14|597KB/s|C001-260618 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_80|560KB/s|A004-260618 [5...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.193
-  type: ss
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR_176|520KB/s|B006-260618 [...
+  name: 🇫🇷FR_37|525KB/s|B007-260618 [4...
   network: tcp
   port: 1270
-  server: 178.93.91.17
+  server: 167.17.64.245
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_179|571KB/s|B007-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.177
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇫🇷FR_161|513KB/s|B007-260618 [...
@@ -559,160 +1294,16 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_29|559KB/s|M003-260806 [6...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.189
-  type: ss
-- cipher: aes-256-gcm
   name: 🇫🇷FR_70|580KB/s|M003-260806 [6...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.237
   type: ss
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_180|555KB/s|M003-260806 [...
+  name: 🇫🇷FR_80|560KB/s|A004-260618 [5...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.130
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_69|613KB/s|M003-260806 [6...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_113|584KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.181
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_177|584KB/s|B006-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.134.54.237
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_8|582KB/s|F003-260618 [70...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.19.28.118
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_155|532KB/s|M003-260806 [...
-  network: tcp
-  port: 1270
-  server: 38.109.228.43
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_13|545KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.60
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_79|587KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.245
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_50|574KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.43
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_51|559KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.149
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_128|594KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.123
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_10|569KB/s|A001-260618 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.144
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_27|520KB/s|B007-260618 [7...
-  network: tcp
-  port: 1270
-  server: 167.17.64.87
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_165|569KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.34
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_41|571KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.202
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_35|598KB/s|M003-260806 [7...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.91.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_121|577KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.26
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_20|577KB/s|B007-260618 [8...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.91.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_56|559KB/s|M003-260806 [8...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.101
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_16|546KB/s|A004-260618 [8...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.54
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_30|575KB/s|M003-260806 [8...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_146|560KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.100
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_119|545KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.226
+  server: 167.17.64.193
   type: ss
 - alterId: 0
   cipher: auto
@@ -723,18 +1314,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_162|568KB/s|B004-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.8
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_101|563KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.239
-  type: ss
 - alterId: 0
   cipher: auto
   name: 🇫🇷FR_159|522KB/s|M003-260806 [...
@@ -745,410 +1324,11 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇫🇷FR_2|577KB/s|M003-260806 [8c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_115|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.199
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_149|563KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.88
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_66|588KB/s|M003-260806 [9...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.134.35.19
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_175|559KB/s|B004-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.134.35.7
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_103|573KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.2
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_26|565KB/s|M003-260806 [9...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.74
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_106|572KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.78
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_174|513KB/s|B004-260618 [...
-  network: raw
-  port: 1270
-  server: 46.105.222.155
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_25|565KB/s|M003-260806 [9...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.180
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_112|578KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.179
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_60|589KB/s|M003-260806 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 46.105.222.153
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_117|583KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.214
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_116|573KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.212
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_48|576KB/s|F003-260618 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.201
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_21|585KB/s|M003-260806 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.45
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_94|550KB/s|M003-260806 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.132
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_77|569KB/s|M003-260806 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.238
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_105|582KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.72
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_98|577KB/s|M003-260806 [a...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_62|596KB/s|M003-260806 [b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 46.105.222.155
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_127|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.98
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_63|597KB/s|M003-260806 [b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 46.105.222.156
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_59|581KB/s|M003-260806 [b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.19.82.57
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_126|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.7
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_136|568KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.10
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_43|562KB/s|F003-260618 [b...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.55
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_18|576KB/s|A004-260618 [c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.227
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_76|562KB/s|M003-260806 [c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.195
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_144|574KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.37
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇫🇷FR_1|570KB/s|S004-260618 [c6...
-  password: ySGkGhr2sKHV
-  port: 443
-  server: 23.162.152.245
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_93|569KB/s|M003-260806 [c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.129
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_61|593KB/s|M003-260806 [c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 46.105.222.154
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_92|585KB/s|M003-260806 [c...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.122
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_109|591KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.167
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_122|574KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.30
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_169|583KB/s|B006-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.134.35.106
-  type: ss
-- cipher: aes-256-gcm
   name: 🇫🇷FR_67|575KB/s|M003-260806 [c...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.134.35.25
   type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_108|576KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.113
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_156|569KB/s|F003-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.61
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_19|595KB/s|B007-260618 [d...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.92.58.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_65|588KB/s|M003-260806 [d...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.128.126.34
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_82|515KB/s|M003-260806 [d...
-  network: tcp
-  port: 1270
-  server: 87.85.245.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_148|569KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.232
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_120|585KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.251
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_114|568KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.190
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_4|591KB/s|A001-260618 [e1...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_46|523KB/s|B007-260618 [e...
-  network: tcp
-  port: 1270
-  server: 167.17.64.193
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_73|553KB/s|M003-260806 [e...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.3
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_153|620KB/s|A004-260618 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.128
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_142|589KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.137
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_157|518KB/s|B007-260618 [...
-  network: tcp
-  port: 11371
-  server: 178.92.58.33
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_28|519KB/s|C001-260618 [e...
-  network: tcp
-  port: 1270
-  server: 167.17.64.238
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_52|520KB/s|M003-260806 [e...
-  network: tcp
-  port: 1270
-  server: 167.17.64.39
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_24|553KB/s|M003-260806 [e...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.35
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_130|571KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.127
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_68|563KB/s|M003-260806 [f...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.104
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_102|578KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.253
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_107|572KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.110
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_135|584KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.6
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_100|587KB/s|M003-260806 [...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.234
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_44|560KB/s|C001-260618 [f...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.143
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷FR_96|576KB/s|M003-260806 [f...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.14
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR_54|513KB/s|A001-260618 [f...
-  network: tcp
-  port: 1270
-  server: 23.162.152.28
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: FR法国(v2clash.blog 2026-12.18更新...
@@ -1173,28 +1353,6 @@ proxies:
     headers:
       Host: TG.WangCai2.s4.db-link02.top
     path: /dabai&Telegram🇨🇳@WangCai2/?ed=2560
-- alpn:
-  - http/1.1
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 2053
-  server: 159.69.25.32
-  skip-cert-verify: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 法国_法兰西岛_01_1
-  network: tcp
-  port: 5510
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: '!!str 8c01e365'
-  server: 51.158.54.192
-  tls: true
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
 - name: 🇫🇷 FR 17 → tg@nicevpn123
   password: fc1e07b5-840b-4446-8232-94b0606f2e0d
   port: 443
@@ -1217,20 +1375,6 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7C6D61
-  network: tcp
-  port: 8873
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: '!!str 8c01e365'
-    support-x25519mlkem768: true
-  server: 62.210.91.205
-  tls: true
-  type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
   name: FR 🇫🇷 | @Raydikalx | 475D58
   network: tcp
   port: 23576
@@ -1245,922 +1389,7 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 955475
-  network: tcp
-  port: 23576
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '!!str '
-    support-x25519mlkem768: true
-  server: 62.210.91.2
-  tls: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 5E74AF
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-    support-x25519mlkem768: true
-  server: 51.255.37.164
-  tls: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 7AB58D
-  network: tcp
-  port: 11371
-  server: 178.92.58.24
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 8C32A6
-  network: tcp
-  port: 1270
-  server: 79.137.99.183
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 43B13F
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 178.92.58.7
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | D25B52
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
-    short-id: '!!str ebd1708404ef1393'
-    support-x25519mlkem768: true
-  server: 82.38.129.56
-  tls: true
-  type: vless
-  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 2B93D9
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 162.19.28.118
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 037E7C
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 91.134.54.237
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 17889D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 46.105.222.155
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | D86BA6
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 91.134.35.11
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 6C9042
-  network: tcp
-  port: 1270
-  server: 178.92.58.44
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 182D09
-  network: tcp
-  port: 1270
-  server: 91.134.35.106
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 4118EB
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 57.128.117.185
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | BC51EA
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-    support-x25519mlkem768: true
-  server: 9.247.23.209
-  tls: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 85D13D
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: Ma23TYrnwyPdFy1FaHOtKg5iNNbJ2_e57akSlqXoa0M
-    short-id: '!!str a21df93777451caa'
-    support-x25519mlkem768: true
-  server: 45.92.218.228
-  tls: true
-  type: vless
-  uuid: 37e7d8a2-948e-45f0-8cfa-562c13eff26d
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 367911
-  network: tcp
-  port: 1270
-  server: 162.19.82.57
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7DF33D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 46.105.222.153
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 5F817C
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-    short-id: '!!str '
-    support-x25519mlkem768: true
-  server: 104.164.82.74
-  tls: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 70B6FE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.21
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | E109AA
-  network: tcp
-  port: 1270
-  server: 23.162.152.127
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 09B4DD
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 91.134.35.106
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 2A32AA
-  network: tcp
-  port: 1270
-  server: 46.105.222.153
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 89787E
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.172
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B42FB2
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.151
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | BD1E4C
-  network: tcp
-  port: 11371
-  server: 87.85.245.6
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 5C1510
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.24
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 9FE929
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.50
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | C0BAE4
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.181
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1B7681
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 23.162.152.101
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3A50B6
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.244
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 61647D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.30
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 41818C
-  network: tcp
-  port: 1270
-  server: 91.134.54.237
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 69524D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.110
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | D26703
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.182
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 779CB4
-  network: tcp
-  port: 1270
-  server: 172.99.189.239
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | D6F861
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.125
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 70A9F6
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.2
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 594098
-  network: tcp
-  port: 1270
-  server: 23.162.152.123
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | A39B2C
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.142
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7DC881
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.167
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3420F8
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.226
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 411601
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.248
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 45CCFB
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.241
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1C6975
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.71
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3E079B
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.165
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 0F6490
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.93
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 8816A3
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.227
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 2A4A89
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.36
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | D6C9E4
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.129
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1C0D5C
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.154
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | BC40B3
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.13
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B39055
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.63
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 79D482
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.35
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 72EB92
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.121
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | EF32F1
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.113
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 33DFDC
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.202
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | ACC6D2
-  network: tcp
-  port: 1270
-  server: 38.109.228.21
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F7E850
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.133
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | BEAFB4
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.140
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 408856
-  network: tcp
-  port: 1270
-  server: 178.93.91.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 451F97
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 23.162.152.65
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | FAE340
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.22
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | DB941F
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.189
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | C7980D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.89
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 4755AF
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 23.162.152.126
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F248B8
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.223
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 47F506
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.74
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E76829
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.132
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F1A0BC
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.42
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3DF3BC
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.137
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | FB7317
+  name: FR 🇫🇷 | @Raydikalx | A7AF26
   network: tcp
   port: 52014
   reality-opts:
@@ -2185,6 +1414,973 @@ proxies:
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E76829
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.132
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 43B13F
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 178.92.58.7
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 70B6FE
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.21
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | FAE340
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.22
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 4118EB
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 57.128.117.185
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 367911
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 035FC4
+  network: tcp
+  port: 1270
+  server: 167.17.64.54
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 17889D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 46.105.222.155
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 2A4A89
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.36
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 2B93D9
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 162.19.28.118
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | A997B4
+  network: tcp
+  port: 11371
+  server: 167.17.64.251
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | C0BAE4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.181
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 1C0D5C
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.154
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 72EB92
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.121
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 70A9F6
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.2
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 7DF33D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 46.105.222.153
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 79D482
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.35
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 00E038
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.144
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 446C1D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.78
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 8816A3
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.227
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F0CCE8
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.251
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | EF32F1
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.113
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 594792
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.71
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 69BC03
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.65
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 702550
+  network: tcp
+  port: 1270
+  server: 172.99.189.179
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 3DF3BC
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.137
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | B39055
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.63
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 47F506
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.74
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 7D0801
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.45
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 89787E
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.172
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | BC40B3
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.13
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 5BDB03
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.128
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 8C32A6
+  network: tcp
+  port: 1270
+  server: 79.137.99.183
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 3E079B
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.165
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 411601
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.248
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 33DFDC
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.202
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | DB941F
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.189
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 779CB4
+  network: tcp
+  port: 1270
+  server: 172.99.189.239
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 5C1510
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.24
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 05F71B
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.3
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | B42FB2
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.151
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 7DC881
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.167
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | BEAFB4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.140
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 45CCFB
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.241
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | B27F13
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.250
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 0E50B6
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: leviko-fr2744.shopingggg.ir
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 903870
+  network: tcp
+  port: 11371
+  server: 172.99.189.226
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E7BC36
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.234
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 552E17
+  network: tcp
+  port: 1270
+  server: 172.99.189.63
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F1A0BC
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.42
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | D6C9E4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.129
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | D6F861
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.125
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | A39B2C
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.142
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 59C69E
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.238
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 090DC6
+  network: tcp
+  port: 1270
+  server: 172.99.189.113
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 0F6490
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.93
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | C8AFFB
+  network: tcp
+  port: 1270
+  server: 172.99.189.133
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | D26703
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.182
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 27435A
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.176
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 69524D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.110
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F7E850
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.133
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 3420F8
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.226
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 998A99
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.27
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 1F09B2
+  network: tcp
+  port: 1270
+  server: 38.109.228.223
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 79CC91
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.139
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 8C63A3
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.247
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 3A50B6
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.244
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 8F307D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.64
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 862807
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.10
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 9FE929
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.50
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 61647D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.30
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 1C6975
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.71
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | B840A8
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.34
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 35CD41
@@ -2206,270 +2402,6 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 79CC91
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.139
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 05F71B
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.3
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 5BDB03
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.128
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 998A99
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.27
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 552E17
-  network: tcp
-  port: 1270
-  server: 172.99.189.63
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | C8AFFB
-  network: tcp
-  port: 1270
-  server: 172.99.189.133
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 36BADB
-  network: tcp
-  port: 11371
-  server: 23.162.152.123
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 594792
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.71
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F0CCE8
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.251
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B27F13
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.250
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | BE6D6F
-  network: tcp
-  port: 1270
-  server: 23.162.152.214
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B840A8
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.34
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 702550
-  network: tcp
-  port: 1270
-  server: 172.99.189.179
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 090DC6
-  network: tcp
-  port: 1270
-  server: 172.99.189.113
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 00E038
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.144
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 59C69E
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.238
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 8F307D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.64
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 8C63A3
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.247
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 446C1D
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.78
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | BC57A0
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.51
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7D0801
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.45
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
   name: FR 🇫🇷 | @Raydikalx | 8C631D
   network: tcp
   port: 52014
@@ -2484,123 +2416,17 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 69BC03
+  name: FR 🇫🇷 | @Raydikalx | 62275D
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.65
+  server: 167.17.64.175
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | FD25BE
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.87
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 0E50B6
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: leviko-fr2744.shopingggg.ir
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 604709
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 38.109.228.162
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E7BC36
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.234
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | A997B4
-  network: tcp
-  port: 11371
-  server: 167.17.64.251
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B36920
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.245
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | C78E1D
-  network: tcp
-  port: 1270
-  server: 23.162.152.126
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 74A7AA
-  network: tcp
-  port: 1270
-  server: 172.99.189.21
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 903870
-  network: tcp
-  port: 11371
-  server: 172.99.189.226
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 4E40FD
@@ -2613,49 +2439,17 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1C1AD1
+  name: FR 🇫🇷 | @Raydikalx | F248B8
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.21
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 1F09B2
-  network: tcp
-  port: 1270
   server: 38.109.228.223
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E0FF37
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.82
-  tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 035FC4
-  network: tcp
-  port: 1270
-  server: 167.17.64.54
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 38C0D6
@@ -2668,6 +2462,20 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E7272C
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.182
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
   name: FR 🇫🇷 | @Raydikalx | F9C6B8
   network: tcp
   port: 8443
@@ -2676,118 +2484,6 @@ proxies:
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
   server: 172.99.189.219
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | DBD0D3
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 23.162.152.214
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 863EC7
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.167
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 019096
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.154
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1D6686
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.129
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | C9E9D3
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.142
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E5231B
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.91
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 691A41
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.19
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 91F959
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.190
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -2808,93 +2504,28 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F41255
+  name: FR 🇫🇷 | @Raydikalx | 691A41
   network: tcp
   port: 8443
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 172.99.189.212
+  server: 167.17.64.19
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E7272C
+  name: FR 🇫🇷 | @Raydikalx | 019096
   network: tcp
   port: 8443
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 167.17.64.182
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | CC11CD
-  network: ws
-  port: 443
-  server: 15.224.250.59
-  tls: true
-  type: vless
-  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 8975FA
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.87
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 686C7B
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.239
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 308B31
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.113
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | E314C1
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.42
+  server: 167.17.64.154
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -2915,6 +2546,90 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 686C7B
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.239
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E314C1
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.42
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 405F92
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.175
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 863EC7
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.167
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E5231B
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.91
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 1D6686
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.129
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
   name: FR 🇫🇷 | @Raydikalx | BDF3E8
   network: tcp
   port: 8443
@@ -2929,14 +2644,42 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | C25919
+  name: FR 🇫🇷 | @Raydikalx | 91F959
   network: tcp
   port: 8443
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 172.99.189.7
+  server: 172.99.189.190
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F41255
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.212
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F1D6EB
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 167.17.64.176
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -2956,17 +2699,18 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 98A919
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | FD25BE
   network: tcp
-  port: 2053
+  port: 52014
   reality-opts:
-    public-key: 5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI
-    short-id: '!!str 83877c9bc8b1934e'
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 194.61.31.126
+  server: 167.17.64.87
   tls: true
   type: vless
-  uuid: 3c523f54-704e-42b8-84e6-3bc23c1158d4
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -2998,17 +2742,77 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | CB4CF5
+  name: FR 🇫🇷 | @Raydikalx | 0C7BB3
   network: tcp
-  port: 8620
+  port: 443
   reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: '!!str 8c01e365'
+    public-key: AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI
+    short-id: '!!str 77c67b671efb02c2'
     support-x25519mlkem768: true
-  server: 51.159.222.34
+  server: 38.54.2.249
   tls: true
   type: vless
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  uuid: 0c2f6be2-2152-412f-8919-fb6d5ebecb33
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | BC57A0
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.51
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | ACC6D2
+  network: tcp
+  port: 1270
+  server: 38.109.228.21
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 56A3E1
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.61
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | C7980D
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 38.109.228.89
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 9DBDC3
+  network: tcp
+  port: 1270
+  server: 38.109.228.102
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -3026,42 +2830,42 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 862807
+  name: FR 🇫🇷 | @Raydikalx | 604709
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.10
+  server: 38.109.228.162
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 62275D
+  name: FR 🇫🇷 | @Raydikalx | AA0201
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 167.17.64.175
+  server: 38.109.228.21
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 56A3E1
+  name: FR 🇫🇷 | @Raydikalx | C9E9D3
   network: tcp
-  port: 52014
+  port: 8443
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.61
+  server: 172.99.189.142
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -3082,395 +2886,230 @@ proxies:
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B2A195
+  name: FR 🇫🇷 | @Raydikalx | E0FF37
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 172.99.189.26
+  server: 172.99.189.82
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: random
+- client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 法国_Île-de-France_01
+  name: FR 🇫🇷 | @Raydikalx | D86BA6
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 38.109.228.149
+    support-x25519mlkem768: true
+  server: 91.134.35.11
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
+- client-fingerprint: chrome
   encryption: none
-  name: 🇫🇷FR_4|1.8MB/s
-  network: ws
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 85D13D
+  network: tcp
   port: 443
-  server: 18.154.64.128
+  reality-opts:
+    public-key: Ma23TYrnwyPdFy1FaHOtKg5iNNbJ2_e57akSlqXoa0M
+    short-id: '!!str a21df93777451caa'
+    support-x25519mlkem768: true
+  server: 45.92.218.228
   tls: true
   type: vless
-  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
+  uuid: 37e7d8a2-948e-45f0-8cfa-562c13eff26d
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 5E74AF
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+    support-x25519mlkem768: true
+  server: 51.255.37.164
+  tls: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | D25B52
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
+    short-id: '!!str ebd1708404ef1393'
+    support-x25519mlkem768: true
+  server: 82.38.129.56
+  tls: true
+  type: vless
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 5F817C
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+    support-x25519mlkem768: true
+  server: 104.164.82.74
+  tls: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | BC51EA
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: '!!str '
+    support-x25519mlkem768: true
+  server: 9.247.23.209
+  tls: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 7C6D61
+  network: tcp
+  port: 8873
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: '!!str 8c01e365'
+    support-x25519mlkem768: true
+  server: 62.210.91.205
+  tls: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 037E7C
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 91.134.54.237
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR_1|1.8MB/s
+  name: FR 🇫🇷 | @Raydikalx | C78E1D
   network: tcp
   port: 1270
-  server: 38.109.228.106
+  server: 23.162.152.126
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: 🇫🇷FR_3|3.0MB/s
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: jcB3MqFtGVXmofVa9--aw6gXowR-GkyBUlynqLlBbQA
-    short-id: '!!str 66b0cc1f14a27ff9'
-  server: 45.8.147.155
-  tls: true
-  type: vless
-  uuid: ea773469-7fe9-42fb-9373-a4587bcd29ed
-- client-fingerprint: random
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇫🇷FR_4|1.7MB/s
+  name: FR 🇫🇷 | @Raydikalx | 451F97
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
-  server: 38.109.228.106
+    support-x25519mlkem768: true
+  server: 23.162.152.65
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | FRA 2
+  name: FR 🇫🇷 | @Raydikalx | E109AA
   network: tcp
   port: 1270
-  server: 79.127.134.243
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇫🇷 法国 | FRA 4
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.134.243
-  type: ss
-- alterId: 0
-  cipher: auto
-  name: 'Channel id: @ShadowProxy66 🇫🇷-...'
-  network: tcp
-  port: 1270
-  server: 46.105.222.157
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: firefox
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 6A2AF1
-  network: ws
-  port: 8443
-  server: 82.41.119.244
-  tls: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-- client-fingerprint: chrome
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 331500
-  network: ws
-  port: 443
-  server: 13.224.64.129
-  tls: true
-  type: vless
-  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
-- client-fingerprint: chrome
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 44C92D
-  network: ws
-  port: 443
-  server: 108.156.68.135
-  tls: true
-  type: vless
-  uuid: 7ab616b5-0872-442e-9593-b9522ddf251d
-- client-fingerprint: chrome
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 8C2110
-  network: tcp
-  port: 2053
-  reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: '!!str a20cbc598110b179'
-    support-x25519mlkem768: true
-  server: 51.77.217.70
-  tls: true
-  type: vless
-  uuid: 8d4b09cb-8b42-43d6-b875-7d0970a76b32
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7CE776
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 46.105.222.154
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 311766
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 87.85.245.7
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 18C941
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: '!!str 3d6eb45b18abfd6a'
-    support-x25519mlkem768: true
-  server: 83.243.86.189
-  tls: true
-  type: vless
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 380B82
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 46.105.222.157
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3564A1
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.18
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 0519BF
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.89
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 98E074
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 162.19.82.57
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | CB0E85
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.104
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 764E98
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.244
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 27435A
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.176
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 1BAEBA
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 178.92.58.34
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 7D82A5
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 23.162.152.55
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 405F92
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.175
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | F1D6EB
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 167.17.64.176
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 5E72EC
-  network: ws
-  port: 8443
-  server: 82.41.119.42
-  tls: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-- client-fingerprint: firefox
-  encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 6F766C
-  network: ws
-  port: 8443
-  server: 82.41.119.31
-  tls: true
-  type: vless
-  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 9DBDC3
-  network: tcp
-  port: 1270
-  server: 38.109.228.102
+  server: 23.162.152.127
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 12E3F2
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: '!!str d4b7e8c1a9f2b3e5'
-    support-x25519mlkem768: true
-  server: 172.99.189.151
-  tls: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 3DF5BE
+  name: FR 🇫🇷 | @Raydikalx | 4755AF
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.130
+  server: 23.162.152.126
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | B6826B
+  name: FR 🇫🇷 | @Raydikalx | 695F59
+  network: tcp
+  port: 8620
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: '!!str 8c01e365'
+    support-x25519mlkem768: true
+  server: 51.159.222.34
+  tls: true
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 1B7681
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 23.162.152.101
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | DBD0D3
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 23.162.152.214
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 36BADB
+  network: tcp
+  port: 11371
+  server: 23.162.152.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 1E28FE
   network: tcp
   port: 6105
   reality-opts:
@@ -3481,39 +3120,539 @@ proxies:
   tls: true
   type: vless
   uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 594098
+  network: tcp
+  port: 1270
+  server: 23.162.152.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- encryption: none
+  name: FR法国(mibei77.com 米贝节点分享) (4)
+  network: ws
+  port: 443
+  server: 188.114.97.6
+  sni: dfsuporte.garena.com.ex33r.eu.cc
+  tls: true
+  type: vless
+  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
+- encryption: none
+  name: FR法国(mibei77.com 米贝节点分享) (2)
+  network: ws
+  port: 443
+  server: ld.235231.xyz
+  sni: ld.235231.xyz
+  tls: true
+  type: vless
+  uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_64|575KB/s|F003-260618 [0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.134.244
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_38|575KB/s|M003-260806 [0...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.111
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_56|567KB/s|M003-260806 [2...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.53
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_7|517KB/s|A004-260618 [3a...
+  network: tcp
+  port: 1270
+  server: 46.105.222.157
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_45|556KB/s|M003-260806 [4...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.36
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_10|515KB/s|B007-260618 [5...
+  network: tcp
+  port: 1270
+  server: 46.105.222.156
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_41|579KB/s|M003-260806 [6...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.244
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_177|579KB/s|B007-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-fr5249.shopingggg.ir
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_178|570KB/s|B007-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-fr9335.shopingggg.ir
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_179|578KB/s|B007-260618 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-fr9789.shopingggg.ir
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇫🇷FR_126|586KB/s|M003-260806 [...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.77
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR_176|524KB/s|B006-260618 [...
+  network: tcp
+  port: 1270
+  server: 167.17.64.32
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 法国 002 [d6666d10a720118e]
+  network: ws
+  port: 80
+  server: 145.239.55.210
+  tls: false
+  type: vmess
+  uuid: 9315d5cd-56fd-40c9-83c8-d5a26aaded8f
+  ws-opts:
+    headers:
+      Host: 145.239.55.210
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 法国 010 [af2cd9ad2b2b6f2c]
+  network: ws
+  port: 443
+  server: 146.59.70.146
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: 146.59.70.146
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 法国 011 [f274110d0ff426fe]
+  network: ws
+  port: 443
+  server: 146.59.85.226
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: 146.59.85.226
+    path: /
+- client-fingerprint: chrome
+  encryption: none
+  name: 法国 020 [b911f312e3ae0e44]
+  network: ws
+  port: 21404
+  server: eu1.px.enzonic.com
+  tls: true
+  type: vless
+  uuid: 366ef1ce-170f-4d8a-ac73-3d543c70479c
+- client-fingerprint: chrome
+  encryption: none
+  name: 法国 019 [a777a5710a383ba3]
+  network: ws
+  port: 21404
+  server: 51.254.243.107
+  tls: true
+  type: vless
+  uuid: 366ef1ce-170f-4d8a-ac73-3d543c70479c
+- encryption: none
+  name: 法国 025 [e2f58cc11c9cdbbe]
+  network: ws
+  port: 80
+  server: 163.172.214.188
+  tls: true
+  type: vless
+  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
+- encryption: none
+  name: 法国 047 [4088f2d6221ff18b]
+  network: ws
+  port: 2087
+  server: 94.140.0.74
+  tls: true
+  type: vless
+  uuid: dca945d2-6d9b-434f-8754-3626a6a75e21
+- encryption: none
+  name: 法国 046 [e0cb065e512151a5]
+  network: ws
+  port: 20362
+  server: 51.75.118.165
+  tls: true
+  type: vless
+  uuid: c6b13d72-e12f-4ba5-a3ec-cabfc6d140e9
+- encryption: none
+  name: 法国 054 [49c5fbeb7516ad1d]
+  network: ws
+  port: 8443
+  server: 5.135.141.200
+  tls: true
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  name: 🇫🇷FR_2|1.3MB/s
+  password: mitivpn
+  port: 443
+  server: www.cloods.online
+  skip-cert-verify: true
+  sni: www.cloods.online
+  type: trojan
+- alpn:
+  - h3
+  - h2
+  - http/1.1
+  name: 🇫🇷FR_3|2.6MB/s
+  password: mitivpn
+  port: 443
+  server: www.deepseek.lifestyle
+  sni: www.deepseek.lifestyle
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | E5A237
+  network: tcp
+  port: 1270
+  server: 167.17.64.89
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
-  name: FR 🇫🇷 | @Raydikalx | 99EAFD
+  name: FR 🇫🇷 | @Raydikalx | 33E84B
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs
+    short-id: '!!str e632bdae512b4ccc'
+    support-x25519mlkem768: true
+  server: 194.113.235.39
+  tls: true
+  type: vless
+  uuid: 2bfcc0a7-aea6-4cae-8de7-bc76921d2326
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 180B9F
+  network: tcp
+  port: 1270
+  server: 38.109.228.232
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | F81E98
+  network: tcp
+  port: 1270
+  server: 167.17.64.78
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | E495B4
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: '!!str d4b7e8c1a9f2b3e5'
     support-x25519mlkem768: true
-  server: 38.109.228.143
+  server: 172.99.189.146
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | B08410
+  network: tcp
+  port: 1270
+  server: 167.17.64.18
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 6F28CF
+  network: tcp
+  port: 1270
+  server: 172.99.189.219
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 3F615C
+  network: tcp
+  port: 1270
+  server: 167.17.64.72
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 44D984
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.49
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | A3C204
+  network: tcp
+  port: 11371
+  server: 167.17.64.154
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 51A303
+  network: tcp
+  port: 11371
+  server: 172.99.189.151
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 8D16BD
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.110
   tls: true
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   encryption: none
-  name: FR 🇫🇷 | @Raydikalx | 10827A
-  network: tcp
+  name: FR 🇫🇷 | @Raydikalx | 341D18
+  network: ws
   port: 443
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: '!!str 6bdc8320'
-    support-x25519mlkem768: true
-  server: 178.212.35.198
+  server: 3.164.210.133
   tls: true
   type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: da4b7a34-2382-4d87-a37c-835fb9e4e3db
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 56AFE9
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.48
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  name: FR 🇫🇷 | @Raydikalx | 311269
+  network: ws
+  port: 20700
+  server: 185.178.72.17
+  tls: true
+  type: vless
+  uuid: 0f2c3daf-fc17-490e-a301-84c8301e776d
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F02AA4
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 172.99.189.79
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 0E061F
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 23.162.152.191
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇫🇷255152 | ⚡️Telegram = t.me/S...
+  name: FR 🇫🇷 | @Raydikalx | AA1B42
   network: tcp
-  port: 37703
-  server: nnfr.sublinkplas.ir
-  tls: false
+  port: 11371
+  server: 23.162.152.26
+  tls: true
   type: vmess
-  uuid: 7cbf24fd-1cff-4e97-ac23-8b26707e5d97
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 81DD59
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: '!!str d4b7e8c1a9f2b3e5'
+    support-x25519mlkem768: true
+  server: 23.162.152.26
+  tls: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F614F1
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: '!!str 26ca0f0ba115925d'
+    support-x25519mlkem768: true
+  server: 141.0.187.4
+  tls: true
+  type: vless
+  uuid: 6cf6d70c-c444-4f49-894e-9f33429238b6
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 0EA529
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: '!!str 26ca0f0ba115925d'
+    support-x25519mlkem768: true
+  server: 141.0.187.5
+  tls: true
+  type: vless
+  uuid: f24e8412-9d11-49db-9736-edab5d6fb707
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 306163
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '!!str 21bb339df984afbd'
+    support-x25519mlkem768: true
+  server: 144.31.172.198
+  tls: true
+  type: vless
+  uuid: 2a258cad-b8f3-4504-a258-729bd3694ff6
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | F09E81
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '!!str 21bb339df984afbd'
+    support-x25519mlkem768: true
+  server: 89.125.94.171
+  tls: true
+  type: vless
+  uuid: 46d9705c-c54f-43b5-9ecd-15604d862ec9
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 9A2E69
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '!!str 21bb339df984afbd'
+    support-x25519mlkem768: true
+  server: 89.125.94.140
+  tls: true
+  type: vless
+  uuid: fc1f6c3b-ca7d-4b81-9ae3-e8a20db97e90
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 8E46BF
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE
+    short-id: '!!str 26ca0f0ba115925d'
+    support-x25519mlkem768: true
+  server: 141.0.187.228
+  tls: true
+  type: vless
+  uuid: f7e79ddc-5bf0-4bc3-9506-0120bdca37a2
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: FR 🇫🇷 | @Raydikalx | 08A4B5
+  network: tcp
+  port: 11443
+  reality-opts:
+    public-key: 945vNebBQgPKkgABK0nHHRh35q3gVrmaUbShAVBRSWg
+    short-id: '!!str 21bb339df984afbd'
+    support-x25519mlkem768: true
+  server: 141.0.187.6
+  tls: true
+  type: vless
+  uuid: 29da874a-6d2d-4859-a68b-57e5ae4cd3c3
+- client-fingerprint: chrome
+  encryption: none
+  name: FR 🇫🇷 | @Raydikalx | 152388
+  network: ws
+  port: 2083
+  server: 141.0.187.216
+  tls: true
+  type: vless
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
